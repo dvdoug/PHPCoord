@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6254",
+    "title": "North America/USA - Minnesota - Buffalo Ridge",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-96.55999999999999, 43.74], [-95.36, 43.74], [-95.36, 44.74], [-96.55999999999999, 44.74], [-96.55999999999999, 43.74]
+        ]
+    ]
+}

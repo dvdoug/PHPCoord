@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6517",
+    "title": "North America/USA - Texas - Rio Grande Valley",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-99.28, 25.729999999999997], [-96.98, 25.729999999999997], [-96.98, 26.89], [-99.28, 26.89], [-99.28, 25.729999999999997]
+        ]
+    ]
+}

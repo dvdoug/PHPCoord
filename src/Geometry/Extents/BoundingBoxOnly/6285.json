@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6285",
+    "title": "North America/USA - Missouri - Monett",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-94.19, 36.39], [-93.47, 36.39], [-93.47, 38.01], [-94.19, 38.01], [-94.19, 36.39]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6256",
+    "title": "North America/USA - Minnesota - Interstate 90 Corridor",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-96.55999999999999, 43.39], [-93.54, 43.39], [-93.54, 43.95], [-96.55999999999999, 43.95], [-96.55999999999999, 43.39]
+        ]
+    ]
+}

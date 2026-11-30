@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6443",
+    "title": "North America/USA - Oklahoma - Lawton",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-98.92999999999999, 33.96], [-97.98, 33.96], [-97.98, 36.27], [-98.92999999999999, 36.27], [-98.92999999999999, 33.96]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6229",
+    "title": "North America/USA - Minnesota - Koochiching",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-94.53999999999999, 47.74], [-92.98, 47.74], [-92.98, 48.82], [-94.53999999999999, 48.82], [-94.53999999999999, 47.74]
+        ]
+    ]
+}

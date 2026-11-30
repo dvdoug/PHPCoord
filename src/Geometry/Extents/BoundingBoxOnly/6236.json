@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6236",
+    "title": "North America/USA - Minnesota - Red River",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-97.25, 47.39], [-95.45, 47.39], [-95.45, 48.28], [-97.25, 48.28], [-97.25, 47.39]
+        ]
+    ]
+}

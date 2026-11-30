@@ -1238,6 +1238,14 @@ Similarity transformation
     'urn:ogc:def:method:EPSG::9621'
 
 
+Singapore height separation model
+---------------------------------
+.. code-block:: php
+
+    CoordinateOperationMethods::EPSG_SINGAPORE_HEIGHT_SEPARATION_MODEL
+    'urn:ogc:def:method:EPSG::1166'
+
+
 Time-dependent Coordinate Frame rotation (geocen)
 -------------------------------------------------
 .. code-block:: php

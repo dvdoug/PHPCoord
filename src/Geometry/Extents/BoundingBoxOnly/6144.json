@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6144",
+    "title": "North America/USA - Arkansas - SPCS 8",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-94.58, 33.64], [-93.27000000000001, 33.64], [-93.27000000000001, 34.85], [-94.58, 34.85], [-94.58, 33.64]
+        ]
+    ]
+}

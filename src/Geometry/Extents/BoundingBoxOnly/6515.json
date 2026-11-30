@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6515",
+    "title": "North America/USA - Texas - Potter",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-102.27, 34.64], [-100.98, 34.64], [-100.98, 36.61], [-102.27, 36.61], [-102.27, 34.64]
+        ]
+    ]
+}

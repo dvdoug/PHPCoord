@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6225",
+    "title": "North America/USA - Michigan - Houghton",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-89.58, 45.82], [-87.01, 45.82], [-87.01, 47.76], [-89.58, 47.76], [-89.58, 45.82]
+        ]
+    ]
+}

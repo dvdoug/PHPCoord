@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6235",
+    "title": "North America/USA - Minnesota - Itasca",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-94.52, 46.92], [-92.95, 46.92], [-92.95, 48], [-94.52, 48], [-94.52, 46.92]
+        ]
+    ]
+}

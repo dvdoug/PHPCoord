@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6007",
+    "title": "North America/USA - Alabama - Anniston",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-86.44999999999999, 32.9], [-85.54, 32.9], [-85.54, 34.01], [-86.44999999999999, 34.01], [-86.44999999999999, 32.9]
+        ]
+    ]
+}

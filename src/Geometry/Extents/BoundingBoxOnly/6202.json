@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6202",
+    "title": "North America/USA - Idaho - West South",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-117.35, 41.89], [-114.87, 41.89], [-114.87, 45.370000000000005], [-117.35, 45.370000000000005], [-117.35, 41.89]
+        ]
+    ]
+}

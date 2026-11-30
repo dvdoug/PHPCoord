@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6442",
+    "title": "North America/USA - Oklahoma - Weatherford",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-99.50999999999999, 34.49], [-98.51, 34.49], [-98.51, 36.27], [-99.50999999999999, 36.27], [-99.50999999999999, 34.49]
+        ]
+    ]
+}

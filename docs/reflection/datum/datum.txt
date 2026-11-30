@@ -2035,7 +2035,7 @@ Dansk Vertikal Reference 1990 (2023)
 
 Benchmark at Århus cathedral referenced to mean sea level determined during 1990 at 10 tide gauges: Esbjerg, Fredericia, Frederikshavn, Gedser, Hirtshals, Hornbæk, Korsør, København, Slipshavn and Århus.
 
-Second geoid-based realization of DVR90. Replaces DVR90(2013).
+Third geoid-based realization of DVR90. Replaces DVR90(2013).
 
 Dansk Vertikal Reference 1990 ensemble
 --------------------------------------
@@ -4253,6 +4253,20 @@ Gusterberg (Ferro)
 
 Fundamental point: Gusterberg. Latitude: 48°02'18.47"N, longitude: 31°48'15.05"E (of Ferro).
 
+Guyana Geodetic Datum of 2015
+-----------------------------
+| Type: Geodetic
+| Extent: Guyana
+
+.. code-block:: php
+
+    Datum::fromSRID(Datum::EPSG_GUYANA_GEODETIC_DATUM_OF_2015)
+    Datum::fromSRID('urn:ogc:def:datum:EPSG::1474')
+
+Static frame fixed to the stable part of the South American tectonic plate realized by a network of 11 GLSC CORS stations nominally aligned to the dynamic SIRGAS-CON SIR17P01 reference frame (ITRF2014/IGS14) at epoch 2015.0.
+
+ITRF2020 coordinates of the 11 GLSC CORS stations were derived through the SIRGAS weekly solution SIR23P2268 at epoch 2023.489 and aligned to SIRGAS-CON SIR17P01 at epoch 2015 using a Helmert transformation derived at 12 SIRGAS stations external to Guyana on the stable part of the South American tectonic plate. At epoch 2015.0 the alignment of GGD2015 to SIRGAS-CON SIR17P01, IGS14 and ITRF2014 is to better than 10mm.
+
 HS2 Intermediate Reference Frame
 --------------------------------
 | Type: Geodetic
@@ -4321,7 +4335,7 @@ Hanoi 1972
 Hartebeesthoek94
 ----------------
 | Type: Geodetic
-| Extent: Eswatini (Swaziland); Lesotho; South Africa
+| Extent: South Africa - mainland onshore
 
 .. code-block:: php
 
@@ -8178,7 +8192,7 @@ North American Datum 1927
 
 Fundamental point: Meade's Ranch. Latitude: 39°13'26.686"N, longitude: 98°32'30.506"W (of Greenwich).
 
-In United States (USA) and Canada, replaced by North American Datum 1983 (NAD83) (code 6269) ; in Mexico, replaced by Mexican Datum of 1993 (code 1042).
+In United States (USA) and Canada, replaced by North American Datum 1983 (NAD83) (code 6269); in Mexico, replaced by Mexican Datum of 1993 (code 1042).
 
 North American Datum 1927 (1976)
 --------------------------------
@@ -9899,7 +9913,7 @@ Red Geodesica Venezolana
     Datum::fromSRID(Datum::EPSG_RED_GEODESICA_VENEZOLANA)
     Datum::fromSRID('urn:ogc:def:datum:EPSG::6189')
 
-Realised by a frame of 67 stations observed in 1995 as a densification of the SIRGAS campaign and adjusted in the ITRF94 at epoch 1995.4.
+Realized by a frame of 67 stations observed in 1995 as a densification of the SIRGAS campaign and adjusted in the ITRF94 at epoch 1995.4.
 
 Red Geodesica de Canarias 1995
 ------------------------------
@@ -10700,9 +10714,9 @@ SVY21
     Datum::fromSRID(Datum::EPSG_SVY21)
     Datum::fromSRID('urn:ogc:def:datum:EPSG::6757')
 
-Fundamental point: Base 7 at Pierce Reservoir. Latitude: 1°22'02.9154"N, longitude: 103°49'31.9752"E (of Greenwich).
+Fundamental point: BASE7 at Lower Peirce Reservoir. Latitude: 1°22'02.9154"N, longitude: 103°49'31.9752"E, ellipsoidal height 26.824m. Aligned to ITRF93 at epoch 1995.84 through station CSE (NTU Singapore) referenced to the IGS framework.
 
-Replaces Kertau 1968 for cadastral purposes from August 2004.
+SVY21 physically realised through the passive primary Integrated Survey Network (ISN), complemented by the active Singapore Satellite Positioning Reference Network (SiReNT) since 2006. Replaces Kertau 1968 for cadastral purposes from August 2004. Name changed from SVY95 to SVY21 in 2004.
 
 SWEREF 99
 ---------
@@ -11904,7 +11918,7 @@ Orthometric heights.
 Tern Island 1961
 ----------------
 | Type: Geodetic
-| Extent: USA - Hawaii - Tern Island and Sorel Atoll
+| Extent: USA - Hawaii northwestern islands - Tern Island and Sorel Atoll
 
 .. code-block:: php
 
@@ -12148,7 +12162,7 @@ Virgin Islands Vertical Datum of 2009
     Datum::fromSRID(Datum::EPSG_VIRGIN_ISLANDS_VERTICAL_DATUM_OF_2009)
     Datum::fromSRID('urn:ogc:def:datum:EPSG::1124')
 
-Mean sea level for National Tidal Datum Epoch 1983–2001 at (i) Lime Tree Bay, St. Croix (BM 9751401 M = 3.111m) , (ii) Lameshur Bay, St. John (BM 9751381 TIDAL A = 1.077m) , and (iii) Charlotte Amalie, St. Thomas (BM 9751639 F = 1.552m).
+Mean sea level for National Tidal Datum Epoch 1983–2001 at (i) Lime Tree Bay, St. Croix (BM 9751401 M = 3.111m), (ii) Lameshur Bay, St. John (BM 9751381 TIDAL A = 1.077m), and (iii) Charlotte Amalie, St. Thomas (BM 9751639 F = 1.552m).
 
 Replaces all earlier vertical datums on these islands.
 

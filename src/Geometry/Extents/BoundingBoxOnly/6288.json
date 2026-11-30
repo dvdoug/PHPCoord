@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6288",
+    "title": "North America/USA - Missouri - St Joseph",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-95.66, 39.35], [-93.65, 39.35], [-93.65, 40.370000000000005], [-95.66, 40.370000000000005], [-95.66, 39.35]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6284",
+    "title": "North America/USA - Missouri - Moberly",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-93.86999999999999, 39.1], [-92.18, 39.1], [-92.18, 40.14], [-93.86999999999999, 40.14], [-93.86999999999999, 39.1]
+        ]
+    ]
+}

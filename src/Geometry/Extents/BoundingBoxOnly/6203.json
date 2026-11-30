@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6203",
+    "title": "North America/USA - Kentucky - South West",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-89.67999999999999, 36.39], [-86.78, 36.39], [-86.78, 37.67], [-89.67999999999999, 37.67], [-89.67999999999999, 36.39]
+        ]
+    ]
+}

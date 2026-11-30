@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6341",
+    "title": "North America/USA - North Dakota - Oakes",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-99.14, 45.83], [-97.9, 45.83], [-97.9, 46.74], [-99.14, 46.74], [-99.14, 45.83]
+        ]
+    ]
+}

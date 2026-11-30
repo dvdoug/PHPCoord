@@ -1444,7 +1444,7 @@ class Datum
      * Extent: Denmark - onshore
      * Benchmark at Århus cathedral referenced to mean sea level determined during 1990 at 10 tide gauges: Esbjerg,
      * Fredericia, Frederikshavn, Gedser, Hirtshals, Hornbæk, Korsør, København, Slipshavn and Århus.
-     * Second geoid-based realization of DVR90. Replaces DVR90(2013).
+     * Third geoid-based realization of DVR90. Replaces DVR90(2013).
      */
     public const EPSG_DANSK_VERTIKAL_REFERENCE_1990_2023 = 'urn:ogc:def:datum:EPSG::1370';
 
@@ -3084,6 +3084,19 @@ class Datum
     public const EPSG_GUSTERBERG_FERRO = 'urn:ogc:def:datum:EPSG::1188';
 
     /**
+     * Guyana Geodetic Datum of 2015
+     * Type: Geodetic
+     * Extent: Guyana
+     * Static frame fixed to the stable part of the South American tectonic plate realized by a network of 11 GLSC CORS
+     * stations nominally aligned to the dynamic SIRGAS-CON SIR17P01 reference frame (ITRF2014/IGS14) at epoch 2015.0.
+     * ITRF2020 coordinates of the 11 GLSC CORS stations were derived through the SIRGAS weekly solution SIR23P2268 at
+     * epoch 2023.489 and aligned to SIRGAS-CON SIR17P01 at epoch 2015 using a Helmert transformation derived at 12
+     * SIRGAS stations external to Guyana on the stable part of the South American tectonic plate. At epoch 2015.0 the
+     * alignment of GGD2015 to SIRGAS-CON SIR17P01, IGS14 and ITRF2014 is to better than 10mm.
+     */
+    public const EPSG_GUYANA_GEODETIC_DATUM_OF_2015 = 'urn:ogc:def:datum:EPSG::1474';
+
+    /**
      * HS2 Intermediate Reference Frame
      * Type: Geodetic
      * Extent: UK - HS2 phases 1 and 2a railway corridor from London to Birmingham, Lichfield and Crewe
@@ -3133,7 +3146,7 @@ class Datum
     /**
      * Hartebeesthoek94
      * Type: Geodetic
-     * Extent: Eswatini (Swaziland); Lesotho; South Africa
+     * Extent: South Africa - mainland onshore
      * Coincident with ITRF91 at epoch 1994.0 at Hartebeesthoek astronomical observatory near Pretoria.
      * Replaces Cape datum (code 6222).
      */
@@ -5864,7 +5877,7 @@ class Datum
      * onshore. Mexico - onshore plus offshore east coast. Nicaragua - onshore. USA - Alaska and. US Virgin Islands -
      * onshore
      * Fundamental point: Meade's Ranch. Latitude: 39°13'26.686"N, longitude: 98°32'30.506"W (of Greenwich).
-     * In United States (USA) and Canada, replaced by North American Datum 1983 (NAD83) (code 6269) ; in Mexico,
+     * In United States (USA) and Canada, replaced by North American Datum 1983 (NAD83) (code 6269); in Mexico,
      * replaced by Mexican Datum of 1993 (code 1042).
      */
     public const EPSG_NORTH_AMERICAN_DATUM_1927 = 'urn:ogc:def:datum:EPSG::6267';
@@ -7154,7 +7167,7 @@ class Datum
      * Red Geodesica Venezolana
      * Type: Geodetic
      * Extent: Venezuela
-     * Realised by a frame of 67 stations observed in 1995 as a densification of the SIRGAS campaign and adjusted in
+     * Realized by a frame of 67 stations observed in 1995 as a densification of the SIRGAS campaign and adjusted in
      * the ITRF94 at epoch 1995.4.
      */
     public const EPSG_RED_GEODESICA_VENEZOLANA = 'urn:ogc:def:datum:EPSG::6189';
@@ -7747,9 +7760,12 @@ class Datum
      * SVY21
      * Type: Geodetic
      * Extent: Singapore
-     * Fundamental point: Base 7 at Pierce Reservoir. Latitude: 1°22'02.9154"N, longitude: 103°49'31.9752"E (of
-     * Greenwich).
-     * Replaces Kertau 1968 for cadastral purposes from August 2004.
+     * Fundamental point: BASE7 at Lower Peirce Reservoir. Latitude: 1°22'02.9154"N, longitude: 103°49'31.9752"E,
+     * ellipsoidal height 26.824m. Aligned to ITRF93 at epoch 1995.84 through station CSE (NTU Singapore) referenced to
+     * the IGS framework.
+     * SVY21 physically realised through the passive primary Integrated Survey Network (ISN), complemented by the
+     * active Singapore Satellite Positioning Reference Network (SiReNT) since 2006. Replaces Kertau 1968 for cadastral
+     * purposes from August 2004. Name changed from SVY95 to SVY21 in 2004.
      */
     public const EPSG_SVY21 = 'urn:ogc:def:datum:EPSG::6757';
 
@@ -8607,7 +8623,7 @@ class Datum
     /**
      * Tern Island 1961
      * Type: Geodetic
-     * Extent: USA - Hawaii - Tern Island and Sorel Atoll
+     * Extent: USA - Hawaii northwestern islands - Tern Island and Sorel Atoll
      * Fundamental point: station FRIG on tern island, station B4 on Sorol Atoll.
      * Two independent astronomic determinations considered to be consistent through adoption of common transformation
      * to WGS 84 (see tfm code 15795).
@@ -8780,7 +8796,7 @@ class Datum
      * Type: Vertical
      * Extent: US Virgin Islands - onshore - St Croix, St John, and St Thomas
      * Mean sea level for National Tidal Datum Epoch 1983–2001 at (i) Lime Tree Bay, St. Croix (BM 9751401 M =
-     * 3.111m) , (ii) Lameshur Bay, St. John (BM 9751381 TIDAL A = 1.077m) , and (iii) Charlotte Amalie, St. Thomas (BM
+     * 3.111m), (ii) Lameshur Bay, St. John (BM 9751381 TIDAL A = 1.077m), and (iii) Charlotte Amalie, St. Thomas (BM
      * 9751639 F = 1.552m).
      * Replaces all earlier vertical datums on these islands.
      */
@@ -10532,7 +10548,7 @@ Replaces all earlier vertical datums for Puerto Rico.',
             'anchor_epoch' => null,
             'extent_name' => 'Virgin Islands, US - onshore',
             'ensemble_accuracy' => null,
-            'help' => 'Mean sea level for National Tidal Datum Epoch 1983–2001 at (i) Lime Tree Bay, St. Croix (BM 9751401 M = 3.111m) , (ii) Lameshur Bay, St. John (BM 9751381 TIDAL A = 1.077m) , and (iii) Charlotte Amalie, St. Thomas (BM 9751639 F = 1.552m).
+            'help' => 'Mean sea level for National Tidal Datum Epoch 1983–2001 at (i) Lime Tree Bay, St. Croix (BM 9751401 M = 3.111m), (ii) Lameshur Bay, St. John (BM 9751381 TIDAL A = 1.077m), and (iii) Charlotte Amalie, St. Thomas (BM 9751639 F = 1.552m).
 Replaces all earlier vertical datums on these islands.',
         ],
         'urn:ogc:def:datum:EPSG::1125' => [
@@ -13608,7 +13624,7 @@ Second geoid-based realization of DVR90. Replaces DVR90(2002). Replaced by DVR90
             'extent_name' => 'Denmark - onshore',
             'ensemble_accuracy' => null,
             'help' => 'Benchmark at Århus cathedral referenced to mean sea level determined during 1990 at 10 tide gauges: Esbjerg, Fredericia, Frederikshavn, Gedser, Hirtshals, Hornbæk, Korsør, København, Slipshavn and Århus.
-Second geoid-based realization of DVR90. Replaces DVR90(2013).',
+Third geoid-based realization of DVR90. Replaces DVR90(2013).',
         ],
         'urn:ogc:def:datum:EPSG::1371' => [
             'name' => 'Dansk Vertikal Reference 1990 ensemble',
@@ -14868,6 +14884,19 @@ Update to GDM2000 (2009) coordinates for effects of April 2012 Indian Ocean eart
             'ensemble_accuracy' => null,
             'help' => 'Aligned with ITRF2014 at epoch 2020.0.
 Static snapshot at epoch 2020.0 of dynamic CRS GDM2020. Adopted 2021-10-15. Replaces GDM2000, GDM2000 (2006) and GDM2000 (2016).',
+        ],
+        'urn:ogc:def:datum:EPSG::1474' => [
+            'name' => 'Guyana Geodetic Datum of 2015',
+            'type' => 'geodetic',
+            'ellipsoid' => 'urn:ogc:def:ellipsoid:EPSG::7019',
+            'prime_meridian' => 'urn:ogc:def:meridian:EPSG::8901',
+            'conventional_rs' => null,
+            'frame_reference_epoch' => null,
+            'anchor_epoch' => 2015.0,
+            'extent_name' => 'Guyana',
+            'ensemble_accuracy' => null,
+            'help' => 'Static frame fixed to the stable part of the South American tectonic plate realized by a network of 11 GLSC CORS stations nominally aligned to the dynamic SIRGAS-CON SIR17P01 reference frame (ITRF2014/IGS14) at epoch 2015.0.
+ITRF2020 coordinates of the 11 GLSC CORS stations were derived through the SIRGAS weekly solution SIR23P2268 at epoch 2023.489 and aligned to SIRGAS-CON SIR17P01 at epoch 2015 using a Helmert transformation derived at 12 SIRGAS stations external to Guyana on the stable part of the South American tectonic plate. At epoch 2015.0 the alignment of GGD2015 to SIRGAS-CON SIR17P01, IGS14 and ITRF2014 is to better than 10mm.',
         ],
         'urn:ogc:def:datum:EPSG::5100' => [
             'name' => 'Mean Sea Level',
@@ -17145,7 +17174,7 @@ Replaces 1880 adjustment except for topographic mapping. Replaced in Bangladesh 
             'conventional_rs' => null,
             'frame_reference_epoch' => null,
             'anchor_epoch' => null,
-            'extent_name' => 'Africa - South Africa, Lesotho and Eswatini',
+            'extent_name' => 'South Africa - onshore',
             'ensemble_accuracy' => null,
             'help' => 'Coincident with ITRF91 at epoch 1994.0 at Hartebeesthoek astronomical observatory near Pretoria.
 Replaces Cape datum (code 6222).',
@@ -17596,10 +17625,10 @@ Replaced by Geodetic Datum of 1965 alias 1975 Mapping Adjustment or TM75 (datum 
             'prime_meridian' => 'urn:ogc:def:meridian:EPSG::8901',
             'conventional_rs' => null,
             'frame_reference_epoch' => null,
-            'anchor_epoch' => null,
+            'anchor_epoch' => 1995.4,
             'extent_name' => 'Venezuela',
             'ensemble_accuracy' => null,
-            'help' => 'Realised by a frame of 67 stations observed in 1995 as a densification of the SIRGAS campaign and adjusted in the ITRF94 at epoch 1995.4.',
+            'help' => 'Realized by a frame of 67 stations observed in 1995 as a densification of the SIRGAS campaign and adjusted in the ITRF94 at epoch 1995.4.',
         ],
         'urn:ogc:def:datum:EPSG::6190' => [
             'name' => 'Posiciones Geodesicas Argentinas 1998',
@@ -18528,7 +18557,7 @@ Replaced Genova datum, Bessel 1841 ellipsoid, from 1940.',
             'extent_name' => 'North America - NAD27',
             'ensemble_accuracy' => null,
             'help' => 'Fundamental point: Meade\'s Ranch. Latitude: 39°13\'26.686"N, longitude: 98°32\'30.506"W (of Greenwich).
-In United States (USA) and Canada, replaced by North American Datum 1983 (NAD83) (code 6269) ; in Mexico, replaced by Mexican Datum of 1993 (code 1042).',
+In United States (USA) and Canada, replaced by North American Datum 1983 (NAD83) (code 6269); in Mexico, replaced by Mexican Datum of 1993 (code 1042).',
         ],
         'urn:ogc:def:datum:EPSG::6269' => [
             'name' => 'North American Datum 1983',
@@ -20356,7 +20385,7 @@ A coherent set of stations bordering the Gulf of Suez coordinated by Transit tra
             'conventional_rs' => null,
             'frame_reference_epoch' => null,
             'anchor_epoch' => null,
-            'extent_name' => 'USA - Hawaii - Tern Island and Sorel Atoll',
+            'extent_name' => 'USA - Hawaii NW islands - Tern Island',
             'ensemble_accuracy' => null,
             'help' => 'Fundamental point: station FRIG on tern island, station B4 on Sorol Atoll.
 Two independent astronomic determinations considered to be consistent through adoption of common transformation to WGS 84 (see tfm code 15795).',
@@ -20576,7 +20605,7 @@ Replaced by CIGD11 (datum code 1100).',
             'conventional_rs' => null,
             'frame_reference_epoch' => null,
             'anchor_epoch' => null,
-            'extent_name' => 'Pacific - Johnston Atoll',
+            'extent_name' => 'United States Minor Outlying Islands - Johnston Atoll',
             'ensemble_accuracy' => null,
             'help' => '',
         ],
@@ -20601,7 +20630,7 @@ Replaced by CIGD11 (datum code 1100).',
             'conventional_rs' => null,
             'frame_reference_epoch' => null,
             'anchor_epoch' => null,
-            'extent_name' => 'Midway Islands - Sand and Eastern Islands',
+            'extent_name' => 'United States Minor Outlying Islands - Midway Islands',
             'ensemble_accuracy' => null,
             'help' => '',
         ],
@@ -20970,8 +20999,8 @@ Replaces Hanoi 1972.',
             'anchor_epoch' => null,
             'extent_name' => 'Singapore',
             'ensemble_accuracy' => null,
-            'help' => 'Fundamental point: Base 7 at Pierce Reservoir. Latitude: 1°22\'02.9154"N, longitude: 103°49\'31.9752"E (of Greenwich).
-Replaces Kertau 1968 for cadastral purposes from August 2004.',
+            'help' => 'Fundamental point: BASE7 at Lower Peirce Reservoir. Latitude: 1°22\'02.9154"N, longitude: 103°49\'31.9752"E, ellipsoidal height 26.824m. Aligned to ITRF93 at epoch 1995.84 through station CSE (NTU Singapore) referenced to the IGS framework.
+SVY21 physically realised through the passive primary Integrated Survey Network (ISN), complemented by the active Singapore Satellite Positioning Reference Network (SiReNT) since 2006. Replaces Kertau 1968 for cadastral purposes from August 2004. Name changed from SVY95 to SVY21 in 2004.',
         ],
         'urn:ogc:def:datum:EPSG::6758' => [
             'name' => 'Jamaica 2001',

@@ -199,7 +199,8 @@ to Bonaire 2004 + Bonaire height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_BONAIRE_2004_PLUS_BONAIRE_HEIGHT),
-            geoidHeightCorrectionModelFile: GeoTiffBONGEO2004BonaireProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GeoTiffBONGEO2004BonaireProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10762'
         )
 
     "
@@ -413,7 +414,8 @@ to CSRN2025 (NAD83 2011) + COH88 2025 (NAVD88) height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_CSRN2025_NAD83_2011_PLUS_COH88_2025_NAVD88_HEIGHT),
-            geoidHeightCorrectionModelFile: GTXGEOID18CONUSProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GTXGEOID18CONUSProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10910'
         )
 
     "
@@ -594,7 +596,8 @@ to ETRF2014 (Geographic3D)
 
         $point->pointMotionNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_ETRF2014),
-            pointMotionVelocityGridFile: GeoTiffNKGRF17velEuropeProvider->provideGrid()
+            pointMotionVelocityGridFile: GeoTiffNKGRF17velEuropeProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::9069'
         )
 
     "
@@ -604,7 +607,8 @@ to ETRF2014 (Geographic3D)
 
         $point->pointMotionNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_ETRF2014),
-            pointMotionVelocityGridFile: GeoTiffNKGRF17velEuropeProvider->provideGrid()
+            pointMotionVelocityGridFile: GeoTiffNKGRF17velEuropeProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::9069'
         )
 
     "
@@ -878,7 +882,8 @@ to ETRS89 + BI height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightOSGM15(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_PLUS_BI_HEIGHT),
-            geoidHeightCorrectionModelFile: OSTN15OSGM15Provider->provideGrid()
+            geoidHeightCorrectionModelFile: OSTN15OSGM15Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4258'
         )
 
     "
@@ -888,7 +893,8 @@ to ETRS89 + BI height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_PLUS_BI_HEIGHT),
-            geoidHeightCorrectionModelFile: OSGM15BelfastProvider->provideGrid()
+            geoidHeightCorrectionModelFile: OSGM15BelfastProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4258'
         )
 
     "
@@ -898,7 +904,8 @@ to ETRS89 + BI height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_PLUS_BI_HEIGHT),
-            geoidHeightCorrectionModelFile: OSGM15MalinProvider->provideGrid()
+            geoidHeightCorrectionModelFile: OSGM15MalinProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4258'
         )
 
     "
@@ -916,7 +923,8 @@ to ETRS89 + DVR90(2023) height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_PLUS_DVR90_2023_HEIGHT),
-            geoidHeightCorrectionModelFile: GeoTiffDVR902023DenmarkProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GeoTiffDVR902023DenmarkProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4258'
         )
 
     "
@@ -934,7 +942,8 @@ to ETRS89 + ODN (Offshore) height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightOSGM15(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_PLUS_ODN_OFFSHORE_HEIGHT),
-            geoidHeightCorrectionModelFile: OSTN15OSGM15Provider->provideGrid()
+            geoidHeightCorrectionModelFile: OSTN15OSGM15Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4258'
         )
 
     "
@@ -1047,7 +1056,8 @@ to ETRS89-AUT [2002] + EVRF2000 Austria height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_AUT_2002_PLUS_EVRF2000_AUSTRIA_HEIGHT),
-            geoidHeightCorrectionModelFile: BEVHeightETRS89EVRF2000AustriaProvider->provideGrid()
+            geoidHeightCorrectionModelFile: BEVHeightETRS89EVRF2000AustriaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11057'
         )
 
     "
@@ -1065,7 +1075,8 @@ to EVRF2000 Austria height (Vertical)
 
         $point->geographic3DToGravityHeightFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_EVRF2000_AUSTRIA_HEIGHT),
-            geoidHeightCorrectionModelFile: BEVHeightETRS89EVRF2000AustriaProvider->provideGrid()
+            geoidHeightCorrectionModelFile: BEVHeightETRS89EVRF2000AustriaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11057'
         )
 
     "
@@ -1123,7 +1134,8 @@ to ETRS89-BEL [BEREF2011] + Ostend height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_BEL_BEREF2011_PLUS_OSTEND_HEIGHT),
-            geoidHeightCorrectionModelFile: DATETRS89OstendBelgiumProvider->provideGrid()
+            geoidHeightCorrectionModelFile: DATETRS89OstendBelgiumProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11215'
         )
 
     "
@@ -1277,7 +1289,8 @@ to ETRS89-CZE [2007] + Baltic 1957 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_CZE_2007_PLUS_BALTIC_1957_HEIGHT),
-            geoidHeightCorrectionModelFile: GTXETRS89Baltic1957CzechiaProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GTXETRS89Baltic1957CzechiaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11070'
         )
 
     "
@@ -1357,7 +1370,8 @@ to ETRS89-DEU [ETRS89/DREF91/2016] + DHHN2016 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_DEU_ETRS89_DREF91_2016_PLUS_DHHN2016_HEIGHT),
-            geoidHeightCorrectionModelFile: DATETRS89DHHN2016Provider->provideGrid()
+            geoidHeightCorrectionModelFile: DATETRS89DHHN2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10284'
         )
 
     "
@@ -1527,7 +1541,8 @@ to ETRS89-ESP [REGENTE] + Alboran height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_ESP_REGENTE_PLUS_ALBORAN_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPSpainProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPSpainProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11134'
         )
 
     "
@@ -1545,7 +1560,8 @@ to ETRS89-ESP [REGENTE] + Alicante height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_ESP_REGENTE_PLUS_ALICANTE_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPSpainProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPSpainProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11134'
         )
 
     "
@@ -1563,7 +1579,8 @@ to ETRS89-ESP [REGENTE] + Ceuta 2 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_ESP_REGENTE_PLUS_CEUTA_2_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPSpainProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPSpainProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11134'
         )
 
     "
@@ -1581,7 +1598,8 @@ to ETRS89-ESP [REGENTE] + Formentera height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_ESP_REGENTE_PLUS_FORMENTERA_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPSpainProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPSpainProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11134'
         )
 
     "
@@ -1599,7 +1617,8 @@ to ETRS89-ESP [REGENTE] + Ibiza height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_ESP_REGENTE_PLUS_IBIZA_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPSpainProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPSpainProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11134'
         )
 
     "
@@ -1617,7 +1636,8 @@ to ETRS89-ESP [REGENTE] + Mallorca height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_ESP_REGENTE_PLUS_MALLORCA_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPSpainProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPSpainProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11134'
         )
 
     "
@@ -1635,7 +1655,8 @@ to ETRS89-ESP [REGENTE] + Melilla height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_ESP_REGENTE_PLUS_MELILLA_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPSpainProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPSpainProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11134'
         )
 
     "
@@ -1653,7 +1674,8 @@ to ETRS89-ESP [REGENTE] + Menorca height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_ESP_REGENTE_PLUS_MENORCA_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPSpainProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPSpainProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11134'
         )
 
     "
@@ -1801,7 +1823,8 @@ to ETRS89-FIN [EUREF-FIN] + N2000 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_FIN_EUREF_FIN_PLUS_N2000_HEIGHT),
-            geoidHeightCorrectionModelFile: GeoTiffFIN2005N00FinlandProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GeoTiffFIN2005N00FinlandProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10690'
         )
 
     "
@@ -1811,7 +1834,8 @@ to ETRS89-FIN [EUREF-FIN] + N2000 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_FIN_EUREF_FIN_PLUS_N2000_HEIGHT),
-            geoidHeightCorrectionModelFile: GeoTiffFIN2023N2000FinlandProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GeoTiffFIN2023N2000FinlandProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10690'
         )
 
     "
@@ -1829,7 +1853,8 @@ to ETRS89-FIN [EUREF-FIN] + N60 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_FIN_EUREF_FIN_PLUS_N60_HEIGHT),
-            geoidHeightCorrectionModelFile: GeoTiffFIN2000FinlandProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GeoTiffFIN2000FinlandProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10690'
         )
 
     "
@@ -2062,7 +2087,8 @@ to ETRS89-FRA [RGF93 v2b] + NGF-IGN69 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_FRA_RGF93_V2B_PLUS_NGF_IGN69_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNFHeightRGF93v2bNGFIGN69FranceProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNFHeightRGF93v2bNGFIGN69FranceProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::9782'
         )
 
     "
@@ -2080,7 +2106,8 @@ to ETRS89-FRA [RGF93 v2b] + NGF-IGN78 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_FRA_RGF93_V2B_PLUS_NGF_IGN78_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNFHeightRGF93v2NGFIGN78CorsicaProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNFHeightRGF93v2NGFIGN78CorsicaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::9782'
         )
 
     "
@@ -2174,7 +2201,8 @@ to ETRS89-FRO [2008] + FVR09 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_FRO_2008_PLUS_FVR09_HEIGHT),
-            geoidHeightCorrectionModelFile: GeoTiffFVR09FaroeProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GeoTiffFVR09FaroeProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11087'
         )
 
     "
@@ -2248,7 +2276,8 @@ to ETRS89-GBR [OSNet v2009] + Douglas height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightOSGM15(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_GBR_OSNET_V2009_PLUS_DOUGLAS_HEIGHT),
-            geoidHeightCorrectionModelFile: OSTN15OSGM15Provider->provideGrid()
+            geoidHeightCorrectionModelFile: OSTN15OSGM15Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11009'
         )
 
     "
@@ -2266,7 +2295,8 @@ to ETRS89-GBR [OSNet v2009] + Lerwick height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightOSGM15(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_GBR_OSNET_V2009_PLUS_LERWICK_HEIGHT),
-            geoidHeightCorrectionModelFile: OSTN15OSGM15Provider->provideGrid()
+            geoidHeightCorrectionModelFile: OSTN15OSGM15Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11009'
         )
 
     "
@@ -2284,7 +2314,8 @@ to ETRS89-GBR [OSNet v2009] + ODN Orkney height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightOSGM15(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_GBR_OSNET_V2009_PLUS_ODN_ORKNEY_HEIGHT),
-            geoidHeightCorrectionModelFile: OSTN15OSGM15Provider->provideGrid()
+            geoidHeightCorrectionModelFile: OSTN15OSGM15Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11009'
         )
 
     "
@@ -2302,7 +2333,8 @@ to ETRS89-GBR [OSNet v2009] + ODN height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightOSGM15(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_GBR_OSNET_V2009_PLUS_ODN_HEIGHT),
-            geoidHeightCorrectionModelFile: OSTN15OSGM15Provider->provideGrid()
+            geoidHeightCorrectionModelFile: OSTN15OSGM15Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11009'
         )
 
     "
@@ -2320,7 +2352,8 @@ to ETRS89-GBR [OSNet v2009] + St. Marys height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightOSGM15(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_GBR_OSNET_V2009_PLUS_ST_MARYS_HEIGHT),
-            geoidHeightCorrectionModelFile: OSTN15OSGM15Provider->provideGrid()
+            geoidHeightCorrectionModelFile: OSTN15OSGM15Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11009'
         )
 
     "
@@ -2338,7 +2371,8 @@ to ETRS89-GBR [OSNet v2009] + Stornoway height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightOSGM15(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_GBR_OSNET_V2009_PLUS_STORNOWAY_HEIGHT),
-            geoidHeightCorrectionModelFile: OSTN15OSGM15Provider->provideGrid()
+            geoidHeightCorrectionModelFile: OSTN15OSGM15Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11009'
         )
 
     "
@@ -2544,7 +2578,8 @@ to ETRS89-HUN [ETRF2000] + EOMA 1980 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_HUN_ETRF2000_PLUS_EOMA_1980_HEIGHT),
-            geoidHeightCorrectionModelFile: GeoTiffBMEGeoid2014HungaryProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GeoTiffBMEGeoid2014HungaryProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11163'
         )
 
     "
@@ -2600,7 +2635,8 @@ to ETRS89-IRE [ETRF2000] + Belfast height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_IRE_ETRF2000_PLUS_BELFAST_HEIGHT),
-            geoidHeightCorrectionModelFile: OSGM15BelfastProvider->provideGrid()
+            geoidHeightCorrectionModelFile: OSGM15BelfastProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4173'
         )
 
     "
@@ -2618,7 +2654,8 @@ to ETRS89-IRE [ETRF2000] + Malin Head height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_IRE_ETRF2000_PLUS_MALIN_HEAD_HEIGHT),
-            geoidHeightCorrectionModelFile: OSGM15MalinProvider->provideGrid()
+            geoidHeightCorrectionModelFile: OSGM15MalinProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4173'
         )
 
     "
@@ -2774,7 +2811,8 @@ to ETRS89-LVA [LKS-2020] + Latvia 2000 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_LVA_LKS_2020_PLUS_LATVIA_2000_HEIGHT),
-            geoidHeightCorrectionModelFile: KMSLV142020LatviaProvider->provideGrid()
+            geoidHeightCorrectionModelFile: KMSLV142020LatviaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10305'
         )
 
     "
@@ -2830,7 +2868,8 @@ to ETRS89-LVA [LKS-92] + Latvia 2000 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_LVA_LKS_92_PLUS_LATVIA_2000_HEIGHT),
-            geoidHeightCorrectionModelFile: GeoTiffLV14LatviaProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GeoTiffLV14LatviaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4661'
         )
 
     "
@@ -2926,7 +2965,8 @@ to ETRS89-NLD [AGRS2010] + NAP height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_NLD_AGRS2010_PLUS_NAP_HEIGHT),
-            geoidHeightCorrectionModelFile: GTXETRS89NAPProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GTXETRS89NAPProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11037'
         )
 
     "
@@ -2982,7 +3022,8 @@ to ETRS89-NOR [EUREF89] + NN2000:2018 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_NOR_EUREF89_PLUS_NN2000_2018_HEIGHT),
-            geoidHeightCorrectionModelFile: KMSETRS89NN2000Provider->provideGrid()
+            geoidHeightCorrectionModelFile: KMSETRS89NN2000Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10875'
         )
 
     "
@@ -3000,7 +3041,8 @@ to ETRS89-NOR [EUREF89] + NN2000:2025 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_NOR_EUREF89_PLUS_NN2000_2025_HEIGHT),
-            geoidHeightCorrectionModelFile: GeoTiffHREF2025NN2000NorwayProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GeoTiffHREF2025NN2000NorwayProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10875'
         )
 
     "
@@ -3018,7 +3060,8 @@ to ETRS89-NOR [EUREF89] + NN54 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_NOR_EUREF89_PLUS_NN54_HEIGHT),
-            geoidHeightCorrectionModelFile: KMSETRS89NN1954Provider->provideGrid()
+            geoidHeightCorrectionModelFile: KMSETRS89NN1954Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10875'
         )
 
     "
@@ -3036,7 +3079,8 @@ to ETRS89-NOR [EUREF89] + SVD2006 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_NOR_EUREF89_PLUS_SVD2006_HEIGHT),
-            geoidHeightCorrectionModelFile: GeoTiffETRS89SVD2006SvalbardProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GeoTiffETRS89SVD2006SvalbardProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10875'
         )
 
     "
@@ -3054,7 +3098,8 @@ to ETRS89-NOR [EUREF89] + SVD2024 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_NOR_EUREF89_PLUS_SVD2024_HEIGHT),
-            geoidHeightCorrectionModelFile: KMSETRS89SVD2024SvalbardProvider->provideGrid()
+            geoidHeightCorrectionModelFile: KMSETRS89SVD2024SvalbardProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10875'
         )
 
     "
@@ -3200,7 +3245,8 @@ to ETRS89-POL [PL-ETRF2000] + Baltic 1986 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_POL_PL_ETRF2000_PLUS_BALTIC_1986_HEIGHT),
-            geoidHeightCorrectionModelFile: GUGiKHeightETRF2000Baltic1986PolandProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GUGiKHeightETRF2000Baltic1986PolandProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::9702'
         )
 
     "
@@ -3218,7 +3264,8 @@ to ETRS89-POL [PL-ETRF2000] + PL-EVRF2007 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_POL_PL_ETRF2000_PLUS_PL_EVRF2007_HEIGHT),
-            geoidHeightCorrectionModelFile: GUGiKHeightETRF2000EVRF2007PolandProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GUGiKHeightETRF2000EVRF2007PolandProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::9702'
         )
 
     "
@@ -3292,7 +3339,8 @@ to ETRS89-PRT [1995] + Cascais height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_PRT_1995_PLUS_CASCAIS_HEIGHT),
-            geoidHeightCorrectionModelFile: DATETRS89CascaisPortugalProvider->provideGrid()
+            geoidHeightCorrectionModelFile: DATETRS89CascaisPortugalProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11108'
         )
 
     "
@@ -3390,7 +3438,8 @@ to ETRS89-SVK [SKTRF09] + Baltic 1957 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_SVK_SKTRF09_PLUS_BALTIC_1957_HEIGHT),
-            geoidHeightCorrectionModelFile: GTXETRS89Baltic1957SlovakiaProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GTXETRS89Baltic1957SlovakiaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11076'
         )
 
     "
@@ -3408,7 +3457,8 @@ to ETRS89-SVK [SKTRF09] + EVRF2007 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_SVK_SKTRF09_PLUS_EVRF2007_HEIGHT),
-            geoidHeightCorrectionModelFile: GTXETRS89EVRF2007SlovakiaProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GTXETRS89EVRF2007SlovakiaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::11076'
         )
 
     "
@@ -3466,7 +3516,8 @@ to ETRS89-SVN [D96] + SVS2010 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ETRS89_SVN_D96_PLUS_SVS2010_HEIGHT),
-            geoidHeightCorrectionModelFile: KMSSlovenia1996SVS2010Provider->provideGrid()
+            geoidHeightCorrectionModelFile: KMSSlovenia1996SVS2010Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4765'
         )
 
     "
@@ -3618,7 +3669,8 @@ to GDA2020 + AHD height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_GDA2020_PLUS_AHD_HEIGHT),
-            geoidHeightCorrectionModelFile: GTXGDA2020AHDProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GTXGDA2020AHDProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::7844'
         )
 
     "
@@ -3636,7 +3688,8 @@ to GDA2020 + AVWS height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_GDA2020_PLUS_AVWS_HEIGHT),
-            geoidHeightCorrectionModelFile: GTXGDA2020AVWSProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GTXGDA2020AVWSProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::7844'
         )
 
     "
@@ -3674,7 +3727,8 @@ to GDA94 + AHD height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_GDA94_PLUS_AHD_HEIGHT),
-            geoidHeightCorrectionModelFile: GTXGDA94AHDProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GTXGDA94AHDProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4283'
         )
 
     "
@@ -3799,6 +3853,26 @@ to GDM2020 (Geographic2D)
 
     "
 
+GGD2015
+-------
+``Geographic3D::fromSRID(Geographic3D::EPSG_GGD2015)``
+
+to GGD2015 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: geographic3D to geographic2D
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::15593``
+    | Extent: World",".. code-block:: php
+
+        $point->threeDToTwoD(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_GGD2015)
+        )
+
+    "
+
 GR96
 ----
 ``Geographic3D::fromSRID(Geographic3D::EPSG_GR96)``
@@ -3832,7 +3906,8 @@ to GR96 + GVR2000 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_GR96_PLUS_GVR2000_HEIGHT),
-            geoidHeightCorrectionModelFile: GeoTiffGVR2000GreenlandProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GeoTiffGVR2000GreenlandProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4747'
         )
 
     "
@@ -3850,7 +3925,8 @@ to GR96 + GVR2016 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_GR96_PLUS_GVR2016_HEIGHT),
-            geoidHeightCorrectionModelFile: GeoTiffGVR2016GreenlandProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GeoTiffGVR2016GreenlandProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4747'
         )
 
     "
@@ -4364,7 +4440,8 @@ to ISN2016 + ISH2004 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ISN2016_PLUS_ISH2004_HEIGHT),
-            geoidHeightCorrectionModelFile: GTXISN2016ISH2004IcelandProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GTXISN2016ISH2004IcelandProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8086'
         )
 
     "
@@ -4442,7 +4519,8 @@ to ITRF2005 + SA LLD height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_ITRF2005_PLUS_SA_LLD_HEIGHT),
-            geoidHeightCorrectionModelFile: DATITRF2005SALLDProvider->provideGrid()
+            geoidHeightCorrectionModelFile: DATITRF2005SALLDProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8998'
         )
 
     "
@@ -4852,7 +4930,8 @@ to JGD2024 + JGD2011 (vertical) height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_JGD2024_PLUS_JGD2011_VERTICAL_HEIGHT),
-            geoidHeightCorrectionModelFile: GeoTiffGSIGEO2011JapanProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GeoTiffGSIGEO2011JapanProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::6668'
         )
 
     "
@@ -4870,7 +4949,8 @@ to JGD2024 + JGD2024 (vertical) height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_JGD2024_PLUS_JGD2024_VERTICAL_HEIGHT),
-            geoidHeightCorrectionModelFile: GeoTiffJPGEO2024JapanProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GeoTiffJPGEO2024JapanProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::6668'
         )
 
     "
@@ -5168,7 +5248,8 @@ to MAGNA-SIRGAS 2018 + COLGVD2023 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_MAGNA_SIRGAS_2018_PLUS_COLGVD2023_HEIGHT),
-            geoidHeightCorrectionModelFile: DATMAGNASIRGAS2018COLGVD2023Provider->provideGrid()
+            geoidHeightCorrectionModelFile: DATMAGNASIRGAS2018COLGVD2023Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::20046'
         )
 
     "
@@ -5229,7 +5310,8 @@ to EVRF2000 Austria height (Vertical)
 
         $point->geographic3DToGravityHeightFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_EVRF2000_AUSTRIA_HEIGHT),
-            geoidHeightCorrectionModelFile: BEVHeightMGIEVRF2000AustriaProvider->provideGrid()
+            geoidHeightCorrectionModelFile: BEVHeightMGIEVRF2000AustriaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4312'
         )
 
     "
@@ -5264,7 +5346,8 @@ to MGI + EVRF2000 Austria height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_MGI_PLUS_EVRF2000_AUSTRIA_HEIGHT),
-            geoidHeightCorrectionModelFile: BEVHeightMGIEVRF2000AustriaProvider->provideGrid()
+            geoidHeightCorrectionModelFile: BEVHeightMGIEVRF2000AustriaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4312'
         )
 
     "
@@ -5362,7 +5445,8 @@ to Mexico ITRF2008 + NAVD88 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_MEXICO_ITRF2008_PLUS_NAVD88_HEIGHT),
-            geoidHeightCorrectionModelFile: GeoTiffGGM10MexicoProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GeoTiffGGM10MexicoProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::6365'
         )
 
     "
@@ -5458,7 +5542,8 @@ to NAD83(2011) + NAVD88 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_NAD83_2011_PLUS_NAVD88_HEIGHT),
-            geoidHeightCorrectionModelFile: GTXGEOID18CONUSProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GTXGEOID18CONUSProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::6318'
         )
 
     "
@@ -5468,7 +5553,8 @@ to NAD83(2011) + NAVD88 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_NAD83_2011_PLUS_NAVD88_HEIGHT),
-            geoidHeightCorrectionModelFile: GTXGEOID12BAlaskaProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GTXGEOID12BAlaskaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::6318'
         )
 
     "
@@ -5486,7 +5572,8 @@ to NAD83(2011) + PRVD02 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_NAD83_2011_PLUS_PRVD02_HEIGHT),
-            geoidHeightCorrectionModelFile: GTXGEOID18PRVIProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GTXGEOID18PRVIProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::6318'
         )
 
     "
@@ -5504,7 +5591,8 @@ to NAD83(2011) + VIVD09 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_NAD83_2011_PLUS_VIVD09_HEIGHT),
-            geoidHeightCorrectionModelFile: GTXGEOID18PRVIProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GTXGEOID18PRVIProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::6318'
         )
 
     "
@@ -5700,7 +5788,8 @@ to NAD83(CSRS)v4 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V4),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8237'
         )
 
     "
@@ -5718,7 +5807,8 @@ to NAD83(CSRS)v6 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V6),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8237'
         )
 
     "
@@ -5736,7 +5826,8 @@ to NAD83(CSRS)v7 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V7),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8237'
         )
 
     "
@@ -5754,7 +5845,8 @@ to NAD83(CSRS)v8 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V8),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8237'
         )
 
     "
@@ -5846,7 +5938,8 @@ to NAD83(CSRS)v3 + CGVD2013a(1997) height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_NAD83_CSRS_V3_PLUS_CGVD2013A_1997_HEIGHT),
-            geoidHeightCorrectionModelFile: BYNNAD83CSRSCGG2013aProvider->provideGrid()
+            geoidHeightCorrectionModelFile: BYNNAD83CSRSCGG2013aProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8240'
         )
 
     "
@@ -5864,7 +5957,8 @@ to NAD83(CSRS)v4 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V4),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8240'
         )
 
     "
@@ -5882,7 +5976,8 @@ to NAD83(CSRS)v6 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V6),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8240'
         )
 
     "
@@ -5900,7 +5995,8 @@ to NAD83(CSRS)v7 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V7),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8240'
         )
 
     "
@@ -5918,7 +6014,8 @@ to NAD83(CSRS)v8 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V8),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8240'
         )
 
     "
@@ -5993,7 +6090,8 @@ to NAD83(CSRS)v2 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V2),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8237'
         )
 
     "
@@ -6011,7 +6109,8 @@ to NAD83(CSRS)v3 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V3),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8240'
         )
 
     "
@@ -6046,7 +6145,8 @@ to NAD83(CSRS)v4 + CGVD2013a(2002) height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_NAD83_CSRS_V4_PLUS_CGVD2013A_2002_HEIGHT),
-            geoidHeightCorrectionModelFile: BYNNAD83CSRSCGG2013aProvider->provideGrid()
+            geoidHeightCorrectionModelFile: BYNNAD83CSRSCGG2013aProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8246'
         )
 
     "
@@ -6064,7 +6164,8 @@ to NAD83(CSRS)v6 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V6),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8246'
         )
 
     "
@@ -6082,7 +6183,8 @@ to NAD83(CSRS)v7 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V7),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8246'
         )
 
     "
@@ -6100,7 +6202,8 @@ to NAD83(CSRS)v8 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V8),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8246'
         )
 
     "
@@ -6195,7 +6298,8 @@ to NAD83(CSRS)v2 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V2),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8237'
         )
 
     "
@@ -6213,7 +6317,8 @@ to NAD83(CSRS)v3 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V3),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8240'
         )
 
     "
@@ -6231,7 +6336,8 @@ to NAD83(CSRS)v4 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V4),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8246'
         )
 
     "
@@ -6266,7 +6372,8 @@ to NAD83(CSRS)v6 + CGVD2013a(2010) height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_NAD83_CSRS_V6_PLUS_CGVD2013A_2010_HEIGHT),
-            geoidHeightCorrectionModelFile: BYNNAD83CSRSCGG2013aProvider->provideGrid()
+            geoidHeightCorrectionModelFile: BYNNAD83CSRSCGG2013aProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8252'
         )
 
     "
@@ -6341,7 +6448,8 @@ to NAD83(CSRS)v2 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V2),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8237'
         )
 
     "
@@ -6359,7 +6467,8 @@ to NAD83(CSRS)v3 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V3),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8240'
         )
 
     "
@@ -6377,7 +6486,8 @@ to NAD83(CSRS)v4 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V4),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8246'
         )
 
     "
@@ -6469,7 +6579,8 @@ to NAD83(CSRS)v2 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V2),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8237'
         )
 
     "
@@ -6487,7 +6598,8 @@ to NAD83(CSRS)v3 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V3),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8240'
         )
 
     "
@@ -6505,7 +6617,8 @@ to NAD83(CSRS)v4 (Geographic3D)
 
         $point->geographic3DOffsetUsingNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V4),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8246'
         )
 
     "
@@ -6523,7 +6636,8 @@ to NAD83(CSRS)v8 (Geographic3D)
 
         $point->pointMotionNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V8),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10414'
         )
 
     "
@@ -6533,7 +6647,8 @@ to NAD83(CSRS)v8 (Geographic3D)
 
         $point->pointMotionNeuVelocityGrid(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_CSRS_V8),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv8CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10414'
         )
 
     "
@@ -6669,7 +6784,8 @@ to NAD83(MA11) + GUVD04 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_NAD83_MA11_PLUS_GUVD04_HEIGHT),
-            geoidHeightCorrectionModelFile: GTXGEOID12BGuamMIProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GTXGEOID12BGuamMIProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::6325'
         )
 
     "
@@ -6687,7 +6803,8 @@ to NAD83(MA11) + NMVD03 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_NAD83_MA11_PLUS_NMVD03_HEIGHT),
-            geoidHeightCorrectionModelFile: GTXGEOID12BGuamMIProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GTXGEOID12BGuamMIProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::6325'
         )
 
     "
@@ -6801,7 +6918,8 @@ to NAD83(PA11) + ASVD02 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_NAD83_PA11_PLUS_ASVD02_HEIGHT),
-            geoidHeightCorrectionModelFile: GTXGEOID12BAmericaSamoaProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GTXGEOID12BAmericaSamoaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::6322'
         )
 
     "
@@ -6899,7 +7017,8 @@ to NZGD2000 + NZVD2009 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_NZGD2000_PLUS_NZVD2009_HEIGHT),
-            geoidHeightCorrectionModelFile: GTXNZGeoid2009Provider->provideGrid()
+            geoidHeightCorrectionModelFile: GTXNZGeoid2009Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -6917,7 +7036,8 @@ to NZGD2000 + NZVD2016 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_NZGD2000_PLUS_NZVD2016_HEIGHT),
-            geoidHeightCorrectionModelFile: GTXNZGeoid2016Provider->provideGrid()
+            geoidHeightCorrectionModelFile: GTXNZGeoid2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -7071,7 +7191,8 @@ to POSGAR 2007 + SRVN16 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_POSGAR_2007_PLUS_SRVN16_HEIGHT),
-            geoidHeightCorrectionModelFile: KMSPOSGAR2007SRVN16Provider->provideGrid()
+            geoidHeightCorrectionModelFile: KMSPOSGAR2007SRVN16Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::5340'
         )
 
     "
@@ -7435,7 +7556,8 @@ to REGCAN95 + El Hierro height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_REGCAN95_PLUS_EL_HIERRO_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPCanaryIslandsProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPCanaryIslandsProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4081'
         )
 
     "
@@ -7453,7 +7575,8 @@ to REGCAN95 + Fuerteventura height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_REGCAN95_PLUS_FUERTEVENTURA_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPCanaryIslandsProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPCanaryIslandsProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4081'
         )
 
     "
@@ -7471,7 +7594,8 @@ to REGCAN95 + Gran Canaria height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_REGCAN95_PLUS_GRAN_CANARIA_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPCanaryIslandsProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPCanaryIslandsProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4081'
         )
 
     "
@@ -7489,7 +7613,8 @@ to REGCAN95 + La Gomera height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_REGCAN95_PLUS_LA_GOMERA_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPCanaryIslandsProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPCanaryIslandsProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4081'
         )
 
     "
@@ -7507,7 +7632,8 @@ to REGCAN95 + La Palma height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_REGCAN95_PLUS_LA_PALMA_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPCanaryIslandsProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPCanaryIslandsProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4081'
         )
 
     "
@@ -7525,7 +7651,8 @@ to REGCAN95 + Lanzarote height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_REGCAN95_PLUS_LANZAROTE_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPCanaryIslandsProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPCanaryIslandsProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4081'
         )
 
     "
@@ -7543,7 +7670,8 @@ to REGCAN95 + Tenerife height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_REGCAN95_PLUS_TENERIFE_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPCanaryIslandsProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPCanaryIslandsProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4081'
         )
 
     "
@@ -7562,26 +7690,6 @@ to Tenerife height (Vertical)
         $point->geographic3DToGravityHeightFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_TENERIFE_HEIGHT),
             geoidHeightCorrectionModelFile: IGNESHeightETRS89REDNAPCanaryIslandsProvider->provideGrid()
-        )
-
-    "
-
-REGVEN
-------
-``Geographic3D::fromSRID(Geographic3D::EPSG_REGVEN)``
-
-to REGVEN (Geographic2D)
-^^^^^^^^^^^^^^^^^^^^^^^^
-.. csv-table::
-    :header: "EPSG", "PHPCoord"
-    :widths: 40, 60
-
-    "| Name: geographic3D to geographic2D
-    | Code: ``urn:ogc:def:coordinateOperation:EPSG::15593``
-    | Extent: World",".. code-block:: php
-
-        $point->threeDToTwoD(
-            to: Geographic2D::fromSRID(Geographic2D::EPSG_REGVEN)
         )
 
     "
@@ -7762,7 +7870,8 @@ to RGAF09 + Guadeloupe 1988 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_RGAF09_PLUS_GUADELOUPE_1988_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNFHeightRGAF09Guadeloupe1988Provider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNFHeightRGAF09Guadeloupe1988Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::5489'
         )
 
     "
@@ -7780,7 +7889,8 @@ to RGAF09 + IGN 1988 LS height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_RGAF09_PLUS_IGN_1988_LS_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNFHeightRGAF09IGN1988LesSaintesProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNFHeightRGAF09IGN1988LesSaintesProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::5489'
         )
 
     "
@@ -7798,7 +7908,8 @@ to RGAF09 + IGN 1988 MG height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_RGAF09_PLUS_IGN_1988_MG_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNFHeightRGAF09IGN1988MarieGalanteProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNFHeightRGAF09IGN1988MarieGalanteProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::5489'
         )
 
     "
@@ -7816,7 +7927,8 @@ to RGAF09 + IGN 1988 SB height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_RGAF09_PLUS_IGN_1988_SB_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNFHeightRGAF09IGN1988SaintBarthelemy2023Provider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNFHeightRGAF09IGN1988SaintBarthelemy2023Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::5489'
         )
 
     "
@@ -7834,7 +7946,8 @@ to RGAF09 + IGN 1988 SM height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_RGAF09_PLUS_IGN_1988_SM_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNFHeightRGAF09IGN1988SaintMartin2023Provider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNFHeightRGAF09IGN1988SaintMartin2023Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::5489'
         )
 
     "
@@ -7852,7 +7965,8 @@ to RGAF09 + IGN 2008 LD height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_RGAF09_PLUS_IGN_2008_LD_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNFHeightRGAF09IGN2008LaDesiradeProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNFHeightRGAF09IGN2008LaDesiradeProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::5489'
         )
 
     "
@@ -7870,7 +7984,8 @@ to RGAF09 + Martinique 1987 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_RGAF09_PLUS_MARTINIQUE_1987_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNFHeightRGAF09Martinique1987Provider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNFHeightRGAF09Martinique1987Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::5489'
         )
 
     "
@@ -7963,7 +8078,8 @@ to RGFG95 + NGG1977 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_RGFG95_PLUS_NGG1977_HEIGHT),
-            geoidHeightCorrectionModelFile: GeoTiffGGGUY15FrenchGuianaProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GeoTiffGGGUY15FrenchGuianaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4624'
         )
 
     "
@@ -8113,7 +8229,8 @@ to RGM23 + IGN 2023 Mayotte height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_RGM23_PLUS_IGN_2023_MAYOTTE_HEIGHT),
-            geoidHeightCorrectionModelFile: GeoTiffGGM23v2MayotteProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GeoTiffGGM23v2MayotteProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10671'
         )
 
     "
@@ -8226,7 +8343,8 @@ to RGNC15 (lon-lat) + NGNC08 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_RGNC15_LON_LAT_PLUS_NGNC08_HEIGHT),
-            geoidHeightCorrectionModelFile: GeoTiffRANC15NewCaledoniaProvider->provideGrid()
+            geoidHeightCorrectionModelFile: GeoTiffRANC15NewCaledoniaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10312'
         )
 
     "
@@ -8299,7 +8417,8 @@ to RGNC91-93 + NGNC08 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_RGNC91_93_PLUS_NGNC08_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNFHeightRGNC9193NGNC08NewCaledoniaProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNFHeightRGNC9193NGNC08NewCaledoniaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4749'
         )
 
     "
@@ -8527,7 +8646,8 @@ to RGSPM06 + Danger 1950 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_RGSPM06_PLUS_DANGER_1950_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNFHeightRGSPM06Danger1950Provider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNFHeightRGSPM06Danger1950Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4463'
         )
 
     "
@@ -8677,7 +8797,8 @@ to RGWF96 + NGFA 2022 height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_RGWF96_PLUS_NGFA_2022_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNFHeightRGWF96NGFA2022FutunaProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNFHeightRGWF96NGFA2022FutunaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8900'
         )
 
     "
@@ -8825,7 +8946,8 @@ to RRAF 1991 + IGN 2008 LD height (Compound)
 
         $point->geographic3DTo2DPlusGravityHeightFromGrid(
             to: Compound::fromSRID(Compound::EPSG_RRAF_1991_PLUS_IGN_2008_LD_HEIGHT),
-            geoidHeightCorrectionModelFile: IGNFHeightWGS84IGN2008LaDesiradeProvider->provideGrid()
+            geoidHeightCorrectionModelFile: IGNFHeightWGS84IGN2008LaDesiradeProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4558'
         )
 
     "
@@ -9387,6 +9509,26 @@ to SIRGAS-Chile 2025 (Geographic2D)
 
     "
 
+SIRGAS-REGVEN
+-------------
+``Geographic3D::fromSRID(Geographic3D::EPSG_SIRGAS_REGVEN)``
+
+to SIRGAS-REGVEN (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: geographic3D to geographic2D
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::15593``
+    | Extent: World",".. code-block:: php
+
+        $point->threeDToTwoD(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_SIRGAS_REGVEN)
+        )
+
+    "
+
 SIRGAS-ROU98
 ------------
 ``Geographic3D::fromSRID(Geographic3D::EPSG_SIRGAS_ROU98)``
@@ -9463,6 +9605,49 @@ to SRGI2013 epoch 2021.0 (Geographic2D)
 
         $point->threeDToTwoD(
             to: Geographic2D::fromSRID(Geographic2D::EPSG_SRGI2013_EPOCH_2021_0)
+        )
+
+    "
+
+SVY21
+-----
+``Geographic3D::fromSRID(Geographic3D::EPSG_SVY21)``
+
+to SHD height (Vertical)
+^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SVY21 to SHD height
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::26012``
+    | Extent: Singapore",".. code-block:: php
+
+        $point->singaporeHeightSeparationModel(
+            to: Vertical::fromSRID(Vertical::EPSG_SHD_HEIGHT),
+            A0: new Coefficient(8.94184),
+            Au1v0: new Coefficient(2.08529),
+            Au0v1: new Coefficient(-0.16502),
+            Au2v0: new Coefficient(-0.661429),
+            Au0v2: new Coefficient(-0.139884),
+            Au6v1: new Coefficient(0.232462)
+        )
+
+    "
+
+
+to SVY21 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: geographic3D to geographic2D
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::15593``
+    | Extent: World",".. code-block:: php
+
+        $point->threeDToTwoD(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_SVY21)
         )
 
     "

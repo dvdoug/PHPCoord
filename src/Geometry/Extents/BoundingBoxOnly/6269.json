@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6269",
+    "title": "North America/USA - Missouri - Salem",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-91.91, 36.78], [-90.91000000000001, 36.78], [-90.91000000000001, 37.9], [-91.91, 37.9], [-91.91, 36.78]
+        ]
+    ]
+}

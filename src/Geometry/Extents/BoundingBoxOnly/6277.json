@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6277",
+    "title": "North America/USA - Missouri - Columbia",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-92.67999999999999, 38.18], [-91.53, 38.18], [-91.53, 39.35], [-92.67999999999999, 39.35], [-92.67999999999999, 38.18]
+        ]
+    ]
+}

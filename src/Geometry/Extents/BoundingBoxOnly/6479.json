@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6479",
+    "title": "North America/USA - South Dakota - Brookings",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-97.96, 43.74], [-96.35000000000001, 43.74], [-96.35000000000001, 44.65], [-97.96, 44.65], [-97.96, 43.74]
+        ]
+    ]
+}

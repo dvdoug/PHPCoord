@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6454",
+    "title": "North America/USA - Pennsylvania - Central",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-79.52, 39.62], [-76.12, 39.62], [-76.12, 42.11], [-79.52, 42.11], [-79.52, 39.62]
+        ]
+    ]
+}

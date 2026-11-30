@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6340",
+    "title": "North America/USA - North Dakota - Linton",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-100.77, 45.83], [-98.9, 45.83], [-98.9, 46.74], [-100.77, 46.74], [-100.77, 45.83]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6242",
+    "title": "North America/USA - Minnesota - Brainerd",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-94.89, 45.67], [-93.66000000000001, 45.67], [-93.66000000000001, 47.59], [-94.89, 47.59], [-94.89, 45.67]
+        ]
+    ]
+}

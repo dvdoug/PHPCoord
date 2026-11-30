@@ -1506,6 +1506,12 @@ class Geographic2D extends Geographic
     public const EPSG_GDM2020 = 'urn:ogc:def:crs:EPSG::12287';
 
     /**
+     * GGD2015
+     * Extent: Guyana.
+     */
+    public const EPSG_GGD2015 = 'urn:ogc:def:crs:EPSG::12523';
+
+    /**
      * GGRS87
      * Extent: Greece - onshore.
      */
@@ -1701,7 +1707,7 @@ class Geographic2D extends Geographic
 
     /**
      * Hartebeesthoek94
-     * Extent: Eswatini (Swaziland); Lesotho; South Africa
+     * Extent: South Africa - mainland onshore
      * Replaces Cape (code 4222) from 1999.
      */
     public const EPSG_HARTEBEESTHOEK94 = 'urn:ogc:def:crs:EPSG::4148';
@@ -3538,13 +3544,6 @@ class Geographic2D extends Geographic
     public const EPSG_REGCAN95 = 'urn:ogc:def:crs:EPSG::4081';
 
     /**
-     * REGVEN
-     * Extent: Venezuela
-     * Densification in Venezuela of SIRGAS.
-     */
-    public const EPSG_REGVEN = 'urn:ogc:def:crs:EPSG::4189';
-
-    /**
      * RGAF09
      * Extent: French Antilles - Guadeloupe (including Grande Terre, Basse Terre, Marie Galante, Les Saintes, Iles de
      * la Petite Terre, La Desirade); Martinique; St Barthélemy; St Martin
@@ -3897,7 +3896,8 @@ class Geographic2D extends Geographic
 
     /**
      * SHGD2015
-     * Extent: St Helena, Ascension and Tristan da Cunha - St Helena Island - onshore.
+     * Extent: St Helena, Ascension and Tristan da Cunha - St Helena Island - onshore
+     * Replaces Astro DOS 71 (code 4710) and St. Helena Tritan (code 7880) from 2015.
      */
     public const EPSG_SHGD2015 = 'urn:ogc:def:crs:EPSG::7886';
 
@@ -4083,6 +4083,13 @@ class Geographic2D extends Geographic
      * significant tectonic deformation.
      */
     public const EPSG_SIRGAS_CHILE_2025 = 'urn:ogc:def:crs:EPSG::11473';
+
+    /**
+     * SIRGAS-REGVEN
+     * Extent: Venezuela
+     * Densification in Venezuela of SIRGAS 1995.
+     */
+    public const EPSG_SIRGAS_REGVEN = 'urn:ogc:def:crs:EPSG::4189';
 
     /**
      * SIRGAS-ROU98
@@ -4456,7 +4463,7 @@ class Geographic2D extends Geographic
 
     /**
      * Tern Island 1961
-     * Extent: USA - Hawaii - Tern Island and Sorel Atoll.
+     * Extent: USA - Hawaii northwestern islands - Tern Island and Sorel Atoll.
      */
     public const EPSG_TERN_ISLAND_1961 = 'urn:ogc:def:crs:EPSG::4707';
 
@@ -4752,6 +4759,11 @@ class Geographic2D extends Geographic
      * is also used for the dependent projected CRS - see CRS code 3173.
      */
     public const EPSG_FK89 = 'urn:ogc:def:crs:EPSG::4753';
+
+    /**
+     * @deprecated use EPSG_SIRGAS_REGVEN instead
+     */
+    public const EPSG_REGVEN = 'urn:ogc:def:crs:EPSG::4189';
 
     /**
      * @deprecated use EPSG_ETRS89_BGR_BGS2005 instead

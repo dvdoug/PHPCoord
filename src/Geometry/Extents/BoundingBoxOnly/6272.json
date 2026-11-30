@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6272",
+    "title": "North America/USA - Missouri - St Charles",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-91.75, 38.43], [-90, 38.43], [-90, 39.25], [-91.75, 39.25], [-91.75, 38.43]
+        ]
+    ]
+}

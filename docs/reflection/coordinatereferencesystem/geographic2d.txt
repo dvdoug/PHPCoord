@@ -2994,6 +2994,20 @@ GDM2020
     CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::12287')
 
 
+GGD2015
+-------
+| Extent: Guyana
+
+.. code-block:: php
+
+    Geographic2D::fromSRID(Geographic2D::EPSG_GGD2015)
+    Geographic2D::fromSRID('urn:ogc:def:crs:EPSG::12523')
+    Geographic::fromSRID(Geographic2D::EPSG_GGD2015)
+    Geographic::fromSRID('urn:ogc:def:crs:EPSG::12523')
+    CoordinateReferenceSystem::fromSRID(Geographic2D::EPSG_GGD2015)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::12523')
+
+
 GGRS87
 ------
 | Extent: Greece - onshore
@@ -3391,7 +3405,7 @@ Replaces use of Indian 1960. Replaced by VN-2000 (CRS code 4756).
 
 Hartebeesthoek94
 ----------------
-| Extent: Eswatini (Swaziland); Lesotho; South Africa
+| Extent: South Africa - mainland onshore
 
 .. code-block:: php
 
@@ -7099,21 +7113,6 @@ REGCAN95
 
 Replaces Pico de las Nieves 1984 (PN84).
 
-REGVEN
-------
-| Extent: Venezuela
-
-.. code-block:: php
-
-    Geographic2D::fromSRID(Geographic2D::EPSG_REGVEN)
-    Geographic2D::fromSRID('urn:ogc:def:crs:EPSG::4189')
-    Geographic::fromSRID(Geographic2D::EPSG_REGVEN)
-    Geographic::fromSRID('urn:ogc:def:crs:EPSG::4189')
-    CoordinateReferenceSystem::fromSRID(Geographic2D::EPSG_REGVEN)
-    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::4189')
-
-Densification in Venezuela of SIRGAS.
-
 RGAF09
 ------
 | Extent: French Antilles - Guadeloupe (including Grande Terre, Basse Terre, Marie Galante, Les Saintes, Iles de la Petite Terre, La Desirade); Martinique; St Barthélemy; St Martin
@@ -7765,6 +7764,7 @@ SHGD2015
     CoordinateReferenceSystem::fromSRID(Geographic2D::EPSG_SHGD2015)
     CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::7886')
 
+Replaces Astro DOS 71 (code 4710) and St. Helena Tritan (code 7880) from 2015.
 
 SIGD61
 ------
@@ -8140,6 +8140,21 @@ SIRGAS-Chile 2025
     CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::11473')
 
 Densification within Chile of SIRGAS-CON at epoch 2025.00. Replaces SIRGAS-Chile 2021 (CRS code 20041) due to significant tectonic deformation.
+
+SIRGAS-REGVEN
+-------------
+| Extent: Venezuela
+
+.. code-block:: php
+
+    Geographic2D::fromSRID(Geographic2D::EPSG_SIRGAS_REGVEN)
+    Geographic2D::fromSRID('urn:ogc:def:crs:EPSG::4189')
+    Geographic::fromSRID(Geographic2D::EPSG_SIRGAS_REGVEN)
+    Geographic::fromSRID('urn:ogc:def:crs:EPSG::4189')
+    CoordinateReferenceSystem::fromSRID(Geographic2D::EPSG_SIRGAS_REGVEN)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::4189')
+
+Densification in Venezuela of SIRGAS 1995.
 
 SIRGAS-ROU98
 ------------
@@ -8924,7 +8939,7 @@ Replaced by Campo Inchauspe (geogCRS code 4221) for topographic mapping, use for
 
 Tern Island 1961
 ----------------
-| Extent: USA - Hawaii - Tern Island and Sorel Atoll
+| Extent: USA - Hawaii northwestern islands - Tern Island and Sorel Atoll
 
 .. code-block:: php
 

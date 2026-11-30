@@ -1979,6 +1979,7 @@ to NKG_ETRF14 (Geocentric)
         $point->geocentricTranslationsUsingNeuVelocityGrid(
             to: Geocentric::fromSRID(Geocentric::EPSG_NKG_ETRF14),
             pointMotionVelocityGridFile: GeoTiffNKGRF17velEuropeProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::9069',
             sourceEpoch: new Year(-999),
             targetEpoch: new Year(2000)
         )
@@ -3671,6 +3672,7 @@ to NKG_ETRF14 (Geocentric)
             zAxisRotation: new ArcSecond(0.00442969),
             scaleDifference: new PartsPerBillion(-3.136),
             pointMotionVelocityGridFile: GeoTiffNKGRF17velEuropeProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10807',
             sourceEpoch: new Year(2000),
             targetEpoch: new Year(2015.829)
         )
@@ -3862,6 +3864,7 @@ to NKG_ETRF14 (Geocentric)
             zAxisRotation: new ArcSecond(0.00472406),
             scaleDifference: new PartsPerBillion(3.191),
             pointMotionVelocityGridFile: GeoTiffNKGRF17velEuropeProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10807',
             sourceEpoch: new Year(2000),
             targetEpoch: new Year(1997.56)
         )
@@ -3909,6 +3912,7 @@ to NKG_ETRF14 (Geocentric)
             zAxisRotation: new ArcSecond(0.00403512),
             scaleDifference: new PartsPerBillion(5.29),
             pointMotionVelocityGridFile: GeoTiffNKGRF17velEuropeProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10807',
             sourceEpoch: new Year(2000),
             targetEpoch: new Year(1997)
         )
@@ -4692,6 +4696,7 @@ to NKG_ETRF14 (Geocentric)
             zAxisRotation: new ArcSecond(0.00276102),
             scaleDifference: new PartsPerBillion(-3.684),
             pointMotionVelocityGridFile: GeoTiffNKGRF17velEuropeProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10807',
             sourceEpoch: new Year(2000),
             targetEpoch: new Year(2003.75)
         )
@@ -4926,6 +4931,7 @@ to NKG_ETRF14 (Geocentric)
             zAxisRotation: new ArcSecond(0.0013038),
             scaleDifference: new PartsPerBillion(-2.789),
             pointMotionVelocityGridFile: GeoTiffNKGRF17velEuropeProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10807',
             sourceEpoch: new Year(2000),
             targetEpoch: new Year(2020.28)
         )
@@ -5766,6 +5772,7 @@ to NKG_ETRF14 (Geocentric)
             zAxisRotation: new ArcSecond(0.00150337),
             scaleDifference: new PartsPerBillion(3.002),
             pointMotionVelocityGridFile: GeoTiffNKGRF17velEuropeProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10807',
             sourceEpoch: new Year(2000),
             targetEpoch: new Year(1999.5)
         )
@@ -6392,6 +6399,90 @@ to GDM2020 (Geographic3D)
 
         $point->geographicGeocentric(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_GDM2020)
+        )
+
+    "
+
+GGD2015
+-------
+``Geocentric::fromSRID(Geocentric::EPSG_GGD2015)``
+
+to GGD2015 (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: geocentric to geographic3D
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::15592``
+    | Extent: World",".. code-block:: php
+
+        $point->geographicGeocentric(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_GGD2015)
+        )
+
+    "
+
+
+to ITRF2014 (Geocentric)
+^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: ITRF2014 to GGD2015 (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12529``
+    | Extent: Guyana",".. code-block:: php
+
+        $point->timeDependentPositionVectorTransformation(
+            to: Geocentric::fromSRID(Geocentric::EPSG_ITRF2014),
+            xAxisTranslation: new Millimetre(0),
+            yAxisTranslation: new Millimetre(0),
+            zAxisTranslation: new Millimetre(0),
+            xAxisRotation: new ArcSecond(0),
+            yAxisRotation: new ArcSecond(0),
+            zAxisRotation: new ArcSecond(0),
+            scaleDifference: new PartsPerBillion(0),
+            rateOfChangeOfXAxisTranslation: new Rate(new Millimetre(0), new Year(1)),
+            rateOfChangeOfYAxisTranslation: new Rate(new Millimetre(0), new Year(1)),
+            rateOfChangeOfZAxisTranslation: new Rate(new Millimetre(0), new Year(1)),
+            rateOfChangeOfXAxisRotation: new Rate(new ArcSecond(0.000203), new Year(1)),
+            rateOfChangeOfYAxisRotation: new Rate(new ArcSecond(0.000403), new Year(1)),
+            rateOfChangeOfZAxisRotation: new Rate(new ArcSecond(0.000121), new Year(1)),
+            rateOfChangeOfScaleDifference: new Rate(new PartsPerBillion(0), new Year(1)),
+            parameterReferenceEpoch: new Year(2015)
+        )
+
+    "
+
+
+to ITRF2020 (Geocentric)
+^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: ITRF2020 to GGD2015 (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12526``
+    | Extent: Guyana",".. code-block:: php
+
+        $point->timeDependentPositionVectorTransformation(
+            to: Geocentric::fromSRID(Geocentric::EPSG_ITRF2020),
+            xAxisTranslation: new Millimetre(35.98),
+            yAxisTranslation: new Millimetre(24.54),
+            zAxisTranslation: new Millimetre(5.6),
+            xAxisRotation: new ArcSecond(-0.000345),
+            yAxisRotation: new ArcSecond(0.001182),
+            zAxisRotation: new ArcSecond(-0.001645),
+            scaleDifference: new PartsPerBillion(-0.075),
+            rateOfChangeOfXAxisTranslation: new Rate(new Millimetre(0), new Year(1)),
+            rateOfChangeOfYAxisTranslation: new Rate(new Millimetre(0), new Year(1)),
+            rateOfChangeOfZAxisTranslation: new Rate(new Millimetre(0), new Year(1)),
+            rateOfChangeOfXAxisRotation: new Rate(new ArcSecond(0.000271), new Year(1)),
+            rateOfChangeOfYAxisRotation: new Rate(new ArcSecond(0.000261), new Year(1)),
+            rateOfChangeOfZAxisRotation: new Rate(new ArcSecond(0.00015), new Year(1)),
+            rateOfChangeOfScaleDifference: new Rate(new PartsPerBillion(0), new Year(1)),
+            parameterReferenceEpoch: new Year(2015)
         )
 
     "
@@ -10249,6 +10340,38 @@ to GDA94 (Geocentric)
     "
 
 
+to GGD2015 (Geocentric)
+^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: ITRF2014 to GGD2015 (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12529``
+    | Extent: Guyana",".. code-block:: php
+
+        $point->timeDependentPositionVectorTransformation(
+            to: Geocentric::fromSRID(Geocentric::EPSG_GGD2015),
+            xAxisTranslation: new Millimetre(0),
+            yAxisTranslation: new Millimetre(0),
+            zAxisTranslation: new Millimetre(0),
+            xAxisRotation: new ArcSecond(0),
+            yAxisRotation: new ArcSecond(0),
+            zAxisRotation: new ArcSecond(0),
+            scaleDifference: new PartsPerBillion(0),
+            rateOfChangeOfXAxisTranslation: new Rate(new Millimetre(0), new Year(1)),
+            rateOfChangeOfYAxisTranslation: new Rate(new Millimetre(0), new Year(1)),
+            rateOfChangeOfZAxisTranslation: new Rate(new Millimetre(0), new Year(1)),
+            rateOfChangeOfXAxisRotation: new Rate(new ArcSecond(0.000203), new Year(1)),
+            rateOfChangeOfYAxisRotation: new Rate(new ArcSecond(0.000403), new Year(1)),
+            rateOfChangeOfZAxisRotation: new Rate(new ArcSecond(0.000121), new Year(1)),
+            rateOfChangeOfScaleDifference: new Rate(new PartsPerBillion(0), new Year(1)),
+            parameterReferenceEpoch: new Year(2015)
+        )
+
+    "
+
+
 to IGS14 (Geocentric)
 ^^^^^^^^^^^^^^^^^^^^^
 .. csv-table::
@@ -11857,6 +11980,38 @@ to ETRS89-SVN [D96] (Geocentric)
             rateOfChangeOfYAxisRotation: new Rate(new ArcSecond(0.00049), new Year(1)),
             rateOfChangeOfZAxisRotation: new Rate(new ArcSecond(-0.000792), new Year(1)),
             rateOfChangeOfScaleDifference: new Rate(new PartsPerBillion(0.11), new Year(1)),
+            parameterReferenceEpoch: new Year(2015)
+        )
+
+    "
+
+
+to GGD2015 (Geocentric)
+^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: ITRF2020 to GGD2015 (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12526``
+    | Extent: Guyana",".. code-block:: php
+
+        $point->timeDependentPositionVectorTransformation(
+            to: Geocentric::fromSRID(Geocentric::EPSG_GGD2015),
+            xAxisTranslation: new Millimetre(35.98),
+            yAxisTranslation: new Millimetre(24.54),
+            zAxisTranslation: new Millimetre(5.6),
+            xAxisRotation: new ArcSecond(-0.000345),
+            yAxisRotation: new ArcSecond(0.001182),
+            zAxisRotation: new ArcSecond(-0.001645),
+            scaleDifference: new PartsPerBillion(-0.075),
+            rateOfChangeOfXAxisTranslation: new Rate(new Millimetre(0), new Year(1)),
+            rateOfChangeOfYAxisTranslation: new Rate(new Millimetre(0), new Year(1)),
+            rateOfChangeOfZAxisTranslation: new Rate(new Millimetre(0), new Year(1)),
+            rateOfChangeOfXAxisRotation: new Rate(new ArcSecond(0.000271), new Year(1)),
+            rateOfChangeOfYAxisRotation: new Rate(new ArcSecond(0.000261), new Year(1)),
+            rateOfChangeOfZAxisRotation: new Rate(new ArcSecond(0.00015), new Year(1)),
+            rateOfChangeOfScaleDifference: new Rate(new PartsPerBillion(0), new Year(1)),
             parameterReferenceEpoch: new Year(2015)
         )
 
@@ -17451,6 +17606,7 @@ to ETRF2014 (Geocentric)
         $point->geocentricTranslationsUsingNeuVelocityGrid(
             to: Geocentric::fromSRID(Geocentric::EPSG_ETRF2014),
             pointMotionVelocityGridFile: GeoTiffNKGRF17velEuropeProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::9069',
             sourceEpoch: new Year(-999),
             targetEpoch: new Year(2000)
         )
@@ -17478,6 +17634,7 @@ to ETRS89-DNK (Geocentric)
             zAxisRotation: new ArcSecond(0.00442969),
             scaleDifference: new PartsPerBillion(-3.136),
             pointMotionVelocityGridFile: GeoTiffNKGRF17velEuropeProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10807',
             sourceEpoch: new Year(2000),
             targetEpoch: new Year(2015.829)
         )
@@ -17505,6 +17662,7 @@ to ETRS89-EST [EST97] (Geocentric)
             zAxisRotation: new ArcSecond(0.00472406),
             scaleDifference: new PartsPerBillion(3.191),
             pointMotionVelocityGridFile: GeoTiffNKGRF17velEuropeProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10807',
             sourceEpoch: new Year(2000),
             targetEpoch: new Year(1997.56)
         )
@@ -17532,6 +17690,7 @@ to ETRS89-FIN [EUREF-FIN] (Geocentric)
             zAxisRotation: new ArcSecond(0.00403512),
             scaleDifference: new PartsPerBillion(5.29),
             pointMotionVelocityGridFile: GeoTiffNKGRF17velEuropeProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10807',
             sourceEpoch: new Year(2000),
             targetEpoch: new Year(1997)
         )
@@ -17559,6 +17718,7 @@ to ETRS89-LTU [LKS94] (Geocentric)
             zAxisRotation: new ArcSecond(0.00276102),
             scaleDifference: new PartsPerBillion(-3.684),
             pointMotionVelocityGridFile: GeoTiffNKGRF17velEuropeProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10807',
             sourceEpoch: new Year(2000),
             targetEpoch: new Year(2003.75)
         )
@@ -17586,6 +17746,7 @@ to ETRS89-LVA [LKS-2020] (Geocentric)
             zAxisRotation: new ArcSecond(0.0013038),
             scaleDifference: new PartsPerBillion(-2.789),
             pointMotionVelocityGridFile: GeoTiffNKGRF17velEuropeProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10807',
             sourceEpoch: new Year(2000),
             targetEpoch: new Year(2020.28)
         )
@@ -17634,6 +17795,7 @@ to ETRS89-SWE [SWEREF 99] (Geocentric)
             zAxisRotation: new ArcSecond(0.00150337),
             scaleDifference: new PartsPerBillion(3.002),
             pointMotionVelocityGridFile: GeoTiffNKGRF17velEuropeProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10807',
             sourceEpoch: new Year(2000),
             targetEpoch: new Year(1999.5)
         )
@@ -18332,26 +18494,6 @@ to REGCAN95 (Geographic3D)
 
     "
 
-REGVEN
-------
-``Geocentric::fromSRID(Geocentric::EPSG_REGVEN)``
-
-to REGVEN (Geographic3D)
-^^^^^^^^^^^^^^^^^^^^^^^^
-.. csv-table::
-    :header: "EPSG", "PHPCoord"
-    :widths: 40, 60
-
-    "| Name: geocentric to geographic3D
-    | Code: ``urn:ogc:def:coordinateOperation:EPSG::15592``
-    | Extent: World",".. code-block:: php
-
-        $point->geographicGeocentric(
-            to: Geographic3D::fromSRID(Geographic3D::EPSG_REGVEN)
-        )
-
-    "
-
 RGAF09
 ------
 ``Geocentric::fromSRID(Geocentric::EPSG_RGAF09)``
@@ -18448,7 +18590,8 @@ to RGNC15 (Geocentric)
 
         $point->pointMotionXyzVelocityGrid(
             to: Geocentric::fromSRID(Geocentric::EPSG_RGNC15),
-            pointMotionVelocityGridFile: IGNFXyzVelocityRGNC15Provider->provideGrid()
+            pointMotionVelocityGridFile: IGNFXyzVelocityRGNC15Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10312'
         )
 
     "
@@ -18458,7 +18601,8 @@ to RGNC15 (Geocentric)
 
         $point->pointMotionXyzVelocityGrid(
             to: Geocentric::fromSRID(Geocentric::EPSG_RGNC15),
-            pointMotionVelocityGridFile: IGNFXyzVelocityRGNC15Provider->provideGrid()
+            pointMotionVelocityGridFile: IGNFXyzVelocityRGNC15Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10312'
         )
 
     "
@@ -19758,6 +19902,26 @@ to SIRGAS-Chile 2025 (Geographic3D)
 
     "
 
+SIRGAS-REGVEN
+-------------
+``Geocentric::fromSRID(Geocentric::EPSG_SIRGAS_REGVEN)``
+
+to SIRGAS-REGVEN (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: geocentric to geographic3D
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::15592``
+    | Extent: World",".. code-block:: php
+
+        $point->geographicGeocentric(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_SIRGAS_REGVEN)
+        )
+
+    "
+
 SIRGAS-ROU98
 ------------
 ``Geocentric::fromSRID(Geocentric::EPSG_SIRGAS_ROU98)``
@@ -19834,6 +19998,26 @@ to SRGI2013 epoch 2021.0 (Geographic3D)
 
         $point->geographicGeocentric(
             to: Geographic3D::fromSRID(Geographic3D::EPSG_SRGI2013_EPOCH_2021_0)
+        )
+
+    "
+
+SVY21
+-----
+``Geocentric::fromSRID(Geocentric::EPSG_SVY21)``
+
+to SVY21 (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: geocentric to geographic3D
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::15592``
+    | Extent: World",".. code-block:: php
+
+        $point->geographicGeocentric(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_SVY21)
         )
 
     "

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6440",
+    "title": "North America/USA - Oklahoma - Elk City",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-100.11, 34.92], [-99.26, 34.92], [-99.26, 36.7], [-100.11, 36.7], [-100.11, 34.92]
+        ]
+    ]
+}

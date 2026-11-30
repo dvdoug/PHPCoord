@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6480",
+    "title": "North America/USA - South Dakota - Sioux Falls",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-97.71, 42.98], [-96.33000000000001, 42.98], [-96.33000000000001, 43.95], [-97.71, 43.95], [-97.71, 42.98]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6252",
+    "title": "North America/USA - Minnesota - Canby",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-96.55999999999999, 44.44], [-95.26, 44.44], [-95.26, 45.04], [-96.55999999999999, 45.04], [-96.55999999999999, 44.44]
+        ]
+    ]
+}

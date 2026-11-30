@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6336",
+    "title": "North America/USA - North Dakota - Bismarck",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-102.19999999999999, 46.18], [-99.34, 46.18], [-99.34, 47.43], [-102.19999999999999, 47.43], [-102.19999999999999, 46.18]
+        ]
+    ]
+}

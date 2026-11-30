@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6522",
+    "title": "North America/USA - Texas - Titus",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-95.77, 32.41], [-94.55000000000001, 32.41], [-94.55000000000001, 34.07], [-95.77, 34.07], [-95.77, 32.41]
+        ]
+    ]
+}

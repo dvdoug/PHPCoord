@@ -436,8 +436,8 @@ trait Geographic2DSRIDData
             'coordinate_system' => 'urn:ogc:def:cs:EPSG::6422',
             'base_crs' => 'urn:ogc:def:crs:EPSG::4941',
             'datum' => 'urn:ogc:def:datum:EPSG::6148',
-            'extent' => ['urn:ogc:def:area:EPSG::4540'],
-            'extent_name' => 'Africa - South Africa, Lesotho and Eswatini',
+            'extent' => ['urn:ogc:def:area:EPSG::3309'],
+            'extent_name' => 'South Africa - onshore',
             'scope' => [
                 1183,
             ],
@@ -864,7 +864,7 @@ trait Geographic2DSRIDData
             'help' => 'Replaced by 1975 Mapping Adjustment alias TM75. See CRS code 4300.',
         ],
         'urn:ogc:def:crs:EPSG::4189' => [
-            'name' => 'REGVEN',
+            'name' => 'SIRGAS-REGVEN',
             'coordinate_system' => 'urn:ogc:def:cs:EPSG::6422',
             'base_crs' => 'urn:ogc:def:crs:EPSG::4963',
             'datum' => 'urn:ogc:def:datum:EPSG::6189',
@@ -873,7 +873,7 @@ trait Geographic2DSRIDData
             'scope' => [
                 1183,
             ],
-            'help' => 'Densification in Venezuela of SIRGAS.',
+            'help' => 'Densification in Venezuela of SIRGAS 1995.',
         ],
         'urn:ogc:def:crs:EPSG::4190' => [
             'name' => 'POSGAR 98',
@@ -3437,7 +3437,7 @@ trait Geographic2DSRIDData
             'base_crs' => null,
             'datum' => 'urn:ogc:def:datum:EPSG::6707',
             'extent' => ['urn:ogc:def:area:EPSG::3181'],
-            'extent_name' => 'USA - Hawaii - Tern Island and Sorel Atoll',
+            'extent_name' => 'USA - Hawaii NW islands - Tern Island',
             'scope' => [
                 1160,
             ],
@@ -3653,7 +3653,7 @@ trait Geographic2DSRIDData
             'base_crs' => null,
             'datum' => 'urn:ogc:def:datum:EPSG::6725',
             'extent' => ['urn:ogc:def:area:EPSG::3201'],
-            'extent_name' => 'Pacific - Johnston Atoll',
+            'extent_name' => 'United States Minor Outlying Islands - Johnston Atoll',
             'scope' => [
                 1160,
             ],
@@ -3677,7 +3677,7 @@ trait Geographic2DSRIDData
             'base_crs' => null,
             'datum' => 'urn:ogc:def:datum:EPSG::6727',
             'extent' => ['urn:ogc:def:area:EPSG::3202'],
-            'extent_name' => 'Midway Islands - Sand and Eastern Islands',
+            'extent_name' => 'United States Minor Outlying Islands - Midway Islands',
             'scope' => [
                 1160,
             ],
@@ -4022,7 +4022,7 @@ trait Geographic2DSRIDData
         'urn:ogc:def:crs:EPSG::4757' => [
             'name' => 'SVY21',
             'coordinate_system' => 'urn:ogc:def:cs:EPSG::6422',
-            'base_crs' => null,
+            'base_crs' => 'urn:ogc:def:crs:EPSG::26011',
             'datum' => 'urn:ogc:def:datum:EPSG::6757',
             'extent' => ['urn:ogc:def:area:EPSG::1210'],
             'extent_name' => 'Singapore',
@@ -5145,7 +5145,7 @@ trait Geographic2DSRIDData
             'scope' => [
                 1183,
             ],
-            'help' => '',
+            'help' => 'Replaces Astro DOS 71 (code 4710) and St. Helena Tritan (code 7880) from 2015.',
         ],
         'urn:ogc:def:crs:EPSG::8042' => [
             'name' => 'Gusterberg (Ferro)',
@@ -7749,6 +7749,18 @@ trait Geographic2DSRIDData
             'extent_name' => 'Malaysia',
             'scope' => [
                 1183,
+            ],
+            'help' => '',
+        ],
+        'urn:ogc:def:crs:EPSG::12523' => [
+            'name' => 'GGD2015',
+            'coordinate_system' => 'urn:ogc:def:cs:EPSG::6422',
+            'base_crs' => 'urn:ogc:def:crs:EPSG::12522',
+            'datum' => 'urn:ogc:def:datum:EPSG::1474',
+            'extent' => ['urn:ogc:def:area:EPSG::1114'],
+            'extent_name' => 'Guyana',
+            'scope' => [
+                1026,
             ],
             'help' => '',
         ],

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6151",
+    "title": "North America/USA - Arkansas - SPCS 15",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-93.22, 32.9], [-91.85000000000001, 32.9], [-91.85000000000001, 33.93], [-93.22, 33.93], [-93.22, 32.9]
+        ]
+    ]
+}

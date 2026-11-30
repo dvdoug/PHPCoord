@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6271",
+    "title": "North America/USA - Missouri - Washington",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-91.75, 38.05], [-90.63000000000001, 38.05], [-90.63000000000001, 38.82], [-91.75, 38.82], [-91.75, 38.05]
+        ]
+    ]
+}

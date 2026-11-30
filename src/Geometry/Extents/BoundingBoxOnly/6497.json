@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6497",
+    "title": "North America/USA - Texas - Frio",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-99.52, 27.93], [-98.7, 27.93], [-98.7, 29.200000000000003], [-99.52, 29.200000000000003], [-99.52, 27.93]
+        ]
+    ]
+}

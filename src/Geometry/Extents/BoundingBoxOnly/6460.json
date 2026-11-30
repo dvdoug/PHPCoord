@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6460",
+    "title": "North America/USA - South Dakota - Sturgis",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-103.67999999999999, 44.04], [-102.9, 44.04], [-102.9, 44.71], [-103.67999999999999, 44.71], [-103.67999999999999, 44.04]
+        ]
+    ]
+}

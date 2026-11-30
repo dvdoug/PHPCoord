@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6475",
+    "title": "North America/USA - South Dakota - Webster",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-98.08999999999999, 45.05], [-97.12, 45.05], [-97.12, 46.04], [-98.08999999999999, 46.04], [-98.08999999999999, 45.05]
+        ]
+    ]
+}

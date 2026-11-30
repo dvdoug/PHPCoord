@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6324",
+    "title": "North America/USA - Nebraska - Nebraska City",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-96.57, 39.89], [-95.2, 39.89], [-95.2, 41.17], [-96.57, 41.17], [-96.57, 39.89]
+        ]
+    ]
+}

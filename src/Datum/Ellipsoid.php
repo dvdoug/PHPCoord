@@ -84,8 +84,8 @@ class Ellipsoid
     /**
      * Clarke 1866
      * Original definition a=20926062 and b=20855121 (British) feet. Uses Clarke's 1865 inch-metre ratio of 39.370432
-     * to obtain metres. (Metric value then converted to US survey feet for use in the US and international feet for
-     * use in Cayman Islands).
+     * to obtain metres. Metric value then converted to US survey feet for use in the US and international feet for use
+     * in Cayman Islands.
      */
     public const EPSG_CLARKE_1866 = 'urn:ogc:def:ellipsoid:EPSG::7008';
 
@@ -323,8 +323,8 @@ class Ellipsoid
 
     /**
      * Struve 1860
-     * Original definition of semi-major axis given as 3272539 toise.  In "Ellipsoidisch Parameter der Erdfigur
-     * (1800-1950)" , Strasser suggests a conversion factor of 1.94903631 which gives a=6378297.337 metres.
+     * Original definition of semi-major axis given as 3272539 toise. In "Ellipsoidische Parameter der Erdfigur
+     * (1800-1950)", Strasser suggests a conversion factor of 1.94903631 which gives a=6378297.337 metres.
      */
     public const EPSG_STRUVE_1860 = 'urn:ogc:def:ellipsoid:EPSG::7028';
 
@@ -427,7 +427,7 @@ class Ellipsoid
             'semi_major_axis' => 6378206.4,
             'semi_minor_axis' => 6356583.8,
             'uom' => 'urn:ogc:def:uom:EPSG::9001',
-            'help' => 'Original definition a=20926062 and b=20855121 (British) feet. Uses Clarke\'s 1865 inch-metre ratio of 39.370432 to obtain metres. (Metric value then converted to US survey feet for use in the US and international feet for use in Cayman Islands).',
+            'help' => 'Original definition a=20926062 and b=20855121 (British) feet. Uses Clarke\'s 1865 inch-metre ratio of 39.370432 to obtain metres. Metric value then converted to US survey feet for use in the US and international feet for use in Cayman Islands.',
         ],
         'urn:ogc:def:ellipsoid:EPSG::7010' => [
             'name' => 'Clarke 1880 (Benoit)',
@@ -539,7 +539,7 @@ class Ellipsoid
             'semi_major_axis' => 6378298.3,
             'semi_minor_axis' => 6356657.142669562,
             'uom' => 'urn:ogc:def:uom:EPSG::9001',
-            'help' => 'Original definition of semi-major axis given as 3272539 toise.  In "Ellipsoidisch Parameter der Erdfigur (1800-1950)" , Strasser suggests a conversion factor of 1.94903631 which gives a=6378297.337 metres.',
+            'help' => 'Original definition of semi-major axis given as 3272539 toise. In "Ellipsoidische Parameter der Erdfigur (1800-1950)", Strasser suggests a conversion factor of 1.94903631 which gives a=6378297.337 metres.',
         ],
         'urn:ogc:def:ellipsoid:EPSG::7029' => [
             'name' => 'War Office',

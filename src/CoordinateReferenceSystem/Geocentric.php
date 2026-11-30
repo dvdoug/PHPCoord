@@ -690,6 +690,12 @@ class Geocentric extends CoordinateReferenceSystem
     public const EPSG_GDM2020 = 'urn:ogc:def:crs:EPSG::12285';
 
     /**
+     * GGD2015
+     * Extent: Guyana.
+     */
+    public const EPSG_GGD2015 = 'urn:ogc:def:crs:EPSG::12521';
+
+    /**
      * GR96
      * Extent: Greenland.
      */
@@ -721,7 +727,7 @@ class Geocentric extends CoordinateReferenceSystem
 
     /**
      * Hartebeesthoek94
-     * Extent: Eswatini (Swaziland); Lesotho; South Africa.
+     * Extent: South Africa - mainland onshore.
      */
     public const EPSG_HARTEBEESTHOEK94 = 'urn:ogc:def:crs:EPSG::4940';
 
@@ -1435,13 +1441,6 @@ class Geocentric extends CoordinateReferenceSystem
     public const EPSG_REGCAN95 = 'urn:ogc:def:crs:EPSG::4079';
 
     /**
-     * REGVEN
-     * Extent: Venezuela
-     * Densification in Venezuela of SIRGAS.
-     */
-    public const EPSG_REGVEN = 'urn:ogc:def:crs:EPSG::4962';
-
-    /**
      * RGAF09
      * Extent: French Antilles - Guadeloupe (including Grande Terre, Basse Terre, Marie Galante, Les Saintes, Iles de
      * la Petite Terre, La Desirade); Martinique; St Barthélemy; St Martin
@@ -1554,7 +1553,8 @@ class Geocentric extends CoordinateReferenceSystem
 
     /**
      * SHGD2015
-     * Extent: St Helena, Ascension and Tristan da Cunha - St Helena Island - onshore.
+     * Extent: St Helena, Ascension and Tristan da Cunha - St Helena Island - onshore
+     * Replaces St. Helena Tritan (code 7879) from 2015.
      */
     public const EPSG_SHGD2015 = 'urn:ogc:def:crs:EPSG::7884';
 
@@ -1733,6 +1733,13 @@ class Geocentric extends CoordinateReferenceSystem
     public const EPSG_SIRGAS_CHILE_2025 = 'urn:ogc:def:crs:EPSG::11471';
 
     /**
+     * SIRGAS-REGVEN
+     * Extent: Venezuela
+     * Densification in Venezuela of SIRGAS 1995.
+     */
+    public const EPSG_SIRGAS_REGVEN = 'urn:ogc:def:crs:EPSG::4962';
+
+    /**
      * SIRGAS-ROU98
      * Extent: Uruguay.
      */
@@ -1761,6 +1768,12 @@ class Geocentric extends CoordinateReferenceSystem
      * 2025-02-25T14:10Z.
      */
     public const EPSG_SRGI2013_EPOCH_2021_0 = 'urn:ogc:def:crs:EPSG::11029';
+
+    /**
+     * SVY21
+     * Extent: Singapore.
+     */
+    public const EPSG_SVY21 = 'urn:ogc:def:crs:EPSG::26010';
 
     /**
      * Saba
@@ -1918,6 +1931,11 @@ class Geocentric extends CoordinateReferenceSystem
      * Extent: Yemen.
      */
     public const EPSG_YEMEN_NGN96 = 'urn:ogc:def:crs:EPSG::4980';
+
+    /**
+     * @deprecated use EPSG_SIRGAS_REGVEN instead
+     */
+    public const EPSG_REGVEN = 'urn:ogc:def:crs:EPSG::4962';
 
     /**
      * @deprecated use EPSG_ETRS89_BGR_BGS2005 instead

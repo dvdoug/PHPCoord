@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6482",
+    "title": "North America/USA - Texas - Atascosa",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-98.91, 27.95], [-97.7, 27.95], [-97.7, 29.360000000000003], [-98.91, 29.360000000000003], [-98.91, 27.95]
+        ]
+    ]
+}

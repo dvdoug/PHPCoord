@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6509",
+    "title": "North America/USA - Texas - Maverick",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-100.77, 28.09], [-99.29, 28.09], [-99.29, 29.200000000000003], [-100.77, 29.200000000000003], [-100.77, 28.09]
+        ]
+    ]
+}

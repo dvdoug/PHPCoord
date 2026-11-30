@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6466",
+    "title": "North America/USA - South Dakota - Oahe",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-101.61, 43.6], [-99.79, 43.6], [-99.79, 45.58], [-101.61, 45.58], [-101.61, 43.6]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6446",
+    "title": "North America/USA - Oklahoma - Ardmore",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-97.77, 33.61], [-96.72, 33.61], [-96.72, 34.96], [-97.77, 34.96], [-97.77, 33.61]
+        ]
+    ]
+}

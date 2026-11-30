@@ -72,6 +72,7 @@ use function max;
 use function sin;
 use function sinh;
 use function sqrt;
+use function sscanf;
 use function str_replace;
 use function tan;
 
@@ -2492,6 +2493,40 @@ class GeographicPoint extends Point implements ConvertiblePoint
         return VerticalPoint::create(
             $to,
             $this->height->subtract($geoidHeight),
+            $this->getCoordinateEpoch()
+        );
+    }
+
+    /**
+     * Singapore height separation model.
+     * GN 7-2 §4.12.4: the SGeoid09 separation N* is a polynomial in normalised SVY21 / Singapore TM grid coordinates,
+     * n = (N − 25542.573) / 24037.684 and e = (E − 4813.123) / 43462.405, with U = e and V = n in the §4.7 power
+     * coefficient nomenclature. Gravity-related height H = h − N*.
+     * @param array<string, Coefficient> $powerCoefficients
+     */
+    public function singaporeHeightSeparationModel(
+        Vertical $to,
+        Scale $A0,
+        array $powerCoefficients
+    ): VerticalPoint {
+        assert($this->height instanceof Length);
+        $svy21SingaporeTM = Projected::fromSRID(Projected::EPSG_SVY21_SINGAPORE_TM);
+
+        /** @var ProjectedPoint $projected */
+        $projected = $this->performOperation('urn:ogc:def:coordinateOperation:EPSG::19864', $svy21SingaporeTM, false, new Metre(0)); // Singapore Transverse Mercator
+
+        $U = ($projected->getEasting()->asMetres()->getValue() - 4813.123) / 43462.405;
+        $V = ($projected->getNorthing()->asMetres()->getValue() - 25542.573) / 24037.684;
+
+        $separation = $A0->getValue();
+        foreach ($powerCoefficients as $coefficientName => $coefficientValue) {
+            sscanf($coefficientName, 'Au%dv%d', $uPower, $vPower);
+            $separation += $coefficientValue->getValue() * $U ** $uPower * $V ** $vPower;
+        }
+
+        return VerticalPoint::create(
+            $to,
+            $this->height->subtract(new Metre($separation)),
             $this->getCoordinateEpoch()
         );
     }

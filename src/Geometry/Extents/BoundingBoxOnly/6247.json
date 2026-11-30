@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6247",
+    "title": "North America/USA - Minnesota - St Cloud",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-95.24, 44.87], [-93.4, 44.87], [-93.4, 45.93], [-95.24, 45.93], [-95.24, 44.87]
+        ]
+    ]
+}

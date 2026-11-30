@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6342",
+    "title": "North America/USA - North Dakota - Fargo",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-98.14, 45.83], [-96.45, 45.83], [-96.45, 47.34], [-98.14, 47.34], [-98.14, 45.83]
+        ]
+    ]
+}

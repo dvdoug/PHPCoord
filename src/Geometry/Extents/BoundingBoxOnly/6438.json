@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6438",
+    "title": "North America/USA - Oklahoma - Miami",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-95.91, 36.4], [-94.51, 36.4], [-94.51, 37.1], [-95.91, 37.1], [-95.91, 36.4]
+        ]
+    ]
+}

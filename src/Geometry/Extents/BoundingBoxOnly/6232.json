@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6232",
+    "title": "North America/USA - Minnesota - Cook",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-91.14, 47.14], [-89.38000000000001, 47.14], [-89.38000000000001, 48.35], [-91.14, 48.35], [-91.14, 47.14]
+        ]
+    ]
+}

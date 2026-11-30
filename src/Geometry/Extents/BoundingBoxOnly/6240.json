@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6240",
+    "title": "North America/USA - Minnesota - Fergus Falls",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-96.39, 46], [-95.04, 46], [-95.04, 46.82], [-96.39, 46.82], [-96.39, 46]
+        ]
+    ]
+}

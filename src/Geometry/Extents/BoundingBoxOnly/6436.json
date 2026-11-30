@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6436",
+    "title": "North America/USA - Oklahoma - Enid",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-98.22, 36.05], [-96.64, 36.05], [-96.64, 37.1], [-98.22, 37.1], [-98.22, 36.05]
+        ]
+    ]
+}

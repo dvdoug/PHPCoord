@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6469",
+    "title": "North America/USA - South Dakota - Pierre",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-100.83, 43.99], [-99.47, 43.99], [-99.47, 45.35], [-100.83, 45.35], [-100.83, 43.99]
+        ]
+    ]
+}

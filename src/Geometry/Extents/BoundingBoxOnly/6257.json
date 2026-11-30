@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6257",
+    "title": "North America/USA - Minnesota - Cannon River",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-93.63, 44], [-91.75, 44], [-91.75, 44.82], [-93.63, 44.82], [-93.63, 44]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6245",
+    "title": "North America/USA - Minnesota - Wheaton",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-96.96, 45.07], [-95.64, 45.07], [-95.64, 46.21], [-96.96, 46.21], [-96.96, 45.07]
+        ]
+    ]
+}

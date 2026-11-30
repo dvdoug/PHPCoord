@@ -44,9 +44,9 @@
 2154	6171	ETRS89-FRA [RGF93 v1]	ETRS89-FRA [RGF93 v1] / Lambert-93		France
 2165	6143	Abidjan 1987	Abidjan 1987 / TM 5 NW	Cote d'Ivoire / TM 5 NW; Port Bouet / TM 5 NW	Cote d'Ivoire (Ivory Coast) - offshore
 2193	6167	NZGD2000	NZGD2000 / New Zealand Transverse Mercator 2000	NZGD2000 / NZTM; NZGD2000 / New Zealand Transverse Mercator; NZGD2000 / NZTM2000	New Zealand - onshore
-2201	6189	REGVEN	REGVEN / UTM zone 18N		Venezuela - west of 72°W
-2202	6189	REGVEN	REGVEN / UTM zone 19N		Venezuela - 72°W and 66°W
-2203	6189	REGVEN	REGVEN / UTM zone 20N		Venezuela - east of 66°W
+2201	6189	SIRGAS-REGVEN	SIRGAS-REGVEN / UTM zone 18N		Venezuela - west of 72°W
+2202	6189	SIRGAS-REGVEN	SIRGAS-REGVEN / UTM zone 19N		Venezuela - 72°W and 66°W
+2203	6189	SIRGAS-REGVEN	SIRGAS-REGVEN / UTM zone 20N		Venezuela - east of 66°W
 2215	6193	Manoca 1962	Manoca 1962 / UTM zone 32N	Manoca 1962 / UTM 32N	Cameroon - coastal area
 2253	6269	NAD83	NAD83 / Michigan South (ft)	NAD83 / Michigan S (ft)	USA - Michigan - SPCS - S	Check UoM
 2278	6269	NAD83	NAD83 / Texas South Central (ftUS)	NAD83 / Texas SC (ftUS)	USA - Texas - SPCS83 - SC	Check UoM

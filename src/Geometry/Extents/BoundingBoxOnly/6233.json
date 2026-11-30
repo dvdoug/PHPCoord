@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6233",
+    "title": "North America/USA - Minnesota - Middle River",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-97.27, 48.07], [-95.49000000000001, 48.07], [-95.49000000000001, 48.65], [-97.27, 48.65], [-97.27, 48.07]
+        ]
+    ]
+}

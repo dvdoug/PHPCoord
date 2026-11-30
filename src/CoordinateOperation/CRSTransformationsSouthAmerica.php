@@ -26,6 +26,20 @@ class CRSTransformationsSouthAmerica
             'accuracy' => 0.1,
         ],
         [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::12524',
+            'name' => 'Guyana Map Grid',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::12523',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::12525',
+            'accuracy' => 0,
+        ],
+        [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::12607',
+            'name' => 'GGD2015 to WGS 84 (1)',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::12523',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::4326',
+            'accuracy' => 1.0,
+        ],
+        [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::11574',
             'name' => 'SIRGAS-Chile 2021 to IGb14 (1)',
             'source_crs' => 'urn:ogc:def:crs:EPSG::20039',
@@ -174,14 +188,14 @@ class CRSTransformationsSouthAmerica
         ],
         [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::1767',
-            'name' => 'REGVEN to SIRGAS 1995 (1)',
+            'name' => 'SIRGAS-REGVEN to SIRGAS 1995 (1)',
             'source_crs' => 'urn:ogc:def:crs:EPSG::4189',
             'target_crs' => 'urn:ogc:def:crs:EPSG::4170',
             'accuracy' => 0.02,
         ],
         [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::1768',
-            'name' => 'REGVEN to WGS 84 (1)',
+            'name' => 'SIRGAS-REGVEN to WGS 84 (1)',
             'source_crs' => 'urn:ogc:def:crs:EPSG::4189',
             'target_crs' => 'urn:ogc:def:crs:EPSG::4326',
             'accuracy' => 1.0,
@@ -587,7 +601,7 @@ class CRSTransformationsSouthAmerica
         ],
         [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::1771',
-            'name' => 'La Canoa to REGVEN (1)',
+            'name' => 'La Canoa to SIRGAS-REGVEN (1)',
             'source_crs' => 'urn:ogc:def:crs:EPSG::4247',
             'target_crs' => 'urn:ogc:def:crs:EPSG::4189',
             'accuracy' => 15.0,
@@ -671,7 +685,7 @@ class CRSTransformationsSouthAmerica
         ],
         [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::1769',
-            'name' => 'PSAD56 to REGVEN (1)',
+            'name' => 'PSAD56 to SIRGAS-REGVEN (1)',
             'source_crs' => 'urn:ogc:def:crs:EPSG::4248',
             'target_crs' => 'urn:ogc:def:crs:EPSG::4189',
             'accuracy' => 15.0,
@@ -1811,6 +1825,13 @@ class CRSTransformationsSouthAmerica
             'accuracy' => 0,
         ],
         [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::12529',
+            'name' => 'ITRF2014 to GGD2015 (1)',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::7789',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::12521',
+            'accuracy' => 0.05,
+        ],
+        [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::8967',
             'name' => 'IGS14 to SIRGAS-CON SIR17P01 (1)',
             'source_crs' => 'urn:ogc:def:crs:EPSG::8227',
@@ -1921,6 +1942,13 @@ class CRSTransformationsSouthAmerica
             'source_crs' => 'urn:ogc:def:crs:EPSG::9253',
             'target_crs' => 'urn:ogc:def:crs:EPSG::9254',
             'accuracy' => 0,
+        ],
+        [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::12526',
+            'name' => 'ITRF2020 to GGD2015 (1)',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::9988',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::12521',
+            'accuracy' => 0.01,
         ],
     ];
 

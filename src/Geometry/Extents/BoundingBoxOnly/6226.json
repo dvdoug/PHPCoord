@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6226",
+    "title": "North America/USA - Michigan - Bessemer",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-90.52, 45.99], [-88.76, 45.99], [-88.76, 47.82], [-90.52, 47.82], [-90.52, 45.99]
+        ]
+    ]
+}

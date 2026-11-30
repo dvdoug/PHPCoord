@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6215",
+    "title": "North America/USA - Michigan - Thunder Bay",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-84.96, 44.4], [-82.22, 44.4], [-82.22, 45.32], [-84.96, 45.32], [-84.96, 44.4]
+        ]
+    ]
+}

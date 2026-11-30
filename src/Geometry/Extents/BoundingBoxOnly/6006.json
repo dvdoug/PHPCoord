@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6006",
+    "title": "North America/USA - Alabama - Andalusia",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-86.8, 30.889999999999997], [-86.04, 30.889999999999997], [-86.04, 32.11], [-86.8, 32.11], [-86.8, 30.889999999999997]
+        ]
+    ]
+}

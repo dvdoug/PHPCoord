@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6470",
+    "title": "North America/USA - South Dakota - Winner",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-100.47, 42.89], [-99.18, 42.89], [-99.18, 44.32], [-100.47, 44.32], [-100.47, 42.89]
+        ]
+    ]
+}

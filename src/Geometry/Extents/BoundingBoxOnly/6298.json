@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6298",
+    "title": "North America/USA - Montana - Stone Child",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-110.19, 48.03], [-109.39, 48.03], [-109.39, 48.54], [-110.19, 48.54], [-110.19, 48.03]
+        ]
+    ]
+}

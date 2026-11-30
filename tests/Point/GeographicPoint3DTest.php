@@ -45,6 +45,7 @@ use PHPCoord\CoordinateReferenceSystem\Vertical;
 use PHPCoord\Geometry\ExtentInteriorPoints;
 use PHPCoord\UnitOfMeasure\Angle\Degree;
 use PHPCoord\UnitOfMeasure\Length\Metre;
+use PHPCoord\UnitOfMeasure\Scale\Coefficient;
 use PHPCoord\UnitOfMeasure\Time\Year;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Attributes\Group;
@@ -341,6 +342,31 @@ class GeographicPoint3DTest extends TestCase
         $to = $from->geographic3DToGravityHeight($toCRS, new Metre(43.5395));
 
         self::assertEqualsWithDelta(-6.7800, $to->getHeight()->getValue(), 0.0001);
+    }
+
+    public function testSingaporeHeightSeparationModel(): void
+    {
+        // GN 7-2 §4.12.4 worked example
+        $from = GeographicPoint::create(
+            Geographic3D::fromSRID(Geographic3D::EPSG_SVY21),
+            Degree::fromDegreeMinuteSecondHemisphere('1°22\'18.072"N'),
+            Degree::fromDegreeMinuteSecondHemisphere('103°57\'08.565"E'),
+            new Metre(12.000)
+        );
+        $toCRS = Vertical::fromSRID(Vertical::EPSG_SHD_HEIGHT);
+        $to = $from->singaporeHeightSeparationModel(
+            $toCRS,
+            new Coefficient(8.94184),
+            [
+                'Au1v0' => new Coefficient(2.08529),
+                'Au0v1' => new Coefficient(-0.16502),
+                'Au2v0' => new Coefficient(-0.661429),
+                'Au0v2' => new Coefficient(-0.139884),
+                'Au6v1' => new Coefficient(0.232462),
+            ]
+        );
+
+        self::assertEqualsWithDelta(1.869, $to->getHeight()->getValue(), 0.001);
     }
 
     public function testGeographic3DOffsetUsingNeuVelocityGrid(): void

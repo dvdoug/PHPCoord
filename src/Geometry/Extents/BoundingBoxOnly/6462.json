@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6462",
+    "title": "North America/USA - South Dakota - High Plains",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-103.11, 43.5], [-101.89, 43.5], [-101.89, 46.050000000000004], [-103.11, 46.050000000000004], [-103.11, 43.5]
+        ]
+    ]
+}

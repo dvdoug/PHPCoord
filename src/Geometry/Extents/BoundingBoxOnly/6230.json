@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6230",
+    "title": "North America/USA - Minnesota - St Louis",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-93.19999999999999, 46.54], [-91.68, 46.54], [-91.68, 48.74], [-93.19999999999999, 48.74], [-93.19999999999999, 46.54]
+        ]
+    ]
+}

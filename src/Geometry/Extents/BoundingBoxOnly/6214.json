@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6214",
+    "title": "North America/USA - Michigan - Roscommon",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-85.19, 43.71], [-82.14, 43.71], [-82.14, 44.620000000000005], [-85.19, 44.620000000000005], [-85.19, 43.71]
+        ]
+    ]
+}

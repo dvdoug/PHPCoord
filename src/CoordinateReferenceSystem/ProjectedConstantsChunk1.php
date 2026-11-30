@@ -6647,6 +6647,12 @@ trait ProjectedConstantsChunk1
     public const EPSG_GEORGIA_GEODETIC_DATUM_UTM_ZONE_38N_N_E = 'urn:ogc:def:crs:EPSG::10837';
 
     /**
+     * GGD2015 / Guyana Map Grid
+     * Extent: Guyana.
+     */
+    public const EPSG_GGD2015_GUYANA_MAP_GRID = 'urn:ogc:def:crs:EPSG::12525';
+
+    /**
      * @deprecated use EPSG_GGRS87_TM87 instead
      */
     public const EPSG_GGRS87_GREEK_GRID = 'urn:ogc:def:crs:EPSG::2100';
@@ -11550,4 +11556,1090 @@ trait ProjectedConstantsChunk1
      * Extent: Mozambique - west of 36°E.
      */
     public const EPSG_MOZNET_UTM_ZONE_36S = 'urn:ogc:def:crs:EPSG::3036';
+
+    /**
+     * Moznet / UTM zone 37S
+     * Extent: Mozambique - between 36°E and 42°E.
+     */
+    public const EPSG_MOZNET_UTM_ZONE_37S = 'urn:ogc:def:crs:EPSG::3037';
+
+    /**
+     * Moznet / UTM zone 38S
+     * Extent: Mozambique - onshore east of 36°E.
+     */
+    public const EPSG_MOZNET_UTM_ZONE_38S = 'urn:ogc:def:crs:EPSG::5629';
+
+    /**
+     * M'poraloko / UTM zone 32N
+     * Extent: Gabon - onshore north of equator and west of 12°E.
+     */
+    public const EPSG_MPORALOKO_UTM_ZONE_32N = 'urn:ogc:def:crs:EPSG::26632';
+
+    /**
+     * M'poraloko / UTM zone 32S
+     * Extent: Gabon - west of 12°E.
+     */
+    public const EPSG_MPORALOKO_UTM_ZONE_32S = 'urn:ogc:def:crs:EPSG::26692';
+
+    /**
+     * MRH21 Grid
+     * Extent: UK - on or related to Midland Rail Hub, covering routes through Cardiff, Bristol, Gloucester, Derby,
+     * Birmingham, Leicester, and Lincoln
+     * Defined through transformation ETRS89-GBR [OSNet v2009] to MRH21-IRF (1) (code 9867) and map projection MRH21-TM
+     * (code 9868). Emulates the MRH21 Snake projection applied to ETRS89 as realized through OSNet v2009. Consistent
+     * with CCWGDB09 as realized through OSNet v2001.
+     */
+    public const EPSG_MRH21_GRID = 'urn:ogc:def:crs:EPSG::9869';
+
+    /**
+     * MTRF-2000 / UTM zone 36N
+     * Extent: Saudi Arabia - west of 36°E
+     * Replaces Ain el Abd / UTM zone 36N (CRS code 20436).
+     */
+    public const EPSG_MTRF_2000_UTM_ZONE_36N = 'urn:ogc:def:crs:EPSG::8836';
+
+    /**
+     * MTRF-2000 / UTM zone 37N
+     * Extent: Saudi Arabia - between 36°E and 42°E
+     * Replaces Ain el Abd / UTM zone 37N (CRS code 20437).
+     */
+    public const EPSG_MTRF_2000_UTM_ZONE_37N = 'urn:ogc:def:crs:EPSG::8837';
+
+    /**
+     * MTRF-2000 / UTM zone 38N
+     * Extent: Saudi Arabia - between of 42°E and 48°E
+     * Replaces Ain el Abd / UTM zone 38N (CRS code 20438).
+     */
+    public const EPSG_MTRF_2000_UTM_ZONE_38N = 'urn:ogc:def:crs:EPSG::8838';
+
+    /**
+     * MTRF-2000 / UTM zone 39N
+     * Extent: Saudi Arabia - between 48°E and 54°E
+     * Replaces Ain el Abd / UTM zone 39N (CRS code 20439).
+     */
+    public const EPSG_MTRF_2000_UTM_ZONE_39N = 'urn:ogc:def:crs:EPSG::8839';
+
+    /**
+     * MTRF-2000 / UTM zone 40N
+     * Extent: Saudi Arabia - east of 54°E
+     * Replaces Ain el Abd / UTM zone 40N (CRS code 20440).
+     */
+    public const EPSG_MTRF_2000_UTM_ZONE_40N = 'urn:ogc:def:crs:EPSG::8840';
+
+    /**
+     * MWC18 Grid
+     * Extent: UK - on or related to the rail route from Manchester via Wigan and Liverpool to Chester
+     * Defined through transformation ETRS89-GBR [OSNet v2009] to MWC18-IRF (1) (code 10108) and map projection
+     * MWC18-TM (code 10127). Emulates the MWC18 Snake projection applied to ETRS89 as realized through OSNet v2009.
+     */
+    public const EPSG_MWC18_GRID = 'urn:ogc:def:crs:EPSG::20002';
+
+    /**
+     * NAD27(76) / MTM zone 10
+     * Extent: Canada - Ontario - between 81°W and 78°W: south of 46°N in area to west of 80°15'W, south of 47°N
+     * in area between 80°15'W and 79°30'W, entire province between 79°30'W and 78°W.
+     */
+    public const EPSG_NAD27_76_MTM_ZONE_10 = 'urn:ogc:def:crs:EPSG::2019';
+
+    /**
+     * NAD27(76) / MTM zone 11
+     * Extent: Canada - Ontario - south of 46°N and west of 81°W.
+     */
+    public const EPSG_NAD27_76_MTM_ZONE_11 = 'urn:ogc:def:crs:EPSG::2020';
+
+    /**
+     * NAD27(76) / MTM zone 12
+     * Extent: Canada - Ontario - between 82°30'W and 79°30'W: north of 46°N in area between 82°30'W and 80°15'W,
+     * north of 47°N in area between 80°15'W and 79°30'W.
+     */
+    public const EPSG_NAD27_76_MTM_ZONE_12 = 'urn:ogc:def:crs:EPSG::2021';
+
+    /**
+     * NAD27(76) / MTM zone 13
+     * Extent: Canada - Ontario - between 85°30'W and 82°30'W and north of 46°N.
+     */
+    public const EPSG_NAD27_76_MTM_ZONE_13 = 'urn:ogc:def:crs:EPSG::2022';
+
+    /**
+     * NAD27(76) / MTM zone 14
+     * Extent: Canada - Ontario - between 88°30'W and 85°30'W.
+     */
+    public const EPSG_NAD27_76_MTM_ZONE_14 = 'urn:ogc:def:crs:EPSG::2023';
+
+    /**
+     * NAD27(76) / MTM zone 15
+     * Extent: Canada - Ontario - between 91°30'W and 88°30'W.
+     */
+    public const EPSG_NAD27_76_MTM_ZONE_15 = 'urn:ogc:def:crs:EPSG::2024';
+
+    /**
+     * NAD27(76) / MTM zone 16
+     * Extent: Canada - Ontario - between 94°30'W and 91°30'W.
+     */
+    public const EPSG_NAD27_76_MTM_ZONE_16 = 'urn:ogc:def:crs:EPSG::2025';
+
+    /**
+     * NAD27(76) / MTM zone 17
+     * Extent: Canada - Ontario - west of 94°30'W.
+     */
+    public const EPSG_NAD27_76_MTM_ZONE_17 = 'urn:ogc:def:crs:EPSG::2026';
+
+    /**
+     * NAD27(76) / MTM zone 8
+     * Extent: Canada - Ontario - east of 75°W.
+     */
+    public const EPSG_NAD27_76_MTM_ZONE_8 = 'urn:ogc:def:crs:EPSG::2017';
+
+    /**
+     * NAD27(76) / MTM zone 9
+     * Extent: Canada - Ontario - between 78°W and 75°W.
+     */
+    public const EPSG_NAD27_76_MTM_ZONE_9 = 'urn:ogc:def:crs:EPSG::2018';
+
+    /**
+     * NAD27(76) / UTM zone 15N
+     * Extent: Canada - Ontario - west of 90°W
+     * Replaces NAD27 / UTM zone 15N (code 26715).
+     */
+    public const EPSG_NAD27_76_UTM_ZONE_15N = 'urn:ogc:def:crs:EPSG::2027';
+
+    /**
+     * NAD27(76) / UTM zone 16N
+     * Extent: Canada - Ontario - between 90°W and 84°W
+     * Replaces NAD27 / UTM zone 16N (code 26716).
+     */
+    public const EPSG_NAD27_76_UTM_ZONE_16N = 'urn:ogc:def:crs:EPSG::2028';
+
+    /**
+     * NAD27(76) / UTM zone 17N
+     * Extent: Canada - Ontario - between 84°W and 78°W
+     * Replaces NAD27 / UTM zone 17N (code 26717).
+     */
+    public const EPSG_NAD27_76_UTM_ZONE_17N = 'urn:ogc:def:crs:EPSG::2029';
+
+    /**
+     * NAD27(76) / UTM zone 18N
+     * Extent: Canada - Ontario - east of 78°W
+     * Replaces NAD27 / UTM zone 18N (code 26718).
+     */
+    public const EPSG_NAD27_76_UTM_ZONE_18N = 'urn:ogc:def:crs:EPSG::2030';
+
+    /**
+     * NAD27 / Alabama East
+     * Extent: USA - Alabama east of approximately 86°37'W - counties Barbour; Bullock; Calhoun; Chambers; Cherokee;
+     * Clay; Cleburne; Coffee; Coosa; Covington; Crenshaw; Dale; DeKalb; Elmore; Etowah; Geneva; Henry; Houston;
+     * Jackson; Lee; Macon; Madison; Marshall; Montgomery; Pike; Randolph; Russell; St Clair; Talladega; Tallapoosa.
+     */
+    public const EPSG_NAD27_ALABAMA_EAST = 'urn:ogc:def:crs:EPSG::26729';
+
+    /**
+     * NAD27 / Alabama West
+     * Extent: USA - Alabama west of approximately 86°37'W - counties Autauga; Baldwin; Bibb; Blount; Butler; Chilton;
+     * Choctaw; Clarke; Colbert; Conecuh; Cullman; Dallas; Escambia; Fayette; Franklin; Greene; Hale; Jefferson; Lamar;
+     * Lauderdale; Lawrence; Limestone; Lowndes; Marengo; Marion; Mobile; Monroe; Morgan; Perry; Pickens; Shelby;
+     * Sumter; Tuscaloosa; Walker; Washington; Wilcox; Winston.
+     */
+    public const EPSG_NAD27_ALABAMA_WEST = 'urn:ogc:def:crs:EPSG::26730';
+
+    /**
+     * NAD27 / Alaska Albers
+     * Extent: USA - Alaska.
+     */
+    public const EPSG_NAD27_ALASKA_ALBERS = 'urn:ogc:def:crs:EPSG::2964';
+
+    /**
+     * NAD27 / Alaska zone 1
+     * Extent: USA - Alaska - east of 141°W; i.e. Panhandle.
+     */
+    public const EPSG_NAD27_ALASKA_ZONE_1 = 'urn:ogc:def:crs:EPSG::26731';
+
+    /**
+     * NAD27 / Alaska zone 10
+     * Extent: USA - Alaska - Aleutian Islands onshore.
+     */
+    public const EPSG_NAD27_ALASKA_ZONE_10 = 'urn:ogc:def:crs:EPSG::26740';
+
+    /**
+     * NAD27 / Alaska zone 2
+     * Extent: USA - Alaska - between 144°W and 141°W, onshore.
+     */
+    public const EPSG_NAD27_ALASKA_ZONE_2 = 'urn:ogc:def:crs:EPSG::26732';
+
+    /**
+     * NAD27 / Alaska zone 3
+     * Extent: USA - Alaska - between 148°W and 144°W.
+     */
+    public const EPSG_NAD27_ALASKA_ZONE_3 = 'urn:ogc:def:crs:EPSG::26733';
+
+    /**
+     * NAD27 / Alaska zone 4
+     * Extent: USA - Alaska - between 152°W and 148°W, onshore.
+     */
+    public const EPSG_NAD27_ALASKA_ZONE_4 = 'urn:ogc:def:crs:EPSG::26734';
+
+    /**
+     * NAD27 / Alaska zone 5
+     * Extent: USA - Alaska - between 156°W and 152°W.
+     */
+    public const EPSG_NAD27_ALASKA_ZONE_5 = 'urn:ogc:def:crs:EPSG::26735';
+
+    /**
+     * NAD27 / Alaska zone 6
+     * Extent: USA - Alaska - between 160°W and 156°W, onshore.
+     */
+    public const EPSG_NAD27_ALASKA_ZONE_6 = 'urn:ogc:def:crs:EPSG::26736';
+
+    /**
+     * NAD27 / Alaska zone 7
+     * Extent: USA - Alaska - between 164°W and 160°W, onshore.
+     */
+    public const EPSG_NAD27_ALASKA_ZONE_7 = 'urn:ogc:def:crs:EPSG::26737';
+
+    /**
+     * NAD27 / Alaska zone 8
+     * Extent: USA - Alaska onshore north of 54°30'N and between 168°W and 164°W.
+     */
+    public const EPSG_NAD27_ALASKA_ZONE_8 = 'urn:ogc:def:crs:EPSG::26738';
+
+    /**
+     * NAD27 / Alaska zone 9
+     * Extent: USA - Alaska onshore north of 54°30'N and west of 168°W.
+     */
+    public const EPSG_NAD27_ALASKA_ZONE_9 = 'urn:ogc:def:crs:EPSG::26739';
+
+    /**
+     * NAD27 / Alberta 3TM ref merid 111 W
+     * Extent: Canada - Alberta - east of 112°30'W
+     * If used for rural area control markers, area of use is amended to east of 112°W; however use of NAD27 / UTM
+     * zone 12N (CRS code 26712) is encouraged in these rural areas.
+     */
+    public const EPSG_NAD27_ALBERTA_3TM_REF_MERID_111_W = 'urn:ogc:def:crs:EPSG::3771';
+
+    /**
+     * NAD27 / Alberta 3TM ref merid 114 W
+     * Extent: Canada - Alberta - between 115°30'W and 112°30'W
+     * If used for rural area control markers, area of use is amended to between 116°W and 112°W; however use of
+     * NAD27 / UTM zones 11N and 12N (CRS codes 26711 and 26712) is encouraged in these rural areas.
+     */
+    public const EPSG_NAD27_ALBERTA_3TM_REF_MERID_114_W = 'urn:ogc:def:crs:EPSG::3772';
+
+    /**
+     * NAD27 / Alberta 3TM ref merid 117 W
+     * Extent: Canada - Alberta - between 118°30'W and 115°30' W
+     * If used for rural area control markers, area of use is amended to between 118°W and 116°W; however use of
+     * NAD27 / UTM zone 11N (CRS code 26711) is encouraged in these rural areas.
+     */
+    public const EPSG_NAD27_ALBERTA_3TM_REF_MERID_117_W = 'urn:ogc:def:crs:EPSG::3773';
+
+    /**
+     * NAD27 / Alberta 3TM ref merid 120 W
+     * Extent: Canada - Alberta - west of 118°30' W
+     * If used for rural area control markers, area of use is amended to west of 118°W; however use of NAD27 / UTM
+     * zone 11N (CRS code 26711) encouraged in these rural areas.
+     */
+    public const EPSG_NAD27_ALBERTA_3TM_REF_MERID_120_W = 'urn:ogc:def:crs:EPSG::3800';
+
+    /**
+     * NAD27 / Arizona Central
+     * Extent: USA - Arizona - counties Coconino; Maricopa; Pima; Pinal; Santa Cruz; Yavapai.
+     */
+    public const EPSG_NAD27_ARIZONA_CENTRAL = 'urn:ogc:def:crs:EPSG::26749';
+
+    /**
+     * NAD27 / Arizona East
+     * Extent: USA - Arizona - counties Apache; Cochise; Gila; Graham; Greenlee; Navajo.
+     */
+    public const EPSG_NAD27_ARIZONA_EAST = 'urn:ogc:def:crs:EPSG::26748';
+
+    /**
+     * NAD27 / Arizona West
+     * Extent: USA - Arizona - counties of La Paz; Mohave; Yuma.
+     */
+    public const EPSG_NAD27_ARIZONA_WEST = 'urn:ogc:def:crs:EPSG::26750';
+
+    /**
+     * NAD27 / Arkansas North
+     * Extent: USA - Arkansas - counties of Baxter; Benton; Boone; Carroll; Clay; Cleburne; Conway; Craighead;
+     * Crawford; Crittenden; Cross; Faulkner; Franklin; Fulton; Greene; Independence; Izard; Jackson; Johnson;
+     * Lawrence; Logan; Madison; Marion; Mississippi; Newton; Perry; Poinsett; Pope; Randolph; Scott; Searcy;
+     * Sebastian; Sharp; St Francis; Stone; Van Buren; Washington; White; Woodruff; Yell.
+     */
+    public const EPSG_NAD27_ARKANSAS_NORTH = 'urn:ogc:def:crs:EPSG::26751';
+
+    /**
+     * NAD27 / Arkansas South
+     * Extent: USA - Arkansas - counties Arkansas; Ashley; Bradley; Calhoun; Chicot; Clark; Cleveland; Columbia;
+     * Dallas; Desha; Drew; Garland; Grant; Hempstead; Hot Spring; Howard; Jefferson; Lafayette; Lee; Lincoln; Little
+     * River; Lonoke; Miller; Monroe; Montgomery; Nevada; Ouachita; Phillips; Pike; Polk; Prairie; Pulaski; Saline;
+     * Sevier; Union.
+     */
+    public const EPSG_NAD27_ARKANSAS_SOUTH = 'urn:ogc:def:crs:EPSG::26752';
+
+    /**
+     * NAD27 / BLM 10N (ftUS)
+     * Extent: USA - between 126°W and 120°W - California; Oregon; Washington.
+     */
+    public const EPSG_NAD27_BLM_10N_FTUS = 'urn:ogc:def:crs:EPSG::4410';
+
+    /**
+     * NAD27 / BLM 11N (ftUS)
+     * Extent: USA - between 120°W and 114°W - California, Idaho, Nevada, Oregon, Washington.
+     */
+    public const EPSG_NAD27_BLM_11N_FTUS = 'urn:ogc:def:crs:EPSG::4411';
+
+    /**
+     * NAD27 / BLM 12N (ftUS)
+     * Extent: USA - between 114°W and 108°W - Arizona; Colorado; Idaho; Montana; New Mexico; Utah; Wyoming.
+     */
+    public const EPSG_NAD27_BLM_12N_FTUS = 'urn:ogc:def:crs:EPSG::4412';
+
+    /**
+     * NAD27 / BLM 13N (ftUS)
+     * Extent: USA - between 108°W and 102°W - Colorado; Montana; Nebraska; New Mexico; North Dakota; Oklahoma; South
+     * Dakota; Texas; Wyoming.
+     */
+    public const EPSG_NAD27_BLM_13N_FTUS = 'urn:ogc:def:crs:EPSG::4413';
+
+    /**
+     * NAD27 / BLM 14N (ftUS)
+     * Extent: USA - between 102°W and 96°W. Iowa; Kansas; Minnesota; Nebraska; North Dakota; Oklahoma; South Dakota;
+     * Texas; Gulf of Mexico west of approximately 96°W - leasing areas Matagorda Island, Mustang Island, North Padre
+     * Island and South Padre Island; outer continental shelf (GoM OCS) protraction areas Corpus Christi, Port Isabel.
+     */
+    public const EPSG_NAD27_BLM_14N_FTUS = 'urn:ogc:def:crs:EPSG::32064';
+
+    /**
+     * NAD27 / BLM 15N (ftUS)
+     * Extent: USA - between 96°W and 90°W - Arkansas; Illinois; Iowa; Kansas; Louisiana; Michigan; Minnesota;
+     * Mississippi; Missouri; Nebraska; Oklahoma; Tennessee; Texas; Wisconsin; Gulf of Mexico outer continental shelf
+     * (GoM OCS) between approximately 96°W and 90°W - leasing areas Brazos, Galveston, High Island; Sabine Pass;
+     * West Cameron, East Cameron, Vermilion, South Marsh Island, Eugene Island, Ship Shoal, South Pelto, Bay Marchand,
+     * South Timbalier, Grand Isle; protraction areas East Breaks, Alaminos Canyon, Garden Banks, Keathley Canyon,
+     * Sigsbee Escarpment, Ewing Bank, Green Canyon, Walker Ridge, Amery Terrace.
+     */
+    public const EPSG_NAD27_BLM_15N_FTUS = 'urn:ogc:def:crs:EPSG::32065';
+
+    /**
+     * NAD27 / BLM 16N (ftUS)
+     * Extent: USA - between 90°W and 84°W - Alabama; Arkansas; Florida; Georgia; Indiana; Illinois; Kentucky;
+     * Louisiana; Michigan; Minnesota; Mississippi; Missouri; North Carolina; Ohio; Tennessee; Wisconsin; Gulf of
+     * Mexico outer continental shelf (GoM OCS) between approximately 90°W and 84°W - leasing areas Grand Isle, West
+     * Delta, South Pass, Breton Sound, Main Pass, Chandeleur; protraction areas Mobile, Viosca Knoll, Mississippi
+     * Canyon, Atwater Valley, Lund, Lund South, Pensacola, Destin Dome, De Soto Canyon, Lloyd Ridge, Henderson,
+     * Florida Plain, Campeche Escarpment, Apalachicola, Florida Middle Ground, The Elbow, Vernon Basin, Howell Hook,
+     * Rankin.
+     */
+    public const EPSG_NAD27_BLM_16N_FTUS = 'urn:ogc:def:crs:EPSG::32066';
+
+    /**
+     * NAD27 / BLM 17N (ftUS)
+     * Extent: USA - between 84°W and 78°W - Florida; Georgia; Maryland; Michigan; New York; North Carolina; Ohio;
+     * Pennsylvania; South Carolina; Tennessee; Virginia; West Virginia; Gulf of Mexico outer continental shelf (GoM
+     * OCS) east of approximately 84°W - protraction areas Gainesville; Tarpon Springs; St Petersburg; Charlotte
+     * Harbor; Pulley Ridge; Dry Tortugas; Tortugas Valley; Miami; Key West.
+     */
+    public const EPSG_NAD27_BLM_17N_FTUS = 'urn:ogc:def:crs:EPSG::32067';
+
+    /**
+     * NAD27 / BLM 18N (ftUS)
+     * Extent: USA - between 78°W and 72°W - Connecticut; Delaware; District of Columbia (DC); Maryland;
+     * Massachusetts; New Hampshire; New Jersey; New York; North Carolina; Pennsylvania; Virginia; Vermont.
+     */
+    public const EPSG_NAD27_BLM_18N_FTUS = 'urn:ogc:def:crs:EPSG::4418';
+
+    /**
+     * NAD27 / BLM 19N (ftUS)
+     * Extent: USA - between 72°W and 66°W - Connecticut; Maine; Massachusetts; New Hampshire; New York (Long
+     * Island); Rhode Island; Vermont.
+     */
+    public const EPSG_NAD27_BLM_19N_FTUS = 'urn:ogc:def:crs:EPSG::4419';
+
+    /**
+     * NAD27 / BLM 1N (ftUS)
+     * Extent: USA - between 180°W and 174°W - Alaska and offshore continental shelf (OCS).
+     */
+    public const EPSG_NAD27_BLM_1N_FTUS = 'urn:ogc:def:crs:EPSG::4401';
+
+    /**
+     * NAD27 / BLM 2N (ftUS)
+     * Extent: USA - between 174°W and 168°W - Alaska and offshore continental shelf (OCS).
+     */
+    public const EPSG_NAD27_BLM_2N_FTUS = 'urn:ogc:def:crs:EPSG::4402';
+
+    /**
+     * NAD27 / BLM 3N (ftUS)
+     * Extent: USA - between 168°W and 162°W - Alaska and offshore continental shelf (OCS).
+     */
+    public const EPSG_NAD27_BLM_3N_FTUS = 'urn:ogc:def:crs:EPSG::4403';
+
+    /**
+     * NAD27 / BLM 4N (ftUS)
+     * Extent: USA - between 162°W and 156°W - Alaska and offshore continental shelf (OCS).
+     */
+    public const EPSG_NAD27_BLM_4N_FTUS = 'urn:ogc:def:crs:EPSG::4404';
+
+    /**
+     * NAD27 / BLM 59N (ftUS)
+     * Extent: USA - west of 174°E. Alaska and offshore continental shelf (OCS).
+     */
+    public const EPSG_NAD27_BLM_59N_FTUS = 'urn:ogc:def:crs:EPSG::4399';
+
+    /**
+     * NAD27 / BLM 5N (ftUS)
+     * Extent: USA - between 156°W and 150°W - Alaska and offshore continental shelf (OCS).
+     */
+    public const EPSG_NAD27_BLM_5N_FTUS = 'urn:ogc:def:crs:EPSG::4405';
+
+    /**
+     * NAD27 / BLM 60N (ftUS)
+     * Extent: USA - between 174°E and 180°E - Alaska and offshore continental shelf (OCS).
+     */
+    public const EPSG_NAD27_BLM_60N_FTUS = 'urn:ogc:def:crs:EPSG::4400';
+
+    /**
+     * NAD27 / BLM 6N (ftUS)
+     * Extent: USA - between 150°W and 144°W - Alaska and offshore continental shelf (OCS).
+     */
+    public const EPSG_NAD27_BLM_6N_FTUS = 'urn:ogc:def:crs:EPSG::4406';
+
+    /**
+     * NAD27 / BLM 7N (ftUS)
+     * Extent: USA - between 144°W and 138°W - Alaska.
+     */
+    public const EPSG_NAD27_BLM_7N_FTUS = 'urn:ogc:def:crs:EPSG::4407';
+
+    /**
+     * NAD27 / BLM 8N (ftUS)
+     * Extent: USA - between 138°W and 132°W - Alaska.
+     */
+    public const EPSG_NAD27_BLM_8N_FTUS = 'urn:ogc:def:crs:EPSG::4408';
+
+    /**
+     * NAD27 / BLM 9N (ftUS)
+     * Extent: USA - between 132°W and 126°W - Alaska.
+     */
+    public const EPSG_NAD27_BLM_9N_FTUS = 'urn:ogc:def:crs:EPSG::4409';
+
+    /**
+     * NAD27 / California Albers
+     * Extent: USA - California.
+     */
+    public const EPSG_NAD27_CALIFORNIA_ALBERS = 'urn:ogc:def:crs:EPSG::3309';
+
+    /**
+     * NAD27 / California zone I
+     * Extent: USA - California - counties of Del Norte; Humboldt; Lassen; Modoc; Plumas; Shasta; Siskiyou; Tehama;
+     * Trinity.
+     */
+    public const EPSG_NAD27_CALIFORNIA_ZONE_I = 'urn:ogc:def:crs:EPSG::26741';
+
+    /**
+     * NAD27 / California zone II
+     * Extent: USA - California - counties of Alpine; Amador; Butte; Colusa; El Dorado; Glenn; Lake; Mendocino; Napa;
+     * Nevada; Placer; Sacramento; Sierra; Solano; Sonoma; Sutter; Yolo; Yuba.
+     */
+    public const EPSG_NAD27_CALIFORNIA_ZONE_II = 'urn:ogc:def:crs:EPSG::26742';
+
+    /**
+     * NAD27 / California zone III
+     * Extent: USA - California - counties of Alameda; Calaveras; Contra Costa; Madera; Marin; Mariposa; Merced; Mono;
+     * San Francisco; San Joaquin; San Mateo; Santa Clara; Santa Cruz; Stanislaus; Tuolumne.
+     */
+    public const EPSG_NAD27_CALIFORNIA_ZONE_III = 'urn:ogc:def:crs:EPSG::26743';
+
+    /**
+     * NAD27 / California zone IV
+     * Extent: USA - California - counties of Fresno; Inyo; Kings; Monterey; San Benito; Tulare.
+     */
+    public const EPSG_NAD27_CALIFORNIA_ZONE_IV = 'urn:ogc:def:crs:EPSG::26744';
+
+    /**
+     * NAD27 / California zone V
+     * Extent: USA - California - counties of Kern; San Bernardino; San Luis Obispo; Santa Barbara; Ventura.
+     */
+    public const EPSG_NAD27_CALIFORNIA_ZONE_V = 'urn:ogc:def:crs:EPSG::26745';
+
+    /**
+     * NAD27 / California zone VI
+     * Extent: USA - California - counties of Imperial; Orange; Riverside; San Diego.
+     */
+    public const EPSG_NAD27_CALIFORNIA_ZONE_VI = 'urn:ogc:def:crs:EPSG::26746';
+
+    /**
+     * NAD27 / California zone VII
+     * Extent: USA - California - Los Angeles county.
+     */
+    public const EPSG_NAD27_CALIFORNIA_ZONE_VII = 'urn:ogc:def:crs:EPSG::26799';
+
+    /**
+     * NAD27(CGQ77) / Quebec Lambert
+     * Extent: Canada - Quebec
+     * Replaced NAD27 / Quebec Lambert (code 32098) in 1977.
+     */
+    public const EPSG_NAD27_CGQ77_QUEBEC_LAMBERT = 'urn:ogc:def:crs:EPSG::2138';
+
+    /**
+     * NAD27(CGQ77) / SCoPQ zone 10
+     * Extent: Canada - Quebec - west of 78°W.
+     */
+    public const EPSG_NAD27_CGQ77_SCOPQ_ZONE_10 = 'urn:ogc:def:crs:EPSG::2016';
+
+    /**
+     * NAD27(CGQ77) / SCoPQ zone 3
+     * Extent: Canada - Quebec - east of 60°W.
+     */
+    public const EPSG_NAD27_CGQ77_SCOPQ_ZONE_3 = 'urn:ogc:def:crs:EPSG::2009';
+
+    /**
+     * NAD27(CGQ77) / SCoPQ zone 4
+     * Extent: Canada - Quebec - between 63°W and 60°W.
+     */
+    public const EPSG_NAD27_CGQ77_SCOPQ_ZONE_4 = 'urn:ogc:def:crs:EPSG::2010';
+
+    /**
+     * NAD27(CGQ77) / SCoPQ zone 5
+     * Extent: Canada - Quebec - between 66°W and 63°W.
+     */
+    public const EPSG_NAD27_CGQ77_SCOPQ_ZONE_5 = 'urn:ogc:def:crs:EPSG::2011';
+
+    /**
+     * NAD27(CGQ77) / SCoPQ zone 6
+     * Extent: Canada - Quebec - between 69°W and 66°W.
+     */
+    public const EPSG_NAD27_CGQ77_SCOPQ_ZONE_6 = 'urn:ogc:def:crs:EPSG::2012';
+
+    /**
+     * NAD27(CGQ77) / SCoPQ zone 7
+     * Extent: Canada - Quebec - between 72°W and 69°W.
+     */
+    public const EPSG_NAD27_CGQ77_SCOPQ_ZONE_7 = 'urn:ogc:def:crs:EPSG::2013';
+
+    /**
+     * NAD27(CGQ77) / SCoPQ zone 8
+     * Extent: Canada - Quebec - between 75°W and 72°W.
+     */
+    public const EPSG_NAD27_CGQ77_SCOPQ_ZONE_8 = 'urn:ogc:def:crs:EPSG::2014';
+
+    /**
+     * NAD27(CGQ77) / SCoPQ zone 9
+     * Extent: Canada - Quebec - between 78°W and 75°W.
+     */
+    public const EPSG_NAD27_CGQ77_SCOPQ_ZONE_9 = 'urn:ogc:def:crs:EPSG::2015';
+
+    /**
+     * NAD27(CGQ77) / UTM zone 17N
+     * Extent: Canada - Quebec - west of 78°W
+     * Replaces NAD27 / UTM zone 17N (code 26717).
+     */
+    public const EPSG_NAD27_CGQ77_UTM_ZONE_17N = 'urn:ogc:def:crs:EPSG::2031';
+
+    /**
+     * NAD27(CGQ77) / UTM zone 18N
+     * Extent: Canada - Quebec - between 78°W and 72°W
+     * Replaces NAD27 / UTM zone 18N (code 26718).
+     */
+    public const EPSG_NAD27_CGQ77_UTM_ZONE_18N = 'urn:ogc:def:crs:EPSG::2032';
+
+    /**
+     * NAD27(CGQ77) / UTM zone 19N
+     * Extent: Canada - Quebec - between 72°W and 66°W
+     * Replaces NAD27 / UTM zone 19N (code 26719).
+     */
+    public const EPSG_NAD27_CGQ77_UTM_ZONE_19N = 'urn:ogc:def:crs:EPSG::2033';
+
+    /**
+     * NAD27(CGQ77) / UTM zone 20N
+     * Extent: Canada - Quebec - between 66°W and 60°W
+     * Replaces NAD27 / UTM zone 20N (code 26720).
+     */
+    public const EPSG_NAD27_CGQ77_UTM_ZONE_20N = 'urn:ogc:def:crs:EPSG::2034';
+
+    /**
+     * NAD27(CGQ77) / UTM zone 21N
+     * Extent: Canada - Quebec - east of 60°W
+     * Replaces NAD27 / UTM zone 21N (code 26721).
+     */
+    public const EPSG_NAD27_CGQ77_UTM_ZONE_21N = 'urn:ogc:def:crs:EPSG::2035';
+
+    /**
+     * NAD27 / Colorado Central
+     * Extent: USA - Colorado - counties Arapahoe; Chaffee; Cheyenne; Clear Creek; Delta; Denver; Douglas; Eagle; El
+     * Paso; Elbert; Fremont; Garfield; Gunnison; Jefferson; Kit Carson; Lake; Lincoln; Mesa; Park; Pitkin; Summit;
+     * Teller.
+     */
+    public const EPSG_NAD27_COLORADO_CENTRAL = 'urn:ogc:def:crs:EPSG::26754';
+
+    /**
+     * NAD27 / Colorado North
+     * Extent: USA - Colorado - counties Adams; Boulder; Gilpin; Grand; Jackson; Larimer; Logan; Moffat; Morgan;
+     * Phillips; Rio Blanco; Routt; Sedgwick; Washington; Weld; Yuma.
+     */
+    public const EPSG_NAD27_COLORADO_NORTH = 'urn:ogc:def:crs:EPSG::26753';
+
+    /**
+     * NAD27 / Colorado South
+     * Extent: USA - Colorado - counties Alamosa; Archuleta; Baca; Bent; Conejos; Costilla; Crowley; Custer; Dolores;
+     * Hinsdale; Huerfano; Kiowa; La Plata; Las Animas; Mineral; Montezuma; Montrose; Otero; Ouray; Prowers; Pueblo;
+     * Rio Grande; Saguache; San Juan; San Miguel.
+     */
+    public const EPSG_NAD27_COLORADO_SOUTH = 'urn:ogc:def:crs:EPSG::26755';
+
+    /**
+     * NAD27 / Connecticut
+     * Extent: USA - Connecticut.
+     */
+    public const EPSG_NAD27_CONNECTICUT = 'urn:ogc:def:crs:EPSG::26756';
+
+    /**
+     * NAD27 / Conus Albers
+     * Extent: USA - conterminous (contiguous) lower 48 states (CONUS) - onshore
+     * Replaced by NAD83 / Conus Albers (CRS code 5070).
+     */
+    public const EPSG_NAD27_CONUS_ALBERS = 'urn:ogc:def:crs:EPSG::5069';
+
+    /**
+     * NAD27 / Cuba Norte
+     * Extent: Cuba - onshore north of 21°30'N but also including all of Isla de la Juventud.
+     */
+    public const EPSG_NAD27_CUBA_NORTE = 'urn:ogc:def:crs:EPSG::3795';
+
+    /**
+     * NAD27 / Cuba Sur
+     * Extent: Cuba - onshore south of 21°30'N and east of 80°W.
+     */
+    public const EPSG_NAD27_CUBA_SUR = 'urn:ogc:def:crs:EPSG::3796';
+
+    /**
+     * NAD27 / Delaware
+     * Extent: USA - Delaware.
+     */
+    public const EPSG_NAD27_DELAWARE = 'urn:ogc:def:crs:EPSG::26757';
+
+    /**
+     * NAD27 / Florida East
+     * Extent: USA - Florida - counties of Brevard; Broward; Clay; Collier; Dade; Duval; Flagler; Glades; Hendry;
+     * Highlands; Indian River; Lake; Martin; Monroe; Nassau; Okeechobee; Orange; Osceola; Palm Beach; Putnam;
+     * Seminole; St Johns; St Lucie; Volusia.
+     */
+    public const EPSG_NAD27_FLORIDA_EAST = 'urn:ogc:def:crs:EPSG::26758';
+
+    /**
+     * NAD27 / Florida North
+     * Extent: USA - Florida - counties of Alachua; Baker; Bay; Bradford; Calhoun; Columbia; Dixie; Escambia; Franklin;
+     * Gadsden; Gilchrist; Gulf; Hamilton; Holmes; Jackson; Jefferson; Lafayette; Leon; Liberty; Madison; Okaloosa;
+     * Santa Rosa; Suwannee; Taylor; Union; Wakulla; Walton; Washington.
+     */
+    public const EPSG_NAD27_FLORIDA_NORTH = 'urn:ogc:def:crs:EPSG::26760';
+
+    /**
+     * NAD27 / Florida West
+     * Extent: USA - Florida - counties of Charlotte; Citrus; De Soto; Hardee; Hernando; Hillsborough; Lee; Levy;
+     * Manatee; Marion; Pasco; Pinellas; Polk; Sarasota; Sumter.
+     */
+    public const EPSG_NAD27_FLORIDA_WEST = 'urn:ogc:def:crs:EPSG::26759';
+
+    /**
+     * NAD27 / Georgia East
+     * Extent: USA - Georgia - counties of Appling; Atkinson; Bacon; Baldwin; Brantley; Bryan; Bulloch; Burke; Camden;
+     * Candler; Charlton; Chatham; Clinch; Coffee; Columbia; Dodge; Echols; Effingham; Elbert; Emanuel; Evans;
+     * Franklin; Glascock; Glynn; Greene; Hancock; Hart; Jeff Davis; Jefferson; Jenkins; Johnson; Laurens; Liberty;
+     * Lincoln; Long; Madison; McDuffie; McIntosh; Montgomery; Oglethorpe; Pierce; Richmond; Screven; Stephens;
+     * Taliaferro; Tattnall; Telfair; Toombs; Treutlen; Ware; Warren; Washington; Wayne; Wheeler; Wilkes; Wilkinson.
+     */
+    public const EPSG_NAD27_GEORGIA_EAST = 'urn:ogc:def:crs:EPSG::26766';
+
+    /**
+     * NAD27 / Georgia West
+     * Extent: USA - Georgia - counties of Baker; Banks; Barrow; Bartow; Ben Hill; Berrien; Bibb; Bleckley; Brooks;
+     * Butts; Calhoun; Carroll; Catoosa; Chattahoochee; Chattooga; Cherokee; Clarke; Clay; Clayton; Cobb; Colquitt;
+     * Cook; Coweta; Crawford; Crisp; Dade; Dawson; DeKalb; Decatur; Dooly; Dougherty; Douglas; Early; Fannin; Fayette;
+     * Floyd; Forsyth; Fulton; Gilmer; Gordon; Grady; Gwinnett; Habersham; Hall; Haralson; Harris; Heard; Henry;
+     * Houston; Irwin; Jackson; Jasper; Jones; Lamar; Lanier; Lee; Lowndes; Lumpkin; Macon; Marion; Meriwether; Miller;
+     * Mitchell; Monroe; Morgan; Murray; Muscogee; Newton; Oconee; Paulding; Peach; Pickens; Pike; Polk; Pulaski;
+     * Putnam; Quitman; Rabun; Randolph; Rockdale; Schley; Seminole; Spalding; Stewart; Sumter; Talbot; Taylor;
+     * Terrell; Thomas; Tift; Towns; Troup; Turner; Twiggs; Union; Upson; Walker; Walton; Webster; White; Whitfield;
+     * Wilcox; Worth.
+     */
+    public const EPSG_NAD27_GEORGIA_WEST = 'urn:ogc:def:crs:EPSG::26767';
+
+    /**
+     * NAD27 / Idaho Central
+     * Extent: USA - Idaho - counties of Blaine; Butte; Camas; Cassia; Custer; Gooding; Jerome; Lemhi; Lincoln;
+     * Minidoka; Twin Falls.
+     */
+    public const EPSG_NAD27_IDAHO_CENTRAL = 'urn:ogc:def:crs:EPSG::26769';
+
+    /**
+     * NAD27 / Idaho East
+     * Extent: USA - Idaho - counties of Bannock; Bear Lake; Bingham; Bonneville; Caribou; Clark; Franklin; Fremont;
+     * Jefferson; Madison; Oneida; Power; Teton.
+     */
+    public const EPSG_NAD27_IDAHO_EAST = 'urn:ogc:def:crs:EPSG::26768';
+
+    /**
+     * NAD27 / Idaho West
+     * Extent: USA - Idaho - counties of Ada; Adams; Benewah; Boise; Bonner; Boundary; Canyon; Clearwater; Elmore; Gem;
+     * Idaho; Kootenai; Latah; Lewis; Nez Perce; Owyhee; Payette; Shoshone; Valley; Washington.
+     */
+    public const EPSG_NAD27_IDAHO_WEST = 'urn:ogc:def:crs:EPSG::26770';
+
+    /**
+     * NAD27 / Illinois East
+     * Extent: USA - Illinois - counties of Boone; Champaign; Clark; Clay; Coles; Cook; Crawford; Cumberland; DeKalb;
+     * De Witt; Douglas; Du Page; Edgar; Edwards; Effingham; Fayette; Ford; Franklin; Gallatin; Grundy; Hamilton;
+     * Hardin; Iroquois; Jasper; Jefferson; Johnson; Kane; Kankakee; Kendall; La Salle; Lake; Lawrence; Livingston;
+     * Macon; Marion; Massac; McHenry; McLean; Moultrie; Piatt; Pope; Richland; Saline; Shelby; Vermilion; Wabash;
+     * Wayne; White; Will; Williamson.
+     */
+    public const EPSG_NAD27_ILLINOIS_EAST = 'urn:ogc:def:crs:EPSG::26771';
+
+    /**
+     * NAD27 / Illinois West
+     * Extent: USA - Illinois - counties of Adams; Alexander; Bond; Brown; Bureau; Calhoun; Carroll; Cass; Christian;
+     * Clinton; Fulton; Greene; Hancock; Henderson; Henry; Jackson; Jersey; Jo Daviess; Knox; Lee; Logan; Macoupin;
+     * Madison; Marshall; Mason; McDonough; Menard; Mercer; Monroe; Montgomery; Morgan; Ogle; Peoria; Perry; Pike;
+     * Pulaski; Putnam; Randolph; Rock Island; Sangamon; Schuyler; Scott; St Clair; Stark; Stephenson; Tazewell; Union;
+     * Warren; Washington; Whiteside; Winnebago; Woodford.
+     */
+    public const EPSG_NAD27_ILLINOIS_WEST = 'urn:ogc:def:crs:EPSG::26772';
+
+    /**
+     * NAD27 / Indiana East
+     * Extent: USA - Indiana - counties of Adams; Allen; Bartholomew; Blackford; Brown; Cass; Clark; DeKalb; Dearborn;
+     * Decatur; Delaware; Elkhart; Fayette; Floyd; Franklin; Fulton; Grant; Hamilton; Hancock; Harrison; Henry; Howard;
+     * Huntington; Jackson; Jay; Jefferson; Jennings; Johnson; Kosciusko; Lagrange; Madison; Marion; Marshall; Miami;
+     * Noble; Ohio; Randolph; Ripley; Rush; Scott; Shelby; St Joseph; Steuben; Switzerland; Tipton; Union; Wabash;
+     * Washington; Wayne; Wells; Whitley.
+     */
+    public const EPSG_NAD27_INDIANA_EAST = 'urn:ogc:def:crs:EPSG::26773';
+
+    /**
+     * NAD27 / Indiana West
+     * Extent: USA - Indiana - counties of Benton; Boone; Carroll; Clay; Clinton; Crawford; Daviess; Dubois; Fountain;
+     * Gibson; Greene; Hendricks; Jasper; Knox; La Porte; Lake; Lawrence; Martin; Monroe; Montgomery; Morgan; Newton;
+     * Orange; Owen; Parke; Perry; Pike; Porter; Posey; Pulaski; Putnam; Spencer; Starke; Sullivan; Tippecanoe;
+     * Vanderburgh; Vermillion; Vigo; Warren; Warrick; White.
+     */
+    public const EPSG_NAD27_INDIANA_WEST = 'urn:ogc:def:crs:EPSG::26774';
+
+    /**
+     * NAD27 / Iowa North
+     * Extent: USA - Iowa - counties of Allamakee; Benton; Black Hawk; Boone; Bremer; Buchanan; Buena Vista; Butler;
+     * Calhoun; Carroll; Cerro Gordo; Cherokee; Chickasaw; Clay; Clayton; Crawford; Delaware; Dickinson; Dubuque;
+     * Emmet; Fayette; Floyd; Franklin; Greene; Grundy; Hamilton; Hancock; Hardin; Howard; Humboldt; Ida; Jackson;
+     * Jones; Kossuth; Linn; Lyon; Marshall; Mitchell; Monona; O'Brien; Osceola; Palo Alto; Plymouth; Pocahontas; Sac;
+     * Sioux; Story; Tama; Webster; Winnebago; Winneshiek; Woodbury; Worth; Wright.
+     */
+    public const EPSG_NAD27_IOWA_NORTH = 'urn:ogc:def:crs:EPSG::26775';
+
+    /**
+     * NAD27 / Iowa South
+     * Extent: USA - Iowa - counties of Adair; Adams; Appanoose; Audubon; Cass; Cedar; Clarke; Clinton; Dallas; Davis;
+     * Decatur; Des Moines; Fremont; Guthrie; Harrison; Henry; Iowa; Jasper; Jefferson; Johnson; Keokuk; Lee; Louisa;
+     * Lucas; Madison; Mahaska; Marion; Mills; Monroe; Montgomery; Muscatine; Page; Polk; Pottawattamie; Poweshiek;
+     * Ringgold; Scott; Shelby; Taylor; Union; Van Buren; Wapello; Warren; Washington; Wayne.
+     */
+    public const EPSG_NAD27_IOWA_SOUTH = 'urn:ogc:def:crs:EPSG::26776';
+
+    /**
+     * NAD27 / Kansas North
+     * Extent: USA - Kansas - counties of Atchison; Brown; Cheyenne; Clay; Cloud; Decatur; Dickinson; Doniphan;
+     * Douglas; Ellis; Ellsworth; Geary; Gove; Graham; Jackson; Jefferson; Jewell; Johnson; Leavenworth; Lincoln;
+     * Logan; Marshall; Mitchell; Morris; Nemaha; Norton; Osborne; Ottawa; Phillips; Pottawatomie; Rawlins; Republic;
+     * Riley; Rooks; Russell; Saline; Shawnee; Sheridan; Sherman; Smith; Thomas; Trego; Wabaunsee; Wallace; Washington;
+     * Wyandotte.
+     */
+    public const EPSG_NAD27_KANSAS_NORTH = 'urn:ogc:def:crs:EPSG::26777';
+
+    /**
+     * NAD27 / Kansas South
+     * Extent: USA - Kansas - counties of Allen; Anderson; Barber; Barton; Bourbon; Butler; Chase; Chautauqua;
+     * Cherokee; Clark; Coffey; Comanche; Cowley; Crawford; Edwards; Elk; Finney; Ford; Franklin; Grant; Gray; Greeley;
+     * Greenwood; Hamilton; Harper; Harvey; Haskell; Hodgeman; Kearny; Kingman; Kiowa; Labette; Lane; Linn; Lyon;
+     * Marion; McPherson; Meade; Miami; Montgomery; Morton; Neosho; Ness; Osage; Pawnee; Pratt; Reno; Rice; Rush;
+     * Scott; Sedgwick; Seward; Stafford; Stanton; Stevens; Sumner; Wichita; Wilson; Woodson.
+     */
+    public const EPSG_NAD27_KANSAS_SOUTH = 'urn:ogc:def:crs:EPSG::26778';
+
+    /**
+     * NAD27 / Kentucky North
+     * Extent: USA - Kentucky - counties of Anderson; Bath; Boone; Bourbon; Boyd; Bracken; Bullitt; Campbell; Carroll;
+     * Carter; Clark; Elliott; Fayette; Fleming; Franklin; Gallatin; Grant; Greenup; Harrison; Henry; Jefferson;
+     * Jessamine; Kenton; Lawrence; Lewis; Mason; Menifee; Montgomery; Morgan; Nicholas; Oldham; Owen; Pendleton;
+     * Robertson; Rowan; Scott; Shelby; Spencer; Trimble; Woodford.
+     */
+    public const EPSG_NAD27_KENTUCKY_NORTH = 'urn:ogc:def:crs:EPSG::26779';
+
+    /**
+     * NAD27 / Kentucky South
+     * Extent: USA - Kentucky - counties of Adair; Allen; Ballard; Barren; Bell; Boyle; Breathitt; Breckinridge;
+     * Butler; Caldwell; Calloway; Carlisle; Casey; Christian; Clay; Clinton; Crittenden; Cumberland; Daviess;
+     * Edmonson; Estill; Floyd; Fulton; Garrard; Graves; Grayson; Green; Hancock; Hardin; Harlan; Hart; Henderson;
+     * Hickman; Hopkins; Jackson; Johnson; Knott; Knox; Larue; Laurel; Lee; Leslie; Letcher; Lincoln; Livingston;
+     * Logan; Lyon; Madison; Magoffin; Marion; Marshall; Martin; McCracken; McCreary; McLean; Meade; Mercer; Metcalfe;
+     * Monroe; Muhlenberg; Nelson; Ohio; Owsley; Perry; Pike; Powell; Pulaski; Rockcastle; Russell; Simpson; Taylor;
+     * Todd; Trigg; Union; Warren; Washington; Wayne; Webster; Whitley; Wolfe.
+     */
+    public const EPSG_NAD27_KENTUCKY_SOUTH = 'urn:ogc:def:crs:EPSG::26780';
+
+    /**
+     * NAD27 / Louisiana North
+     * Extent: USA - Louisiana - counties of Avoyelles; Bienville; Bossier; Caddo; Caldwell; Catahoula; Claiborne;
+     * Concordia; De Soto; East Carroll; Franklin; Grant; Jackson; La Salle; Lincoln; Madison; Morehouse; Natchitoches;
+     * Ouachita; Rapides; Red River; Richland; Sabine; Tensas; Union; Vernon; Webster; West Carroll; Winn.
+     */
+    public const EPSG_NAD27_LOUISIANA_NORTH = 'urn:ogc:def:crs:EPSG::26781';
+
+    /**
+     * NAD27 / Louisiana Offshore
+     * Extent: USA - central Gulf of Mexico outer continental shelf (GoM OCS) planning area, deep water portion
+     * This system is NOT used for oil industry purposes. Use NAD27 / Louisiana South (CRS code 26782) in state waters
+     * and on LA OCS shelf and NAD27 / BLM (CRS codes 32065-66) in OCS deep water protraction areas.
+     */
+    public const EPSG_NAD27_LOUISIANA_OFFSHORE = 'urn:ogc:def:crs:EPSG::32099';
+
+    /**
+     * NAD27 / Louisiana South
+     * Extent: USA - Louisiana - counties of Acadia; Allen; Ascension; Assumption; Beauregard; Calcasieu; Cameron; East
+     * Baton Rouge; East Feliciana; Evangeline; Iberia; Iberville; Jefferson; Jefferson Davis; Lafayette; LaFourche;
+     * Livingston; Orleans; Plaquemines; Pointe Coupee; St Bernard; St Charles; St Helena; St James; St John the
+     * Baptist; St Landry; St Martin; St Mary; St Tammany; Tangipahoa; Terrebonne; Vermilion; Washington; West Baton
+     * Rouge; West Feliciana. Also Gulf of Mexico outer continental shelf (GoM OCS) protraction areas Sabine Pass (LA);
+     * West Cameron; East Cameron; Vermilion; South Marsh Island; Eugene Island; Ship Shoal; South Pelto; Bay Marchand;
+     * South Timbalier; Grand Isle; West Delta; South Pass; Main Pass; Breton Sound; Chandeleur.
+     */
+    public const EPSG_NAD27_LOUISIANA_SOUTH = 'urn:ogc:def:crs:EPSG::26782';
+
+    /**
+     * NAD27 / Maine East
+     * Extent: USA - Maine - counties of Aroostook; Hancock; Knox; Penobscot; Piscataquis; Waldo; Washington
+     * Replaced by Maine Coordinate System of 1983.
+     */
+    public const EPSG_NAD27_MAINE_EAST = 'urn:ogc:def:crs:EPSG::26783';
+
+    /**
+     * NAD27 / Maine West
+     * Extent: USA - Maine - counties of Androscoggin; Cumberland; Franklin; Kennebec; Lincoln; Oxford; Sagadahoc;
+     * Somerset; York
+     * Replaced by Maine Coordinate System of 1983.
+     */
+    public const EPSG_NAD27_MAINE_WEST = 'urn:ogc:def:crs:EPSG::26784';
+
+    /**
+     * NAD27 / Maryland
+     * Extent: USA - Maryland - counties of Allegany; Anne Arundel; Baltimore; Calvert; Caroline; Carroll; Cecil;
+     * Charles; Dorchester; Frederick; Garrett; Harford; Howard; Kent; Montgomery; Prince Georges; Queen Annes;
+     * Somerset; St Marys; Talbot; Washington; Wicomico; Worcester. District of Columbia (DC).
+     */
+    public const EPSG_NAD27_MARYLAND = 'urn:ogc:def:crs:EPSG::26785';
+
+    /**
+     * NAD27 / Massachusetts Island
+     * Extent: USA - Massachusetts offshore - counties of Dukes; Nantucket.
+     */
+    public const EPSG_NAD27_MASSACHUSETTS_ISLAND = 'urn:ogc:def:crs:EPSG::26787';
+
+    /**
+     * NAD27 / Massachusetts Mainland
+     * Extent: USA - Massachusetts onshore - counties of Barnstable; Berkshire; Bristol; Essex; Franklin; Hampden;
+     * Hampshire; Middlesex; Norfolk; Plymouth; Suffolk; Worcester.
+     */
+    public const EPSG_NAD27_MASSACHUSETTS_MAINLAND = 'urn:ogc:def:crs:EPSG::26786';
+
+    /**
+     * NAD27 / Michigan Central
+     * Extent: USA - Michigan - counties of Alcona; Alpena; Antrim; Arenac; Benzie; Charlevoix; Cheboygan; Clare;
+     * Crawford; Emmet; Gladwin; Grand Traverse; Iosco; Kalkaska; Lake; Leelanau; Manistee; Mason; Missaukee;
+     * Montmorency; Ogemaw; Osceola; Oscoda; Otsego; Presque Isle; Roscommon; Wexford
+     * From 1964 this Lambert Conic Conformal (LCC) zone replaces the northern parts of the Transverse Mercator (TM)
+     * NAD27 / Michigan East and Old Central zones (CRS codes 5623 and 5624).
+     */
+    public const EPSG_NAD27_MICHIGAN_CENTRAL = 'urn:ogc:def:crs:EPSG::6201';
+
+    /**
+     * NAD27 / Michigan East
+     * Extent: USA - Michigan - counties of Alcona; Alpena; Arenac; Bay; Cheboygan; Chippewa; Clinton; Crawford;
+     * Genesee; Gladwin; Gratiot; Hillsdale; Huron; Ingham; Iosco; Jackson; Lapeer; Lenawee; Livingston; Macomb;
+     * Midland; Monroe; Montmorency; Oakland; Ogemaw; Oscoda; Otsego; Presque Isle; Roscommon; Saginaw; Sanilac;
+     * Shiawassee; St Clair; Tuscola; Washtenaw; Wayne
+     * Introduced 1934. After 1964, this Transverse Mercator (TM) zone replaced by NAD27 / Michigan Central and NAD27 /
+     * Michigan South Lambert Conic Conformal (LCC) zones (CRS codes 6201 and 6202).
+     */
+    public const EPSG_NAD27_MICHIGAN_EAST = 'urn:ogc:def:crs:EPSG::5623';
+
+    /**
+     * NAD27 / Michigan North
+     * Extent: USA - Michigan north of approximately 45°45'N - counties of Alger; Baraga; Chippewa; Delta; Dickinson;
+     * Gogebic; Houghton; Iron; Keweenaw; Luce; Mackinac; Marquette; Menominee; Ontonagon; Schoolcraft
+     * From 1964 this Lambert Conic Conformal (LCC) zone replaces the NAD27 / Michigan West Transverse Mercator (TM)
+     * zone (CRS code 5625).
+     */
+    public const EPSG_NAD27_MICHIGAN_NORTH = 'urn:ogc:def:crs:EPSG::6966';
+
+    /**
+     * NAD27 / Michigan Old Central
+     * Extent: USA - Michigan - counties of Alger; Allegan; Antrim; Barry; Benzie; Berrien; Branch; Calhoun; Cass;
+     * Charlevoix; Clare; Delta; Eaton; Emmet; Grand Traverse; Ionia; Isabella; Kalamazoo; Kalkaska; Kent; Lake;
+     * Leelanau; Luce; Mackinac; Manistee; Mason; Mecosta; Missaukee; Montcalm; Muskegon; Newaygo; Oceana; Osceola;
+     * Ottawa; St Joseph; Schoolcraft; Van Buren; Wexford
+     * Introduced 1934. After 1964, this TM zone replaced by NAD27 / Michigan North, Central and South Lambert (LCC)
+     * zones (CRS codes 6966, 6201 and 6202); the NW islands area to the North zone, remainder of this zone split
+     * between the Central and South zones.
+     */
+    public const EPSG_NAD27_MICHIGAN_OLD_CENTRAL = 'urn:ogc:def:crs:EPSG::5624';
+
+    /**
+     * NAD27 / Michigan South
+     * Extent: USA - Michigan - counties of Allegan; Barry; Bay; Berrien; Branch; Calhoun; Cass; Clinton; Eaton;
+     * Genesee; Gratiot; Hillsdale; Huron; Ingham; Ionia; Isabella; Jackson; Kalamazoo; Kent; Lapeer; Lenawee;
+     * Livingston; Macomb; Mecosta; Midland; Monroe; Montcalm; Muskegon; Newaygo; Oakland; Oceana; Ottawa; Saginaw;
+     * Sanilac; Shiawassee; St Clair; St Joseph; Tuscola; Van Buren; Washtenaw; Wayne
+     * From 1964 this Lambert Conic Conformal (LCC) zone replaces the southern parts of the Transverse Mercator (TM)
+     * NAD27 / Michigan East and Old Central zones (CRS codes 5623 and 5624).
+     */
+    public const EPSG_NAD27_MICHIGAN_SOUTH = 'urn:ogc:def:crs:EPSG::6202';
+
+    /**
+     * NAD27 / Michigan West
+     * Extent: USA - Michigan - counties of Baraga; Dickinson; Gogebic; Houghton; Iron; Keweenaw; Marquette; Menominee;
+     * Ontonagon
+     * Introduced 1934. After 1964, this Transverse Mercator (TM) zone replaced by NAD27 / Michigan North Lambert Conic
+     * Conformal (LCC) zone (CRS code 6966).
+     */
+    public const EPSG_NAD27_MICHIGAN_WEST = 'urn:ogc:def:crs:EPSG::5625';
+
+    /**
+     * NAD27 / Minnesota Central
+     * Extent: USA - Minnesota - counties of Aitkin; Becker; Benton; Carlton; Cass; Chisago; Clay; Crow Wing; Douglas;
+     * Grant; Hubbard; Isanti; Kanabec; Mille Lacs; Morrison; Otter Tail; Pine; Pope; Stearns; Stevens; Todd; Traverse;
+     * Wadena; Wilkin.
+     */
+    public const EPSG_NAD27_MINNESOTA_CENTRAL = 'urn:ogc:def:crs:EPSG::26792';
+
+    /**
+     * NAD27 / Minnesota North
+     * Extent: USA - Minnesota - counties of Beltrami; Clearwater; Cook; Itasca; Kittson; Koochiching; Lake; Lake of
+     * the Woods; Mahnomen; Marshall; Norman; Pennington; Polk; Red Lake; Roseau; St Louis.
+     */
+    public const EPSG_NAD27_MINNESOTA_NORTH = 'urn:ogc:def:crs:EPSG::26791';
+
+    /**
+     * NAD27 / Minnesota South
+     * Extent: USA - Minnesota - counties of Anoka; Big Stone; Blue Earth; Brown; Carver; Chippewa; Cottonwood; Dakota;
+     * Dodge; Faribault; Fillmore; Freeborn; Goodhue; Hennepin; Houston; Jackson; Kandiyohi; Lac Qui Parle; Le Sueur;
+     * Lincoln; Lyon; Martin; McLeod; Meeker; Mower; Murray; Nicollet; Nobles; Olmsted; Pipestone; Ramsey; Redwood;
+     * Renville; Rice; Rock; Scott; Sherburne; Sibley; Steele; Swift; Wabasha; Waseca; Washington; Watonwan; Winona;
+     * Wright; Yellow Medicine.
+     */
+    public const EPSG_NAD27_MINNESOTA_SOUTH = 'urn:ogc:def:crs:EPSG::26793';
+
+    /**
+     * NAD27 / Mississippi East
+     * Extent: USA - Mississippi - counties of Alcorn; Attala; Benton; Calhoun; Chickasaw; Choctaw; Clarke; Clay;
+     * Covington; Forrest; George; Greene; Hancock; Harrison; Itawamba; Jackson; Jasper; Jones; Kemper; Lafayette;
+     * Lamar; Lauderdale; Leake; Lee; Lowndes; Marshall; Monroe; Neshoba; Newton; Noxubee; Oktibbeha; Pearl River;
+     * Perry; Pontotoc; Prentiss; Scott; Smith; Stone; Tippah; Tishomingo; Union; Wayne; Webster; Winston.
+     */
+    public const EPSG_NAD27_MISSISSIPPI_EAST = 'urn:ogc:def:crs:EPSG::26794';
+
+    /**
+     * NAD27 / Mississippi West
+     * Extent: USA - Mississippi - counties of Adams; Amite; Bolivar; Carroll; Claiborne; Coahoma; Copiah; De Soto;
+     * Franklin; Grenada; Hinds; Holmes; Humphreys; Issaquena; Jefferson; Jefferson Davis; Lawrence; Leflore; Lincoln;
+     * Madison; Marion; Montgomery; Panola; Pike; Quitman; Rankin; Sharkey; Simpson; Sunflower; Tallahatchie; Tate;
+     * Tunica; Walthall; Warren; Washington; Wilkinson; Yalobusha; Yazoo.
+     */
+    public const EPSG_NAD27_MISSISSIPPI_WEST = 'urn:ogc:def:crs:EPSG::26795';
+
+    /**
+     * NAD27 / Missouri Central
+     * Extent: USA - Missouri - counties of Adair; Audrain; Benton; Boone; Callaway; Camden; Carroll; Chariton;
+     * Christian; Cole; Cooper; Dallas; Douglas; Greene; Grundy; Hickory; Howard; Howell; Knox; Laclede; Linn;
+     * Livingston; Macon; Maries; Mercer; Miller; Moniteau; Monroe; Morgan; Osage; Ozark; Pettis; Phelps; Polk;
+     * Pulaski; Putnam; Randolph; Saline; Schuyler; Scotland; Shelby; Stone; Sullivan; Taney; Texas; Webster; Wright.
+     */
+    public const EPSG_NAD27_MISSOURI_CENTRAL = 'urn:ogc:def:crs:EPSG::26797';
+
+    /**
+     * NAD27 / Missouri East
+     * Extent: USA - Missouri - counties of Bollinger; Butler; Cape Girardeau; Carter; Clark; Crawford; Dent; Dunklin;
+     * Franklin; Gasconade; Iron; Jefferson; Lewis; Lincoln; Madison; Marion; Mississippi; Montgomery; New Madrid;
+     * Oregon; Pemiscot; Perry; Pike; Ralls; Reynolds; Ripley; Scott; Shannon; St Charles; St Francois; St Louis; Ste.
+     * Genevieve; Stoddard; Warren; Washington; Wayne.
+     */
+    public const EPSG_NAD27_MISSOURI_EAST = 'urn:ogc:def:crs:EPSG::26796';
+
+    /**
+     * NAD27 / Missouri West
+     * Extent: USA - Missouri - counties of Andrew; Atchison; Barry; Barton; Bates; Buchanan; Caldwell; Cass; Cedar;
+     * Clay; Clinton; Dade; Daviess; DeKalb; Gentry; Harrison; Henry; Holt; Jackson; Jasper; Johnson; Lafayette;
+     * Lawrence; McDonald; Newton; Nodaway; Platte; Ray; St Clair; Vernon; Worth.
+     */
+    public const EPSG_NAD27_MISSOURI_WEST = 'urn:ogc:def:crs:EPSG::26798';
+
+    /**
+     * NAD27 / Montana Central
+     * Extent: USA - Montana - counties of Cascade; Dawson; Fergus; Garfield; Judith Basin; Lake; Lewis and Clark;
+     * McCone; Meagher; Mineral; Missoula; Petroleum; Powell; Prairie; Richland; Sanders; Wibaux.
+     */
+    public const EPSG_NAD27_MONTANA_CENTRAL = 'urn:ogc:def:crs:EPSG::32002';
+
+    /**
+     * NAD27 / Montana North
+     * Extent: USA - Montana north of approximately 47°50'N - counties of Blaine; Chouteau; Daniels; Flathead;
+     * Glacier; Hill; Liberty; Lincoln; Phillips; Pondera; Roosevelt; Sheridan; Teton; Toole; Valley.
+     */
+    public const EPSG_NAD27_MONTANA_NORTH = 'urn:ogc:def:crs:EPSG::32001';
+
+    /**
+     * NAD27 / Montana South
+     * Extent: USA - Montana - counties of Beaverhead; Big Horn; Broadwater; Carbon; Carter; Custer; Deer Lodge;
+     * Fallon; Gallatin; Golden Valley; Granite; Jefferson; Madison; Musselshell; Park; Powder River; Ravalli; Rosebud;
+     * Silver Bow; Stillwater; Sweet Grass; Treasure; Wheatland; Yellowstone.
+     */
+    public const EPSG_NAD27_MONTANA_SOUTH = 'urn:ogc:def:crs:EPSG::32003';
+
+    /**
+     * NAD27 / MTM zone 1
+     * Extent: Canada - Newfoundland - onshore east of 54°30'W.
+     */
+    public const EPSG_NAD27_MTM_ZONE_1 = 'urn:ogc:def:crs:EPSG::32081';
+
+    /**
+     * NAD27 / MTM zone 10
+     * Extent: Canada - Ontario - between 81°W and 78°W: south of 46°N in area to west of 80°15'W, south of 47°N
+     * in area between 80°15'W and 79°30'W, entire province between 79°30'W and 78°W
+     * Large and medium scale topographic mapping and engineering survey within City of Toronto.
+     */
+    public const EPSG_NAD27_MTM_ZONE_10 = 'urn:ogc:def:crs:EPSG::7991';
+
+    /**
+     * NAD27 / MTM zone 2
+     * Extent: Canada - Newfoundland and Labrador between 57°30'W and 54°30'W.
+     */
+    public const EPSG_NAD27_MTM_ZONE_2 = 'urn:ogc:def:crs:EPSG::32082';
+
+    /**
+     * NAD27 / MTM zone 3
+     * Extent: Canada - Newfoundland west of 57°30'W.
+     */
+    public const EPSG_NAD27_MTM_ZONE_3 = 'urn:ogc:def:crs:EPSG::32083';
+
+    /**
+     * NAD27 / MTM zone 4
+     * Extent: Canada - Labrador between 63°W and 60°W.
+     */
+    public const EPSG_NAD27_MTM_ZONE_4 = 'urn:ogc:def:crs:EPSG::32084';
+
+    /**
+     * NAD27 / MTM zone 5
+     * Extent: Canada - Labrador - 66°W to 63°W.
+     */
+    public const EPSG_NAD27_MTM_ZONE_5 = 'urn:ogc:def:crs:EPSG::32085';
+
+    /**
+     * NAD27 / MTM zone 6
+     * Extent: Canada - Labrador - west of 66°W.
+     */
+    public const EPSG_NAD27_MTM_ZONE_6 = 'urn:ogc:def:crs:EPSG::32086';
 }

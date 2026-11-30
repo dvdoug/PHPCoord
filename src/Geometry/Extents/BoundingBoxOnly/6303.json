@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6303",
+    "title": "North America/USA - Nebraska - Valentine",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-102.19, 41.98], [-100.06, 41.98], [-100.06, 43.1], [-102.19, 43.1], [-102.19, 41.98]
+        ]
+    ]
+}

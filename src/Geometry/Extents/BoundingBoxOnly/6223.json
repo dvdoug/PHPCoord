@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6223",
+    "title": "North America/USA - Michigan - Escanaba",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-87.47, 45.22], [-85.75, 45.22], [-85.75, 47.92], [-87.47, 47.92], [-87.47, 45.22]
+        ]
+    ]
+}

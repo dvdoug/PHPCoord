@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6212",
+    "title": "North America/USA - Michigan - Flint",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-84.47, 42.37], [-82.23, 42.37], [-82.23, 43.43], [-84.47, 43.43], [-84.47, 42.37]
+        ]
+    ]
+}

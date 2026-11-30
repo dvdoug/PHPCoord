@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6211",
+    "title": "North America/USA - Michigan - Detroit",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-83.88, 41.62], [-82.60000000000001, 41.62], [-82.60000000000001, 43], [-83.88, 43], [-83.88, 41.62]
+        ]
+    ]
+}

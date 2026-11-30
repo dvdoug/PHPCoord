@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6318",
+    "title": "North America/USA - Nebraska - Imperial",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-102.16, 39.9], [-101.14, 39.9], [-101.14, 41.11], [-102.16, 41.11], [-102.16, 39.9]
+        ]
+    ]
+}

@@ -187,6 +187,13 @@ class CRSTransformationsAsia
             'accuracy' => 1.0,
         ],
         [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::26012',
+            'name' => 'SVY21 to SHD height',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::26011',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::6916',
+            'accuracy' => 0.04,
+        ],
+        [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::3818',
             'name' => 'Taiwan 2-degree TM zone 119',
             'source_crs' => 'urn:ogc:def:crs:EPSG::3821',

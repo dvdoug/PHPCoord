@@ -108,9 +108,9 @@
 4183	Geographic 2D	Azores Central 1948	Graciosa	6183	Portugal - Azores C - onshore
 4184	Geographic 2D	Azores Oriental 1940	Sao Braz	6184	Portugal - Azores E - onshore
 4188	Geographic 2D	OSNI 1952		6188	UK - Northern Ireland - onshore
-4189	Geographic 2D	REGVEN		6189	Venezuela
-4963	Geographic 3D	REGVEN		6189	Venezuela
-4962	Geocentric	REGVEN		6189	Venezuela
+4189	Geographic 2D	SIRGAS-REGVEN		6189	Venezuela
+4963	Geographic 3D	SIRGAS-REGVEN		6189	Venezuela
+4962	Geocentric	SIRGAS-REGVEN		6189	Venezuela
 4190	Geographic 2D	POSGAR 98	National Geodetic System [Argentina]	6190	Argentina
 4961	Geographic 3D	POSGAR 98		6190	Argentina
 4960	Geocentric	POSGAR 98		6190	Argentina

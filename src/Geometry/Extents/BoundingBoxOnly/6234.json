@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6234",
+    "title": "North America/USA - Minnesota - Bemidji",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-95.71, 47.05], [-94.31, 47.05], [-94.31, 48.65], [-95.71, 48.65], [-95.71, 47.05]
+        ]
+    ]
+}

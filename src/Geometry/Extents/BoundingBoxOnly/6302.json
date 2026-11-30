@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6302",
+    "title": "North America/USA - Nebraska - Gordon",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-102.89999999999999, 41.9], [-101.9, 41.9], [-101.9, 43.1], [-102.89999999999999, 43.1], [-102.89999999999999, 41.9]
+        ]
+    ]
+}

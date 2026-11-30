@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6321",
+    "title": "North America/USA - Nebraska - Grand Island",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-99.53, 39.9], [-98.17, 39.9], [-98.17, 41.15], [-99.53, 41.15], [-99.53, 39.9]
+        ]
+    ]
+}

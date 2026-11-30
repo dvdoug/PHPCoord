@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6334",
+    "title": "North America/USA - North Dakota - Carrington",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-100.78, 47.14], [-97.86, 47.14], [-97.86, 47.95], [-100.78, 47.95], [-100.78, 47.14]
+        ]
+    ]
+}

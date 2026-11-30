@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6274",
+    "title": "North America/USA - Missouri - Branson",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-93.72, 36.39], [-91.55000000000001, 36.39], [-91.55000000000001, 37.18], [-93.72, 37.18], [-93.72, 36.39]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6238",
+    "title": "North America/USA - Minnesota - Mahnomen",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-96.16999999999999, 47.05], [-95.45, 47.05], [-95.45, 47.61], [-96.16999999999999, 47.61], [-96.16999999999999, 47.05]
+        ]
+    ]
+}

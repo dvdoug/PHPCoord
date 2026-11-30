@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6196",
+    "title": "North America/USA - Idaho - Central North",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-115.41, 43.46], [-112.71000000000001, 43.46], [-112.71000000000001, 45.81], [-115.41, 45.81], [-115.41, 43.46]
+        ]
+    ]
+}

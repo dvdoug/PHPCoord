@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6138",
+    "title": "North America/USA - Arkansas - SPCS 2",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-93.63, 35.61], [-92.30000000000001, 35.61], [-92.30000000000001, 36.6], [-93.63, 36.6], [-93.63, 35.61]
+        ]
+    ]
+}

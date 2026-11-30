@@ -1157,6 +1157,18 @@ GDM2020
 
 Static snapshot at epoch 2020.0 of dynamic CRS GDM2020. Adopted 2021-10-15. Replaces GDM2000, GDM2000 (2006) and GDM2000 (2016).
 
+GGD2015
+-------
+| Extent: Guyana
+
+.. code-block:: php
+
+    Geocentric::fromSRID(Geocentric::EPSG_GGD2015)
+    Geocentric::fromSRID('urn:ogc:def:crs:EPSG::12521')
+    CoordinateReferenceSystem::fromSRID(Geocentric::EPSG_GGD2015)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::12521')
+
+
 GR96
 ----
 | Extent: Greenland
@@ -1219,7 +1231,7 @@ Georgia Geodetic Datum
 
 Hartebeesthoek94
 ----------------
-| Extent: Eswatini (Swaziland); Lesotho; South Africa
+| Extent: South Africa - mainland onshore
 
 .. code-block:: php
 
@@ -2455,19 +2467,6 @@ REGCAN95
     CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::4079')
 
 
-REGVEN
-------
-| Extent: Venezuela
-
-.. code-block:: php
-
-    Geocentric::fromSRID(Geocentric::EPSG_REGVEN)
-    Geocentric::fromSRID('urn:ogc:def:crs:EPSG::4962')
-    CoordinateReferenceSystem::fromSRID(Geocentric::EPSG_REGVEN)
-    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::4962')
-
-Densification in Venezuela of SIRGAS.
-
 RGAF09
 ------
 | Extent: French Antilles - Guadeloupe (including Grande Terre, Basse Terre, Marie Galante, Les Saintes, Iles de la Petite Terre, La Desirade); Martinique; St Barthélemy; St Martin
@@ -2677,6 +2676,7 @@ SHGD2015
     CoordinateReferenceSystem::fromSRID(Geocentric::EPSG_SHGD2015)
     CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::7884')
 
+Replaces St. Helena Tritan (code 7879) from 2015.
 
 SIRGAS 1995
 -----------
@@ -2990,6 +2990,19 @@ SIRGAS-Chile 2025
 
 Densification of SIRGAS-CON within Chile at epoch 2025.00. Replaces SIRGAS-Chile 2021 (CRS code 20039) due to significant tectonic deformation.
 
+SIRGAS-REGVEN
+-------------
+| Extent: Venezuela
+
+.. code-block:: php
+
+    Geocentric::fromSRID(Geocentric::EPSG_SIRGAS_REGVEN)
+    Geocentric::fromSRID('urn:ogc:def:crs:EPSG::4962')
+    CoordinateReferenceSystem::fromSRID(Geocentric::EPSG_SIRGAS_REGVEN)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::4962')
+
+Densification in Venezuela of SIRGAS 1995.
+
 SIRGAS-ROU98
 ------------
 | Extent: Uruguay
@@ -3040,6 +3053,18 @@ SRGI2013 epoch 2021.0
     CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::11029')
 
 Static snapshot at epoch 2021.0 of SRGI2013 dynamic CRS (CRS code 9468). Geometric component of national control network (JKG). Replaces SRGI2013 epoch 2012.0 coordinates of INACORS GNSS reference stations from 2025-02-25T14:10Z.
+
+SVY21
+-----
+| Extent: Singapore
+
+.. code-block:: php
+
+    Geocentric::fromSRID(Geocentric::EPSG_SVY21)
+    Geocentric::fromSRID('urn:ogc:def:crs:EPSG::26010')
+    CoordinateReferenceSystem::fromSRID(Geocentric::EPSG_SVY21)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::26010')
+
 
 Saba
 ----

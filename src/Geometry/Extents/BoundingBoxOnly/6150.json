@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6150",
+    "title": "North America/USA - Arkansas - SPCS 14",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-92.58, 33.6], [-90.43, 33.6], [-90.43, 34.75], [-92.58, 34.75], [-92.58, 33.6]
+        ]
+    ]
+}

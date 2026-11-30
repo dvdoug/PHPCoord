@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6518",
+    "title": "North America/USA - Texas - Rockwall",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-96.63, 31.9], [-95.2, 31.9], [-95.2, 34.050000000000004], [-96.63, 34.050000000000004], [-96.63, 31.9]
+        ]
+    ]
+}

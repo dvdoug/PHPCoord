@@ -511,8 +511,8 @@ trait GeocentricSRIDData
             'name' => 'Hartebeesthoek94',
             'coordinate_system' => 'urn:ogc:def:cs:EPSG::6500',
             'datum' => 'urn:ogc:def:datum:EPSG::6148',
-            'extent' => ['urn:ogc:def:area:EPSG::4540'],
-            'extent_name' => 'Africa - South Africa, Lesotho and Eswatini',
+            'extent' => ['urn:ogc:def:area:EPSG::3309'],
+            'extent_name' => 'South Africa - onshore',
             'scope' => [
                 1027,
             ],
@@ -629,7 +629,7 @@ trait GeocentricSRIDData
             'help' => 'Densification in Argentina of SIRGAS 1995. Until May 2009 replaced POSGAR 94 for many practical purposes (but not as the legal system). POSGAR 94 was officially replaced by POSGAR 2007 in May 2009.',
         ],
         'urn:ogc:def:crs:EPSG::4962' => [
-            'name' => 'REGVEN',
+            'name' => 'SIRGAS-REGVEN',
             'coordinate_system' => 'urn:ogc:def:cs:EPSG::6500',
             'datum' => 'urn:ogc:def:datum:EPSG::6189',
             'extent' => ['urn:ogc:def:area:EPSG::1251'],
@@ -637,7 +637,7 @@ trait GeocentricSRIDData
             'scope' => [
                 1027,
             ],
-            'help' => 'Densification in Venezuela of SIRGAS.',
+            'help' => 'Densification in Venezuela of SIRGAS 1995.',
         ],
         'urn:ogc:def:crs:EPSG::4964' => [
             'name' => 'ETRS89-FRA [RGF93 v1]',
@@ -1374,7 +1374,7 @@ trait GeocentricSRIDData
             'scope' => [
                 1146,
             ],
-            'help' => '',
+            'help' => 'Replaces St. Helena Tritan (code 7879) from 2015.',
         ],
         'urn:ogc:def:crs:EPSG::7914' => [
             'name' => 'ETRF89',
@@ -2883,6 +2883,17 @@ trait GeocentricSRIDData
             ],
             'help' => 'Static snapshot at epoch 2020.0 of dynamic CRS GDM2020. Adopted 2021-10-15. Replaces GDM2000, GDM2000 (2006) and GDM2000 (2016).',
         ],
+        'urn:ogc:def:crs:EPSG::12521' => [
+            'name' => 'GGD2015',
+            'coordinate_system' => 'urn:ogc:def:cs:EPSG::6500',
+            'datum' => 'urn:ogc:def:datum:EPSG::1474',
+            'extent' => ['urn:ogc:def:area:EPSG::1114'],
+            'extent_name' => 'Guyana',
+            'scope' => [
+                1026,
+            ],
+            'help' => '',
+        ],
         'urn:ogc:def:crs:EPSG::20039' => [
             'name' => 'SIRGAS-Chile 2021',
             'coordinate_system' => 'urn:ogc:def:cs:EPSG::6500',
@@ -2900,6 +2911,17 @@ trait GeocentricSRIDData
             'datum' => 'urn:ogc:def:datum:EPSG::1329',
             'extent' => ['urn:ogc:def:area:EPSG::1070'],
             'extent_name' => 'Colombia',
+            'scope' => [
+                1027,
+            ],
+            'help' => '',
+        ],
+        'urn:ogc:def:crs:EPSG::26010' => [
+            'name' => 'SVY21',
+            'coordinate_system' => 'urn:ogc:def:cs:EPSG::6500',
+            'datum' => 'urn:ogc:def:datum:EPSG::6757',
+            'extent' => ['urn:ogc:def:area:EPSG::1210'],
+            'extent_name' => 'Singapore',
             'scope' => [
                 1027,
             ],
