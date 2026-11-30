@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6450",
+    "title": "North America/USA - Oklahoma - Hugo",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-96.1, 33.76], [-94.71000000000001, 33.76], [-94.71000000000001, 35.56], [-96.1, 35.56], [-96.1, 33.76]
+        ]
+    ]
+}

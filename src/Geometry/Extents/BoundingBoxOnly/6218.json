@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6218",
+    "title": "North America/USA - Michigan - Newaygo",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-87.25, 43.01], [-84.26, 43.01], [-84.26, 43.93], [-87.25, 43.93], [-87.25, 43.01]
+        ]
+    ]
+}

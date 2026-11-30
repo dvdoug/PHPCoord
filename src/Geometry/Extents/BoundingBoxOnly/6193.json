@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6193",
+    "title": "North America/USA - Florida Peninsula",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-83.67999999999999, 24.29], [-79.87, 24.29], [-79.87, 30.93], [-83.67999999999999, 30.93], [-83.67999999999999, 24.29]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6004",
+    "title": "North America/USA - Alabama - West",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-88.58, 30.04], [-86.96000000000001, 30.04], [-86.96000000000001, 35.11], [-88.58, 35.11], [-88.58, 30.04]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6153",
+    "title": "North America/USA - California - Los Angeles",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-120.83999999999999, 33.23], [-116.39, 33.23], [-116.39, 35.22], [-120.83999999999999, 35.22], [-120.83999999999999, 33.23]
+        ]
+    ]
+}

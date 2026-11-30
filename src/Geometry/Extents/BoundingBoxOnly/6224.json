@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6224",
+    "title": "North America/USA - Michigan - Marquette",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-88.24, 44.97], [-87.01, 44.97], [-87.01, 47.33], [-88.24, 47.33], [-88.24, 44.97]
+        ]
+    ]
+}

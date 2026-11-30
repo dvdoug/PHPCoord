@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6448",
+    "title": "North America/USA - Oklahoma - Sapulpa",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-97.07, 33.72], [-95.61, 33.72], [-95.61, 36.27], [-97.07, 36.27], [-97.07, 33.72]
+        ]
+    ]
+}

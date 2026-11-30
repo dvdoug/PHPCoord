@@ -1,6 +1,11 @@
 # Changelog
 
 ## [Unreleased]
+### Added
+- Support for the Singapore height separation model (SVY21 to SHD height)
+### Changed
+- Updates to data for American Samoa, Guam, Guyana, Northern Mariana Islands, Puerto Rico, Singapore, South Africa,
+  US Minor Outlying Islands, US Virgin Islands, USA and Venezuela
 ### Fixed
 - Backwards compatible class aliases for the old `PHPCoord\*Point` namespace are now declared lazily, so including
   Composer's autoloader no longer loads all point and CRS classes (saving ~20 MB of memory)

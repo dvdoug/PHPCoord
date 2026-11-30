@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6267",
+    "title": "North America/USA - Missouri - Poplar Bluff",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-91.78, 36.39], [-90.03, 36.39], [-90.03, 37.21], [-91.78, 37.21], [-91.78, 36.39]
+        ]
+    ]
+}

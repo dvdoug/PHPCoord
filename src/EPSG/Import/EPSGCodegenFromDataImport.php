@@ -309,6 +309,7 @@ class EPSGCodegenFromDataImport
         10822, // ASC ch_2019z.asc
         10823, // ASC ch_2019m.asc
         12207, // dE_2km_V1.0.grd, dN_2km_V1.0.grd
+        26007, // dE_2km_V1.0.grd, dN_2km_V1.0.grd (replaces 12207)
         11337, // NTv2 d03tod23.gsb
         11339, // GTX drukgeoid2022.gtx
         11384, // GTX drukgeoid2022.gtx

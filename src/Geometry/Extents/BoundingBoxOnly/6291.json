@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6291",
+    "title": "North America/USA - Montana - Bears Paw",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-110.86, 47.61], [-108.13000000000001, 47.61], [-108.13000000000001, 49.11], [-110.86, 49.11], [-110.86, 47.61]
+        ]
+    ]
+}

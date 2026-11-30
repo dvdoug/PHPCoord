@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6209",
+    "title": "North America/USA - Kentucky - North Central",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-86.05, 37.699999999999996], [-84.09, 37.699999999999996], [-84.09, 39.25], [-86.05, 39.25], [-86.05, 37.699999999999996]
+        ]
+    ]
+}

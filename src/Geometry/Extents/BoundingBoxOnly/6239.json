@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6239",
+    "title": "North America/USA - Minnesota - Detroit Lakes",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-96.3, 46.61], [-95.06, 46.61], [-95.06, 47.26], [-96.3, 47.26], [-96.3, 46.61]
+        ]
+    ]
+}

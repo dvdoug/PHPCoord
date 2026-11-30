@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6323",
+    "title": "North America/USA - Nebraska - Lincoln",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-97.47, 39.9], [-96.21000000000001, 39.9], [-96.21000000000001, 41.56], [-97.47, 41.56], [-97.47, 39.9]
+        ]
+    ]
+}

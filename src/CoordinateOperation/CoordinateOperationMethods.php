@@ -897,6 +897,11 @@ class CoordinateOperationMethods
     public const EPSG_SIMILARITY_TRANSFORMATION = 'urn:ogc:def:method:EPSG::9621';
 
     /**
+     * Singapore height separation model.
+     */
+    public const EPSG_SINGAPORE_HEIGHT_SEPARATION_MODEL = 'urn:ogc:def:method:EPSG::1166';
+
+    /**
      * Swiss Oblique Cylindrical.
      */
     public const EPSG_SWISS_OBLIQUE_CYLINDRICAL = 'urn:ogc:def:method:EPSG::9814';
@@ -3645,6 +3650,31 @@ class CoordinateOperationMethods
             ],
             'help' => '',
         ],
+        'urn:ogc:def:method:EPSG::1166' => [
+            'name' => 'Singapore height separation model',
+            'reversible' => false,
+            'paramData' => [
+                'A0' => [
+                    'reverses' => false,
+                ],
+                'Au1v0' => [
+                    'reverses' => false,
+                ],
+                'Au0v1' => [
+                    'reverses' => false,
+                ],
+                'Au2v0' => [
+                    'reverses' => false,
+                ],
+                'Au0v2' => [
+                    'reverses' => false,
+                ],
+                'Au6v1' => [
+                    'reverses' => false,
+                ],
+            ],
+            'help' => '',
+        ],
         'urn:ogc:def:method:EPSG::9601' => [
             'name' => 'Longitude rotation',
             'reversible' => true,
@@ -5885,6 +5915,7 @@ class CoordinateOperationMethods
         self::EPSG_GEOCENTRIC_TRANSLATIONS_GEOG2D_DOMAIN_BY_GRID_IGN => 'offsetsFromGrid',
         self::EPSG_GEOG3D_TO_GEOG2D_PLUS_GRAVITYRELATEDHEIGHT_GTX => 'geographic3DTo2DPlusGravityHeightFromGrid',
         self::EPSG_GEOGRAPHIC3D_TO_GRAVITYRELATEDHEIGHT_GTX => 'geographic3DToGravityHeightFromGrid',
+        self::EPSG_SINGAPORE_HEIGHT_SEPARATION_MODEL => 'singaporeHeightSeparationModel',
         self::EPSG_GEOG3D_TO_GEOG2D_PLUS_DEPTH_GTX => 'geographic3DTo2DPlusDepthFromGrid',
         self::EPSG_GEOGRAPHIC3D_TO_DEPTH_GTX => 'geographic3DToDepthFromGrid',
         self::EPSG_VERTICAL_OFFSET_BY_GRID_INTERPOLATION_GTX => 'offsetFromGrid',

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6464",
+    "title": "North America/USA - South Dakota - Corson",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-102.11, 45.37], [-100.2, 45.37], [-100.2, 46.050000000000004], [-102.11, 46.050000000000004], [-102.11, 45.37]
+        ]
+    ]
+}

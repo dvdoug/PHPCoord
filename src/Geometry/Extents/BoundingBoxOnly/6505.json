@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6505",
+    "title": "North America/USA - Texas - Kendall",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-99.71, 29.61], [-98.31, 29.61], [-98.31, 31.6], [-99.71, 31.6], [-99.71, 29.61]
+        ]
+    ]
+}

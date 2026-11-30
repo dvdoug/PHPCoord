@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6461",
+    "title": "North America/USA - South Dakota - Rapid City",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-103.44, 43.37], [-102.9, 43.37], [-102.9, 44.25], [-103.44, 44.25], [-103.44, 43.37]
+        ]
+    ]
+}

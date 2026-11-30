@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6459",
+    "title": "North America/USA - South Dakota - Fall River",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-104.16, 42.9], [-102.9, 42.9], [-102.9, 43.58], [-104.16, 43.58], [-104.16, 42.9]
+        ]
+    ]
+}

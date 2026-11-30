@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6477",
+    "title": "North America/USA - South Dakota - Milbank",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-97.33, 44.87], [-96.35000000000001, 44.87], [-96.35000000000001, 46.04], [-97.33, 46.04], [-97.33, 44.87]
+        ]
+    ]
+}

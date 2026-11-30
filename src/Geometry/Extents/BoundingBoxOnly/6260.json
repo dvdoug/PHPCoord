@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6260",
+    "title": "North America/USA - Missouri - Cape Girardeau",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-90.08, 36.23], [-88.99000000000001, 36.23], [-88.99000000000001, 37.71], [-90.08, 37.71], [-90.08, 36.23]
+        ]
+    ]
+}

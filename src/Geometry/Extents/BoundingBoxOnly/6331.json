@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6331",
+    "title": "North America/USA - North Dakota - Devils Lake",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-101.16, 47.57], [-97.78, 47.57], [-97.78, 48.74], [-101.16, 48.74], [-101.16, 47.57]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6266",
+    "title": "North America/USA - Missouri - St Louis",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-90.89, 37.9], [-90.01, 37.9], [-90.01, 39], [-90.89, 39], [-90.89, 37.9]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6292",
+    "title": "North America/USA - Montana - Bobcat",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-112.5, 45.25], [-110.68, 45.25], [-110.68, 46.15], [-112.5, 46.15], [-112.5, 45.25]
+        ]
+    ]
+}

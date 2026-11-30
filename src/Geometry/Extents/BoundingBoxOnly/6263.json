@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6263",
+    "title": "North America/USA - Missouri - Piedmont",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-90.88, 36.82], [-90.01, 36.82], [-90.01, 37.42], [-90.88, 37.42], [-90.88, 36.82]
+        ]
+    ]
+}

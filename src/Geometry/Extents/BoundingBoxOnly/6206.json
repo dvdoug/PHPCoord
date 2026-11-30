@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6206",
+    "title": "North America/USA - Kentucky - Mid West",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-88.27, 37.11], [-84.9, 37.11], [-84.9, 38.300000000000004], [-88.27, 38.300000000000004], [-88.27, 37.11]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6449",
+    "title": "North America/USA - Oklahoma - Muskogee",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-96.74, 33.58], [-94.94000000000001, 33.58], [-94.94000000000001, 35.96], [-96.74, 35.96], [-96.74, 33.58]
+        ]
+    ]
+}

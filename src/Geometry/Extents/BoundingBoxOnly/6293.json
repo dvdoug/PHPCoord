@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6293",
+    "title": "North America/USA - Montana - Broadus",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-107.13, 44.89], [-103.93, 44.89], [-103.93, 46.24], [-107.13, 46.24], [-107.13, 44.89]
+        ]
+    ]
+}

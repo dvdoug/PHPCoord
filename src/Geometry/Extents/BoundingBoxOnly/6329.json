@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6329",
+    "title": "North America/USA - North Dakota - Minot",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-102.33999999999999, 47.74], [-100.87, 47.74], [-100.87, 49.1], [-102.33999999999999, 49.1], [-102.33999999999999, 47.74]
+        ]
+    ]
+}

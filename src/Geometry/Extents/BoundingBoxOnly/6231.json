@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6231",
+    "title": "North America/USA - Minnesota - Lake",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-91.91, 46.69], [-90.69000000000001, 46.69], [-90.69000000000001, 48.31], [-91.91, 48.31], [-91.91, 46.69]
+        ]
+    ]
+}

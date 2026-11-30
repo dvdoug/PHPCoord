@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6289",
+    "title": "North America/USA - Missouri - Maryville",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-95.88, 39.85], [-93.26, 39.85], [-93.26, 40.690000000000005], [-95.88, 40.690000000000005], [-95.88, 39.85]
+        ]
+    ]
+}

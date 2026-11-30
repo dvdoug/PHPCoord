@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6311",
+    "title": "North America/USA - Nebraska - Ogallala",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-102.16999999999999, 40.9], [-101.14, 40.9], [-101.14, 42.2], [-102.16999999999999, 42.2], [-102.16999999999999, 40.9]
+        ]
+    ]
+}

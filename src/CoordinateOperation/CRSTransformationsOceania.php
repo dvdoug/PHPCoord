@@ -2081,21 +2081,21 @@ class CRSTransformationsOceania
             'name' => 'NAD83(PA11) to PATRF2022e2020 (1)',
             'source_crs' => 'urn:ogc:def:crs:EPSG::6322',
             'target_crs' => 'urn:ogc:def:crs:EPSG::10880',
-            'accuracy' => 0.05,
+            'accuracy' => 0.16,
         ],
         [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::12404',
             'name' => 'NAD83(PA11) to PATRF2022e2020 (4)',
             'source_crs' => 'urn:ogc:def:crs:EPSG::6322',
             'target_crs' => 'urn:ogc:def:crs:EPSG::10880',
-            'accuracy' => 0.05,
+            'accuracy' => 0.03,
         ],
         [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::12407',
             'name' => 'NAD83(PA11) to PATRF2022e2020 (5)',
             'source_crs' => 'urn:ogc:def:crs:EPSG::6322',
             'target_crs' => 'urn:ogc:def:crs:EPSG::10880',
-            'accuracy' => 0.05,
+            'accuracy' => 0.03,
         ],
         [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::7649',
@@ -2130,7 +2130,7 @@ class CRSTransformationsOceania
             'name' => 'NAD83(MA11) to MATRF2022e2020 (1)',
             'source_crs' => 'urn:ogc:def:crs:EPSG::6325',
             'target_crs' => 'urn:ogc:def:crs:EPSG::10883',
-            'accuracy' => 0.05,
+            'accuracy' => 0.07000000000000001,
         ],
         [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::4325',

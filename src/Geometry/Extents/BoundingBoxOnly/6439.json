@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6439",
+    "title": "North America/USA - Oklahoma - Tahlequah",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-95.55, 35.19], [-94.33000000000001, 35.19], [-94.33000000000001, 36.78], [-95.55, 36.78], [-95.55, 35.19]
+        ]
+    ]
+}

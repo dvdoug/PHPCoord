@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6255",
+    "title": "North America/USA - Minnesota - Mankato",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-95.57, 43.74], [-93.30000000000001, 43.74], [-93.30000000000001, 44.65], [-95.57, 44.65], [-95.57, 43.74]
+        ]
+    ]
+}

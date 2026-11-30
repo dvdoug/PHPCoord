@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6262",
+    "title": "North America/USA - Missouri - Perryville",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-90.36, 36.519999999999996], [-89.37, 36.519999999999996], [-89.37, 38.01], [-90.36, 38.01], [-90.36, 36.519999999999996]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6259",
+    "title": "North America/USA - Minnesota - Southeast",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-93.75, 43.39], [-91.11, 43.39], [-91.11, 43.95], [-93.75, 43.95], [-93.75, 43.39]
+        ]
+    ]
+}

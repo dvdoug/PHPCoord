@@ -1862,6 +1862,20 @@ class CRSTransformationsGlobal
         [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::15592',
             'name' => 'geocentric to geographic3D',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::12521',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::12522',
+            'accuracy' => 0,
+        ],
+        [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::15593',
+            'name' => 'geographic3D to geographic2D',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::12522',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::12523',
+            'accuracy' => 0,
+        ],
+        [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::15592',
+            'name' => 'geocentric to geographic3D',
             'source_crs' => 'urn:ogc:def:crs:EPSG::20039',
             'target_crs' => 'urn:ogc:def:crs:EPSG::20040',
             'accuracy' => 0,
@@ -1906,6 +1920,20 @@ class CRSTransformationsGlobal
             'name' => 'geographic3D to geographic2D',
             'source_crs' => 'urn:ogc:def:crs:EPSG::20045',
             'target_crs' => 'urn:ogc:def:crs:EPSG::20046',
+            'accuracy' => 0,
+        ],
+        [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::15592',
+            'name' => 'geocentric to geographic3D',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::26010',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::26011',
+            'accuracy' => 0,
+        ],
+        [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::15593',
+            'name' => 'geographic3D to geographic2D',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::26011',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::4757',
             'accuracy' => 0,
         ],
         [
@@ -2865,6 +2893,13 @@ class CRSTransformationsGlobal
             'name' => 'UTM zone 26N',
             'source_crs' => 'urn:ogc:def:crs:EPSG::4184',
             'target_crs' => 'urn:ogc:def:crs:EPSG::2190',
+            'accuracy' => 0,
+        ],
+        [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::16021',
+            'name' => 'UTM zone 21N',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::4189',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::12615',
             'accuracy' => 0,
         ],
         [

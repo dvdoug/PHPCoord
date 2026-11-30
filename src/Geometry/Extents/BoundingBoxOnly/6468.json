@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6468",
+    "title": "North America/USA - South Dakota - Mobridge",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-100.6, 45.14], [-98.62, 45.14], [-98.62, 46.050000000000004], [-100.6, 46.050000000000004], [-100.6, 45.14]
+        ]
+    ]
+}

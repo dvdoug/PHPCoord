@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6316",
+    "title": "North America/USA - Nebraska - North Platte",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-101.38, 40.589999999999996], [-100.12, 40.589999999999996], [-100.12, 41.5], [-101.38, 41.5], [-101.38, 40.589999999999996]
+        ]
+    ]
+}

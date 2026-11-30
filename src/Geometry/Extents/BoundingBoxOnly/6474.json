@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6474",
+    "title": "North America/USA - South Dakota - Aberdeen",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-98.83, 43.74], [-97.74000000000001, 43.74], [-97.74000000000001, 46.04], [-98.83, 46.04], [-98.83, 43.74]
+        ]
+    ]
+}

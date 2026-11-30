@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6453",
+    "title": "North America/USA - Pennsylvania - South East",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-78.49, 39.61], [-74.62, 39.61], [-74.62, 41.28], [-78.49, 41.28], [-78.49, 39.61]
+        ]
+    ]
+}

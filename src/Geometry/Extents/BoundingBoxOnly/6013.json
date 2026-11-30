@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6013",
+    "title": "North America/USA - Alabama - Huntsville",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-87.35, 33.8], [-86.34, 33.8], [-86.34, 35.1], [-87.35, 35.1], [-87.35, 33.8]
+        ]
+    ]
+}

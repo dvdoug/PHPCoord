@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6325",
+    "title": "North America/USA - New Mexico - Bernalillo-Albuquerque",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-107.3, 34.76], [-106.04, 34.76], [-106.04, 35.32], [-107.3, 35.32], [-107.3, 34.76]
+        ]
+    ]
+}

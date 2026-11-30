@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6275",
+    "title": "North America/USA - Missouri - Marshfield",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-93.17999999999999, 36.94], [-91.54, 36.94], [-91.54, 37.71], [-93.17999999999999, 37.71], [-93.17999999999999, 36.94]
+        ]
+    ]
+}

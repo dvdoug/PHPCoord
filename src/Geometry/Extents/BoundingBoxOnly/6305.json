@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6305",
+    "title": "North America/USA - Nebraska - ONeill",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-99.36, 41.98], [-98.2, 41.98], [-98.2, 43.1], [-99.36, 43.1], [-99.36, 41.98]
+        ]
+    ]
+}

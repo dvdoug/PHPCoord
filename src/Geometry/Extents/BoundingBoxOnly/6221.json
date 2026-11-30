@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6221",
+    "title": "North America/USA - Michigan - Cheboygan",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-85.97999999999999, 45.01], [-82.39, 45.01], [-82.39, 45.99], [-85.97999999999999, 45.99], [-85.97999999999999, 45.01]
+        ]
+    ]
+}

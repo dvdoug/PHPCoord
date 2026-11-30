@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6320",
+    "title": "North America/USA - Nebraska - Lexington",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-100.33, 39.9], [-99.07000000000001, 39.9], [-99.07000000000001, 41.15], [-100.33, 41.15], [-100.33, 39.9]
+        ]
+    ]
+}

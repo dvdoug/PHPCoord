@@ -191,7 +191,8 @@ to NZVD2016 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_NZVD2016_HEIGHT),
-            offsetsFile: GTXAuckland1946NZVD2016Provider->provideGrid()
+            offsetsFile: GTXAuckland1946NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -644,7 +645,8 @@ to PL-EVRF2007 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_PL_EVRF2007_HEIGHT),
-            offsetsFile: GUGiKHeightEVRF2007Baltic1986PolandProvider->provideGrid()
+            offsetsFile: GUGiKHeightEVRF2007Baltic1986PolandProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::9702'
         )
 
     "
@@ -780,7 +782,8 @@ to NZVD2016 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_NZVD2016_HEIGHT),
-            offsetsFile: GTXBluff1955NZVD2016Provider->provideGrid()
+            offsetsFile: GTXBluff1955NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -801,7 +804,8 @@ to CGVD2013a(2002) height (Vertical)
 
         $point->verticalOffsetUsingNeuVelocityGrid(
             to: Vertical::fromSRID(Vertical::EPSG_CGVD2013A_2002_HEIGHT),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv7CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv7CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8255'
         )
 
     "
@@ -819,7 +823,8 @@ to CGVD2013a(2010) height (Vertical)
 
         $point->verticalOffsetUsingNeuVelocityGrid(
             to: Vertical::fromSRID(Vertical::EPSG_CGVD2013A_2010_HEIGHT),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv7CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv7CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8255'
         )
 
     "
@@ -837,7 +842,8 @@ to CGVD28 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_CGVD28_HEIGHT),
-            offsetsFile: BYNCGVD28CGG2013a1997Provider->provideGrid()
+            offsetsFile: BYNCGVD28CGG2013a1997Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8240'
         )
 
     "
@@ -855,7 +861,8 @@ to CGVD28(HTv2.0) height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_CGVD28_HTV2_0_HEIGHT),
-            offsetsFile: BYNCGVD28CGG2013a1997Provider->provideGrid()
+            offsetsFile: BYNCGVD28CGG2013a1997Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8240'
         )
 
     "
@@ -876,7 +883,8 @@ to CGVD2013a(1997) height (Vertical)
 
         $point->verticalOffsetUsingNeuVelocityGrid(
             to: Vertical::fromSRID(Vertical::EPSG_CGVD2013A_1997_HEIGHT),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv7CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv7CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8255'
         )
 
     "
@@ -894,7 +902,8 @@ to CGVD2013a(2010) height (Vertical)
 
         $point->verticalOffsetUsingNeuVelocityGrid(
             to: Vertical::fromSRID(Vertical::EPSG_CGVD2013A_2010_HEIGHT),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv7CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv7CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8255'
         )
 
     "
@@ -912,7 +921,8 @@ to CGVD28 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_CGVD28_HEIGHT),
-            offsetsFile: BYNCGVD28CGG2013a2002v80Provider->provideGrid()
+            offsetsFile: BYNCGVD28CGG2013a2002v80Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8246'
         )
 
     "
@@ -930,7 +940,8 @@ to CGVD28(HTv2.0) height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_CGVD28_HTV2_0_HEIGHT),
-            offsetsFile: BYNCGVD28CGG2013a2002v80Provider->provideGrid()
+            offsetsFile: BYNCGVD28CGG2013a2002v80Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8246'
         )
 
     "
@@ -951,7 +962,8 @@ to CGVD2013a(1997) height (Vertical)
 
         $point->verticalOffsetUsingNeuVelocityGrid(
             to: Vertical::fromSRID(Vertical::EPSG_CGVD2013A_1997_HEIGHT),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv7CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv7CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8255'
         )
 
     "
@@ -969,7 +981,8 @@ to CGVD2013a(2002) height (Vertical)
 
         $point->verticalOffsetUsingNeuVelocityGrid(
             to: Vertical::fromSRID(Vertical::EPSG_CGVD2013A_2002_HEIGHT),
-            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv7CanadaProvider->provideGrid()
+            pointMotionVelocityGridFile: NTv2VelNAD83CSRSv7CanadaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8255'
         )
 
     "
@@ -987,7 +1000,8 @@ to CGVD28 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_CGVD28_HEIGHT),
-            offsetsFile: BYNCGVD28CGG2013a2010v80Provider->provideGrid()
+            offsetsFile: BYNCGVD28CGG2013a2010v80Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8252'
         )
 
     "
@@ -1005,7 +1019,8 @@ to CGVD28(HTv2.0) height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_CGVD28_HTV2_0_HEIGHT),
-            offsetsFile: BYNCGVD28CGG2013a2010v80Provider->provideGrid()
+            offsetsFile: BYNCGVD28CGG2013a2010v80Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8252'
         )
 
     "
@@ -1026,7 +1041,8 @@ to CGVD2013a(1997) height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_CGVD2013A_1997_HEIGHT),
-            offsetsFile: BYNCGVD28CGG2013a1997Provider->provideGrid()
+            offsetsFile: BYNCGVD28CGG2013a1997Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8240'
         )
 
     "
@@ -1044,7 +1060,8 @@ to CGVD2013a(2002) height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_CGVD2013A_2002_HEIGHT),
-            offsetsFile: BYNCGVD28CGG2013a2002v80Provider->provideGrid()
+            offsetsFile: BYNCGVD28CGG2013a2002v80Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8246'
         )
 
     "
@@ -1062,7 +1079,8 @@ to CGVD2013a(2010) height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_CGVD2013A_2010_HEIGHT),
-            offsetsFile: BYNCGVD28CGG2013a2010v80Provider->provideGrid()
+            offsetsFile: BYNCGVD28CGG2013a2010v80Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8252'
         )
 
     "
@@ -1101,7 +1119,8 @@ to CGVD2013a(1997) height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_CGVD2013A_1997_HEIGHT),
-            offsetsFile: BYNCGVD28CGG2013a1997Provider->provideGrid()
+            offsetsFile: BYNCGVD28CGG2013a1997Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8240'
         )
 
     "
@@ -1119,7 +1138,8 @@ to CGVD2013a(2002) height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_CGVD2013A_2002_HEIGHT),
-            offsetsFile: BYNCGVD28CGG2013a2002v80Provider->provideGrid()
+            offsetsFile: BYNCGVD28CGG2013a2002v80Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8246'
         )
 
     "
@@ -1137,7 +1157,8 @@ to CGVD2013a(2010) height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_CGVD2013A_2010_HEIGHT),
-            offsetsFile: BYNCGVD28CGG2013a2010v80Provider->provideGrid()
+            offsetsFile: BYNCGVD28CGG2013a2010v80Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::8252'
         )
 
     "
@@ -1964,7 +1985,8 @@ to EVRF2019 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_EVRF2019_HEIGHT),
-            offsetsFile: GeoTiffDVR90EVRF2019DenmarkProvider->provideGrid()
+            offsetsFile: GeoTiffDVR90EVRF2019DenmarkProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4258'
         )
 
     "
@@ -1982,7 +2004,8 @@ to EVRF2019 mean-tide height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_EVRF2019_MEAN_TIDE_HEIGHT),
-            offsetsFile: GeoTiffDVR90EVRF2019MeanTideDenmarkProvider->provideGrid()
+            offsetsFile: GeoTiffDVR90EVRF2019MeanTideDenmarkProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4258'
         )
 
     "
@@ -2021,7 +2044,8 @@ to NZVD2016 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_NZVD2016_HEIGHT),
-            offsetsFile: GTXDunedin1958NZVD2016Provider->provideGrid()
+            offsetsFile: GTXDunedin1958NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -2060,7 +2084,8 @@ to NZVD2016 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_NZVD2016_HEIGHT),
-            offsetsFile: GTXDunedinBluff1960NZVD2016Provider->provideGrid()
+            offsetsFile: GTXDunedinBluff1960NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -2185,7 +2210,8 @@ to GHA height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_GHA_HEIGHT),
-            offsetsFile: BEVHeightGHAEVRF2000AustriaProvider->provideGrid()
+            offsetsFile: BEVHeightGHAEVRF2000AustriaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4312'
         )
 
     "
@@ -3189,7 +3215,8 @@ to DVR90 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_DVR90_HEIGHT),
-            offsetsFile: GeoTiffDVR90EVRF2019DenmarkProvider->provideGrid()
+            offsetsFile: GeoTiffDVR90EVRF2019DenmarkProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4258'
         )
 
     "
@@ -3268,7 +3295,8 @@ to DVR90 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_DVR90_HEIGHT),
-            offsetsFile: GeoTiffDVR90EVRF2019MeanTideDenmarkProvider->provideGrid()
+            offsetsFile: GeoTiffDVR90EVRF2019MeanTideDenmarkProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4258'
         )
 
     "
@@ -3324,7 +3352,8 @@ to EVRF2000 Austria height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_EVRF2000_AUSTRIA_HEIGHT),
-            offsetsFile: BEVHeightGHAEVRF2000AustriaProvider->provideGrid()
+            offsetsFile: BEVHeightGHAEVRF2000AustriaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4312'
         )
 
     "
@@ -3409,7 +3438,8 @@ to GVR2016 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_GVR2016_HEIGHT),
-            offsetsFile: GeoTiffGLLMSL2022GreenlandProvider->provideGrid()
+            offsetsFile: GeoTiffGLLMSL2022GreenlandProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4747'
         )
 
     "
@@ -3430,7 +3460,8 @@ to GLLMSL(2022) height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_GLLMSL_2022_HEIGHT),
-            offsetsFile: GeoTiffGLLMSL2022GreenlandProvider->provideGrid()
+            offsetsFile: GeoTiffGLLMSL2022GreenlandProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4747'
         )
 
     "
@@ -3566,7 +3597,8 @@ to NZVD2016 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_NZVD2016_HEIGHT),
-            offsetsFile: GTXGisborne1926NZVD2016Provider->provideGrid()
+            offsetsFile: GTXGisborne1926NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -3852,7 +3884,8 @@ to JGD2024 (vertical) height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_JGD2024_VERTICAL_HEIGHT),
-            offsetsFile: PatchJGDHeightJGD2011JGD2024JapanProvider->provideGrid()
+            offsetsFile: PatchJGDHeightJGD2011JGD2024JapanProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::6668'
         )
 
     "
@@ -3873,7 +3906,8 @@ to JGD2011 (vertical) height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_JGD2011_VERTICAL_HEIGHT),
-            offsetsFile: PatchJGDHeightJGD2011JGD2024JapanProvider->provideGrid()
+            offsetsFile: PatchJGDHeightJGD2011JGD2024JapanProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::6668'
         )
 
     "
@@ -4220,7 +4254,8 @@ to NZVD2016 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_NZVD2016_HEIGHT),
-            offsetsFile: GTXLyttelton1937NZVD2016Provider->provideGrid()
+            offsetsFile: GTXLyttelton1937NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -4486,7 +4521,8 @@ to NZVD2016 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_NZVD2016_HEIGHT),
-            offsetsFile: GTXMoturiki1953NZVD2016Provider->provideGrid()
+            offsetsFile: GTXMoturiki1953NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -4874,7 +4910,8 @@ to NN54 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_NN54_HEIGHT),
-            offsetsFile: KMSNN54NN2000Provider->provideGrid()
+            offsetsFile: KMSNN54NN2000Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10875'
         )
 
     "
@@ -4918,7 +4955,8 @@ to NN2000:2018 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_NN2000_2018_HEIGHT),
-            offsetsFile: KMSNN54NN2000Provider->provideGrid()
+            offsetsFile: KMSNN54NN2000Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10875'
         )
 
     "
@@ -5176,7 +5214,8 @@ to Auckland 1946 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_AUCKLAND_1946_HEIGHT),
-            offsetsFile: GTXAuckland1946NZVD2016Provider->provideGrid()
+            offsetsFile: GTXAuckland1946NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -5194,7 +5233,8 @@ to Bluff 1955 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_BLUFF_1955_HEIGHT),
-            offsetsFile: GTXBluff1955NZVD2016Provider->provideGrid()
+            offsetsFile: GTXBluff1955NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -5212,7 +5252,8 @@ to Dunedin 1958 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_DUNEDIN_1958_HEIGHT),
-            offsetsFile: GTXDunedin1958NZVD2016Provider->provideGrid()
+            offsetsFile: GTXDunedin1958NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -5230,7 +5271,8 @@ to Dunedin-Bluff 1960 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_DUNEDIN_BLUFF_1960_HEIGHT),
-            offsetsFile: GTXDunedinBluff1960NZVD2016Provider->provideGrid()
+            offsetsFile: GTXDunedinBluff1960NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -5248,7 +5290,8 @@ to Gisborne 1926 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_GISBORNE_1926_HEIGHT),
-            offsetsFile: GTXGisborne1926NZVD2016Provider->provideGrid()
+            offsetsFile: GTXGisborne1926NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -5266,7 +5309,8 @@ to Lyttelton 1937 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_LYTTELTON_1937_HEIGHT),
-            offsetsFile: GTXLyttelton1937NZVD2016Provider->provideGrid()
+            offsetsFile: GTXLyttelton1937NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -5284,7 +5328,8 @@ to Moturiki 1953 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_MOTURIKI_1953_HEIGHT),
-            offsetsFile: GTXMoturiki1953NZVD2016Provider->provideGrid()
+            offsetsFile: GTXMoturiki1953NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -5302,7 +5347,8 @@ to Napier 1962 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_NAPIER_1962_HEIGHT),
-            offsetsFile: GTXNapier1962NZVD2016Provider->provideGrid()
+            offsetsFile: GTXNapier1962NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -5320,7 +5366,8 @@ to Nelson 1955 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_NELSON_1955_HEIGHT),
-            offsetsFile: GTXNelson1955NZVD2016Provider->provideGrid()
+            offsetsFile: GTXNelson1955NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -5338,7 +5385,8 @@ to One Tree Point 1964 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_ONE_TREE_POINT_1964_HEIGHT),
-            offsetsFile: GTXOneTreePoint1964NZVD2016Provider->provideGrid()
+            offsetsFile: GTXOneTreePoint1964NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -5356,7 +5404,8 @@ to Stewart Island 1977 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_STEWART_ISLAND_1977_HEIGHT),
-            offsetsFile: GTXStewartIsland1977NZVD2016Provider->provideGrid()
+            offsetsFile: GTXStewartIsland1977NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -5374,7 +5423,8 @@ to Taranaki 1970 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_TARANAKI_1970_HEIGHT),
-            offsetsFile: GTXTaranaki1970NZVD2016Provider->provideGrid()
+            offsetsFile: GTXTaranaki1970NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -5392,7 +5442,8 @@ to Wellington 1953 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_WELLINGTON_1953_HEIGHT),
-            offsetsFile: GTXWellington1953NZVD2016Provider->provideGrid()
+            offsetsFile: GTXWellington1953NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -5431,7 +5482,8 @@ to NZVD2016 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_NZVD2016_HEIGHT),
-            offsetsFile: GTXNapier1962NZVD2016Provider->provideGrid()
+            offsetsFile: GTXNapier1962NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -5470,7 +5522,8 @@ to NZVD2016 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_NZVD2016_HEIGHT),
-            offsetsFile: GTXNelson1955NZVD2016Provider->provideGrid()
+            offsetsFile: GTXNelson1955NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -5553,7 +5606,8 @@ to NZVD2016 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_NZVD2016_HEIGHT),
-            offsetsFile: GTXOneTreePoint1964NZVD2016Provider->provideGrid()
+            offsetsFile: GTXOneTreePoint1964NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -5623,7 +5677,8 @@ to Baltic 1986 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_BALTIC_1986_HEIGHT),
-            offsetsFile: GUGiKHeightEVRF2007Baltic1986PolandProvider->provideGrid()
+            offsetsFile: GUGiKHeightEVRF2007Baltic1986PolandProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::9702'
         )
 
     "
@@ -5921,7 +5976,8 @@ to SVS2010 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_SVS2010_HEIGHT),
-            offsetsFile: GURSHeightSVS2000SVS2010SloveniaProvider->provideGrid()
+            offsetsFile: GURSHeightSVS2000SVS2010SloveniaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4765'
         )
 
     "
@@ -5942,7 +5998,8 @@ to SVS2000 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_SVS2000_HEIGHT),
-            offsetsFile: GURSHeightSVS2000SVS2010SloveniaProvider->provideGrid()
+            offsetsFile: GURSHeightSVS2000SVS2010SloveniaProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4765'
         )
 
     "
@@ -6097,7 +6154,8 @@ to NZVD2016 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_NZVD2016_HEIGHT),
-            offsetsFile: GTXStewartIsland1977NZVD2016Provider->provideGrid()
+            offsetsFile: GTXStewartIsland1977NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -6136,7 +6194,8 @@ to NZVD2016 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_NZVD2016_HEIGHT),
-            offsetsFile: GTXTaranaki1970NZVD2016Provider->provideGrid()
+            offsetsFile: GTXTaranaki1970NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "
@@ -6196,7 +6255,8 @@ to NZVD2016 height (Vertical)
 
         $point->offsetFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_NZVD2016_HEIGHT),
-            offsetsFile: GTXWellington1953NZVD2016Provider->provideGrid()
+            offsetsFile: GTXWellington1953NZVD2016Provider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
         )
 
     "

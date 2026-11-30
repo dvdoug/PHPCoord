@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6312",
+    "title": "North America/USA - Nebraska - Mullen",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-101.53, 41.29], [-100.15, 41.29], [-100.15, 42.2], [-101.53, 42.2], [-101.53, 41.29]
+        ]
+    ]
+}

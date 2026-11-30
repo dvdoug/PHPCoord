@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6467",
+    "title": "North America/USA - South Dakota - Rosebud",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-101.33, 42.89], [-100.09, 42.89], [-100.09, 43.96], [-101.33, 43.96], [-101.33, 42.89]
+        ]
+    ]
+}

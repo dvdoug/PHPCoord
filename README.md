@@ -9,7 +9,7 @@ PHPCoord
 PHPCoord is a PHP library to aid in handling coordinates. It can convert coordinates for a point from one system
 to another and also calculate distance between points.
 
-<!-- numOfCRS -->8343 different coordinate systems are supported, covering the entire globe. Some common systems supported include:
+<!-- numOfCRS -->8942 different coordinate systems are supported, covering the entire globe. Some common systems supported include:
  - WGS84 (GPS)
  - OSGB36 including British National Grid (Great Britain)
  - NAD27, NAD83 and NATRF2022 including State Plane and US National Grid (North America)

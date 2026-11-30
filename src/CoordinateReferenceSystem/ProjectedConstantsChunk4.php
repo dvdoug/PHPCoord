@@ -12,6 +12,1054 @@ namespace PHPCoord\CoordinateReferenceSystem;
 trait ProjectedConstantsChunk4
 {
     /**
+     * NTF (Paris) / Lambert zone III
+     * Extent: France - mainland onshore south of 50.5 grads North (45°27'N)
+     * Introduced 1972. Replaces NTF (Paris) / Lambert Sud France (code 27563).
+     */
+    public const EPSG_NTF_PARIS_LAMBERT_ZONE_III = 'urn:ogc:def:crs:EPSG::27573';
+
+    /**
+     * NTF (Paris) / Lambert zone IV
+     * Extent: France - Corsica onshore
+     * Introduced 1972. Replaces NTF (Paris) / Lambert Corse (code 27564).
+     */
+    public const EPSG_NTF_PARIS_LAMBERT_ZONE_IV = 'urn:ogc:def:crs:EPSG::27574';
+
+    /**
+     * NZGD2000 / Amuri 2000
+     * Extent: New Zealand - South Island - Amuri meridional circuit area
+     * Replaced NZGD49 / Amuri Circuit (code 27219) from March 2000.
+     */
+    public const EPSG_NZGD2000_AMURI_2000 = 'urn:ogc:def:crs:EPSG::2119';
+
+    /**
+     * NZGD2000 / Antipodes Islands TM 2000
+     * Extent: New Zealand - Antipodes Island, Bounty Islands.
+     */
+    public const EPSG_NZGD2000_ANTIPODES_ISLANDS_TM_2000 = 'urn:ogc:def:crs:EPSG::3790';
+
+    /**
+     * NZGD2000 / Auckland Islands TM 2000
+     * Extent: New Zealand - Snares Island, Auckland Island - onshore.
+     */
+    public const EPSG_NZGD2000_AUCKLAND_ISLANDS_TM_2000 = 'urn:ogc:def:crs:EPSG::3788';
+
+    /**
+     * NZGD2000 / Bay of Plenty 2000
+     * Extent: New Zealand - North Island - Bay of Plenty meridional circuit area
+     * Replaced NZGD49 / Bay of Plenty Circuit (code 27206) from March 2000.
+     */
+    public const EPSG_NZGD2000_BAY_OF_PLENTY_2000 = 'urn:ogc:def:crs:EPSG::2106';
+
+    /**
+     * NZGD2000 / Bluff 2000
+     * Extent: New Zealand - Stewart Island; South Island - Bluff meridional circuit area
+     * Replaced NZGD49 / Bluff Circuit (code 27232) from March 2000.
+     */
+    public const EPSG_NZGD2000_BLUFF_2000 = 'urn:ogc:def:crs:EPSG::2132';
+
+    /**
+     * NZGD2000 / Buller 2000
+     * Extent: New Zealand - South Island - Buller meridional circuit area
+     * Replaced NZGD49 / Buller Circuit (code 27217) from March 2000.
+     */
+    public const EPSG_NZGD2000_BULLER_2000 = 'urn:ogc:def:crs:EPSG::2117';
+
+    /**
+     * NZGD2000 / Campbell Island TM 2000
+     * Extent: New Zealand - Campbell Island.
+     */
+    public const EPSG_NZGD2000_CAMPBELL_ISLAND_TM_2000 = 'urn:ogc:def:crs:EPSG::3789';
+
+    /**
+     * NZGD2000 / Chatham Islands TM 2000
+     * Extent: New Zealand - Chatham Islands group - onshore
+     * Replaces CI1979 / Chatham Islands Map Grid (CRS code 5519) and NZGD2000 / Chatham Islands Circuit 2000 (CRS code
+     * 3764).
+     */
+    public const EPSG_NZGD2000_CHATHAM_ISLANDS_TM_2000 = 'urn:ogc:def:crs:EPSG::3793';
+
+    /**
+     * NZGD2000 / Chatham Island Circuit 2000
+     * Extent: New Zealand - Chatham Islands group - onshore
+     * Officially withdrawn on 6 June 2006. Should not be used for new datasets. Replaced by NZGD2000 / Chatham Island
+     * TM 2000 (CRS code 3793).
+     */
+    public const EPSG_NZGD2000_CHATHAM_ISLAND_CIRCUIT_2000 = 'urn:ogc:def:crs:EPSG::3764';
+
+    /**
+     * NZGD2000 / Collingwood 2000
+     * Extent: New Zealand - South Island - Collingwood meridional circuit area
+     * Replaced NZGD49 / Collingwood Circuit (code 27214) from March 2000.
+     */
+    public const EPSG_NZGD2000_COLLINGWOOD_2000 = 'urn:ogc:def:crs:EPSG::2114';
+
+    /**
+     * NZGD2000 / Gawler 2000
+     * Extent: New Zealand - South Island - Gawler meridional circuit area
+     * Replaced NZGD49 / Gawler Circuit (code 27225) from March 2000.
+     */
+    public const EPSG_NZGD2000_GAWLER_2000 = 'urn:ogc:def:crs:EPSG::2125';
+
+    /**
+     * NZGD2000 / Grey 2000
+     * Extent: New Zealand - South Island - Grey meridional circuit area
+     * Replaced NZGD49 / Grey Circuit (code 27218) from March 2000.
+     */
+    public const EPSG_NZGD2000_GREY_2000 = 'urn:ogc:def:crs:EPSG::2118';
+
+    /**
+     * NZGD2000 / Hawkes Bay 2000
+     * Extent: New Zealand - North Island - Hawkes Bay meridional circuit and Napier vertical crs area
+     * Replaced NZGD49 / Hawkes Bay Circuit (code 27208) from March 2000.
+     */
+    public const EPSG_NZGD2000_HAWKES_BAY_2000 = 'urn:ogc:def:crs:EPSG::2108';
+
+    /**
+     * NZGD2000 / Hokitika 2000
+     * Extent: New Zealand - South Island - Hokitika meridional circuit area
+     * Replaced NZGD49 / Hokitika Circuit (code 27221) from March 2000.
+     */
+    public const EPSG_NZGD2000_HOKITIKA_2000 = 'urn:ogc:def:crs:EPSG::2121';
+
+    /**
+     * NZGD2000 / Jacksons Bay 2000
+     * Extent: New Zealand - South Island - Jacksons Bay meridional circuit area
+     * Replaced NZGD49 / Jacksons Bay Circuit (code 27223) from March 2000.
+     */
+    public const EPSG_NZGD2000_JACKSONS_BAY_2000 = 'urn:ogc:def:crs:EPSG::2123';
+
+    /**
+     * NZGD2000 / Karamea 2000
+     * Extent: New Zealand - South Island - Karamea meridional circuit area
+     * Replaced NZGD49 / Karamea Circuit (code 27216) from March 2000.
+     */
+    public const EPSG_NZGD2000_KARAMEA_2000 = 'urn:ogc:def:crs:EPSG::2116';
+
+    /**
+     * NZGD2000 / Lindis Peak 2000
+     * Extent: New Zealand - South Island - Lindis Peak meridional circuit area
+     * Replaced NZGD49 / Lindis Peak Circuit (code 27227) from March 2000.
+     */
+    public const EPSG_NZGD2000_LINDIS_PEAK_2000 = 'urn:ogc:def:crs:EPSG::2127';
+
+    /**
+     * NZGD2000 / Marlborough 2000
+     * Extent: New Zealand - South Island - Marlborough meridional circuit area
+     * Replaced NZGD49 / Marlborough Circuit (code 27220) from March 2000.
+     */
+    public const EPSG_NZGD2000_MARLBOROUGH_2000 = 'urn:ogc:def:crs:EPSG::2120';
+
+    /**
+     * NZGD2000 / Mount Eden 2000
+     * Extent: New Zealand - North Island - Mount Eden meridional circuit area
+     * Replaced NZGD49 / Mount Eden Circuit (code 27205) from March 2000.
+     */
+    public const EPSG_NZGD2000_MOUNT_EDEN_2000 = 'urn:ogc:def:crs:EPSG::2105';
+
+    /**
+     * NZGD2000 / Mount Nicholas 2000
+     * Extent: New Zealand - South Island - Mount Nicholas meridional circuit area
+     * Replaced NZGD49 / Mount Nicholas Circuit (code 27228) from March 2000.
+     */
+    public const EPSG_NZGD2000_MOUNT_NICHOLAS_2000 = 'urn:ogc:def:crs:EPSG::2128';
+
+    /**
+     * NZGD2000 / Mount Pleasant 2000
+     * Extent: New Zealand - South Island - Mount Pleasant meridional circuit area
+     * Replaced NZGD49 / Mount Pleasant Circuit (code 27224) from March 2000.
+     */
+    public const EPSG_NZGD2000_MOUNT_PLEASANT_2000 = 'urn:ogc:def:crs:EPSG::2124';
+
+    /**
+     * NZGD2000 / Mount York 2000
+     * Extent: New Zealand - South Island - Mount York meridional circuit area
+     * Replaced NZGD49 / Mount York Circuit (code 27229) from March 2000.
+     */
+    public const EPSG_NZGD2000_MOUNT_YORK_2000 = 'urn:ogc:def:crs:EPSG::2129';
+
+    /**
+     * NZGD2000 / Nelson 2000
+     * Extent: New Zealand - South Island - Nelson meridional circuit area
+     * Replaced NZGD49 / Nelson Circuit (code 27215) from March 2000.
+     */
+    public const EPSG_NZGD2000_NELSON_2000 = 'urn:ogc:def:crs:EPSG::2115';
+
+    /**
+     * NZGD2000 / New Zealand Transverse Mercator 2000
+     * Extent: New Zealand - North Island, South Island, Stewart Island - onshore
+     * Replaces NZGD49 / New Zealand Map Grid (code 27200) from July 2001.
+     */
+    public const EPSG_NZGD2000_NEW_ZEALAND_TRANSVERSE_MERCATOR_2000 = 'urn:ogc:def:crs:EPSG::2193';
+
+    /**
+     * NZGD2000 / North Taieri 2000
+     * Extent: New Zealand - South Island - North Taieri meridional circuit area
+     * Replaced NZGD49 / North Taieri Circuit (code 27231) from March 2000.
+     */
+    public const EPSG_NZGD2000_NORTH_TAIERI_2000 = 'urn:ogc:def:crs:EPSG::2131';
+
+    /**
+     * NZGD2000 / NZCS2000
+     * Extent: New Zealand - offshore
+     * See WGS 84 / NIWA Albers (CRS code 9191) for oceanic data statistical analysis.
+     */
+    public const EPSG_NZGD2000_NZCS2000 = 'urn:ogc:def:crs:EPSG::3851';
+
+    /**
+     * NZGD2000 / Observation Point 2000
+     * Extent: New Zealand - South Island - Observation Point meridional circuit area
+     * Replaced NZGD49 / Observation Point Circuit (code 27230) from March 2000.
+     */
+    public const EPSG_NZGD2000_OBSERVATION_POINT_2000 = 'urn:ogc:def:crs:EPSG::2130';
+
+    /**
+     * NZGD2000 / Okarito 2000
+     * Extent: New Zealand - South Island - Okarito meridional circuit area
+     * Replaced NZGD49 / Okarito Circuit (code 27222) from March 2000.
+     */
+    public const EPSG_NZGD2000_OKARITO_2000 = 'urn:ogc:def:crs:EPSG::2122';
+
+    /**
+     * NZGD2000 / Poverty Bay 2000
+     * Extent: New Zealand - North Island - Poverty Bay meridional circuit area
+     * Replaced NZGD49 / Poverty Bay Circuit (code 27207) from March 2000.
+     */
+    public const EPSG_NZGD2000_POVERTY_BAY_2000 = 'urn:ogc:def:crs:EPSG::2107';
+
+    /**
+     * NZGD2000 / Raoul Island TM 2000
+     * Extent: New Zealand - Raoul Island, Kermadec Islands.
+     */
+    public const EPSG_NZGD2000_RAOUL_ISLAND_TM_2000 = 'urn:ogc:def:crs:EPSG::3791';
+
+    /**
+     * NZGD2000 / Taranaki 2000
+     * Extent: New Zealand - North Island - Taranaki meridional circuit area
+     * Replaced NZGD49 / Taranaki Circuit (code 27209) from March 2000.
+     */
+    public const EPSG_NZGD2000_TARANAKI_2000 = 'urn:ogc:def:crs:EPSG::2109';
+
+    /**
+     * NZGD2000 / Timaru 2000
+     * Extent: New Zealand - South Island - Timaru meridional circuit area
+     * Replaced NZGD49 / Timaru Circuit (code 27226) from March 2000.
+     */
+    public const EPSG_NZGD2000_TIMARU_2000 = 'urn:ogc:def:crs:EPSG::2126';
+
+    /**
+     * NZGD2000 / Tuhirangi 2000
+     * Extent: New Zealand - North Island - Tuhirangi meridional circuit area
+     * Replaced NZGD49 / Tuhirangi Circuit (code 27210) from March 2000.
+     */
+    public const EPSG_NZGD2000_TUHIRANGI_2000 = 'urn:ogc:def:crs:EPSG::2110';
+
+    /**
+     * NZGD2000 / UTM zone 1S
+     * Extent: New Zealand - offshore between 180°W and 174°W.
+     */
+    public const EPSG_NZGD2000_UTM_ZONE_1S = 'urn:ogc:def:crs:EPSG::5700';
+
+    /**
+     * NZGD2000 / UTM zone 58S
+     * Extent: New Zealand - offshore between 162°E and 168°E
+     * Replaces NZGD49 / UTM zone 58S (code 27258) from March 2000.
+     */
+    public const EPSG_NZGD2000_UTM_ZONE_58S = 'urn:ogc:def:crs:EPSG::2133';
+
+    /**
+     * NZGD2000 / UTM zone 59S
+     * Extent: New Zealand - offshore between 168°E and 174°E
+     * Replaces NZGD49 / UTM zone 59S (code 27259) from March 2000.
+     */
+    public const EPSG_NZGD2000_UTM_ZONE_59S = 'urn:ogc:def:crs:EPSG::2134';
+
+    /**
+     * NZGD2000 / UTM zone 60S
+     * Extent: New Zealand - offshore between 174°E and 180°E
+     * Replaces NZGD49 / UTM zone 60S (code 27260) from March 2000.
+     */
+    public const EPSG_NZGD2000_UTM_ZONE_60S = 'urn:ogc:def:crs:EPSG::2135';
+
+    /**
+     * NZGD2000 / Wairarapa 2000
+     * Extent: New Zealand - North Island - Wairarapa meridional circuit area
+     * Replaced NZGD49 / Wairarapa Circuit (code 27212) from March 2000.
+     */
+    public const EPSG_NZGD2000_WAIRARAPA_2000 = 'urn:ogc:def:crs:EPSG::2112';
+
+    /**
+     * NZGD2000 / Wanganui 2000
+     * Extent: New Zealand - North Island - Wanganui meridional circuit area
+     * Replaced NZGD49 / Wanganui Circuit (code 27211) from March 2000.
+     */
+    public const EPSG_NZGD2000_WANGANUI_2000 = 'urn:ogc:def:crs:EPSG::2111';
+
+    /**
+     * NZGD2000 / Wellington 2000
+     * Extent: New Zealand - North Island - Wellington meridional circuit area
+     * Replaced NZGD49 / Wellington Circuit (code 27213) from March 2000.
+     */
+    public const EPSG_NZGD2000_WELLINGTON_2000 = 'urn:ogc:def:crs:EPSG::2113';
+
+    /**
+     * NZGD49 / Amuri Circuit
+     * Extent: New Zealand - South Island - Amuri meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Amuri 2000 (code 2119) from March 2000.
+     */
+    public const EPSG_NZGD49_AMURI_CIRCUIT = 'urn:ogc:def:crs:EPSG::27219';
+
+    /**
+     * NZGD49 / Bay of Plenty Circuit
+     * Extent: New Zealand - North Island - Bay of Plenty meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Bay of Plenty 2000 (code 2106) from March
+     * 2000.
+     */
+    public const EPSG_NZGD49_BAY_OF_PLENTY_CIRCUIT = 'urn:ogc:def:crs:EPSG::27206';
+
+    /**
+     * NZGD49 / Bluff Circuit
+     * Extent: New Zealand - Stewart Island; South Island - Bluff meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Bluff 2000 (code 2132) from March 2000.
+     */
+    public const EPSG_NZGD49_BLUFF_CIRCUIT = 'urn:ogc:def:crs:EPSG::27232';
+
+    /**
+     * NZGD49 / Buller Circuit
+     * Extent: New Zealand - South Island - Buller meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Buller 2000 (code 2117) from March 2000.
+     */
+    public const EPSG_NZGD49_BULLER_CIRCUIT = 'urn:ogc:def:crs:EPSG::27217';
+
+    /**
+     * NZGD49 / Collingwood Circuit
+     * Extent: New Zealand - South Island - Collingwood meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Collingwood 2000 (code 2114) from March 2000.
+     */
+    public const EPSG_NZGD49_COLLINGWOOD_CIRCUIT = 'urn:ogc:def:crs:EPSG::27214';
+
+    /**
+     * NZGD49 / Gawler Circuit
+     * Extent: New Zealand - South Island - Gawler meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Gawler 2000 (code 2125) from March 2000.
+     */
+    public const EPSG_NZGD49_GAWLER_CIRCUIT = 'urn:ogc:def:crs:EPSG::27225';
+
+    /**
+     * NZGD49 / Grey Circuit
+     * Extent: New Zealand - South Island - Grey meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Grey 2000 (code 2118) from March 2000.
+     */
+    public const EPSG_NZGD49_GREY_CIRCUIT = 'urn:ogc:def:crs:EPSG::27218';
+
+    /**
+     * NZGD49 / Hawkes Bay Circuit
+     * Extent: New Zealand - North Island - Hawkes Bay meridional circuit and Napier vertical crs area
+     * Replaced Hawkes Bay 1931 datum with Imperial measure version of projection in 1972. Replaced by NZGD2000 /
+     * Hawkes Bay 2000 (code 2108) from March 2000.
+     */
+    public const EPSG_NZGD49_HAWKES_BAY_CIRCUIT = 'urn:ogc:def:crs:EPSG::27208';
+
+    /**
+     * NZGD49 / Hokitika Circuit
+     * Extent: New Zealand - South Island - Hokitika meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Hokitika 2000 (code 2121) from March 2000.
+     */
+    public const EPSG_NZGD49_HOKITIKA_CIRCUIT = 'urn:ogc:def:crs:EPSG::27221';
+
+    /**
+     * NZGD49 / Jacksons Bay Circuit
+     * Extent: New Zealand - South Island - Jacksons Bay meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Jacksons Bay 2000 (code 2123) from March 2000.
+     */
+    public const EPSG_NZGD49_JACKSONS_BAY_CIRCUIT = 'urn:ogc:def:crs:EPSG::27223';
+
+    /**
+     * NZGD49 / Karamea Circuit
+     * Extent: New Zealand - South Island - Karamea meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Karamea 2000 (code 2116) from March 2000.
+     */
+    public const EPSG_NZGD49_KARAMEA_CIRCUIT = 'urn:ogc:def:crs:EPSG::27216';
+
+    /**
+     * NZGD49 / Lindis Peak Circuit
+     * Extent: New Zealand - South Island - Lindis Peak meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Lindis Peak 2000 (code 2127) from March 2000.
+     */
+    public const EPSG_NZGD49_LINDIS_PEAK_CIRCUIT = 'urn:ogc:def:crs:EPSG::27227';
+
+    /**
+     * NZGD49 / Marlborough Circuit
+     * Extent: New Zealand - South Island - Marlborough meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Marlborough 2000 (code 2120) from March 2000.
+     */
+    public const EPSG_NZGD49_MARLBOROUGH_CIRCUIT = 'urn:ogc:def:crs:EPSG::27220';
+
+    /**
+     * NZGD49 / Mount Eden Circuit
+     * Extent: New Zealand - North Island - Mount Eden meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Mount Eden 2000 (code 2105) from March 2000.
+     */
+    public const EPSG_NZGD49_MOUNT_EDEN_CIRCUIT = 'urn:ogc:def:crs:EPSG::27205';
+
+    /**
+     * NZGD49 / Mount Nicholas Circuit
+     * Extent: New Zealand - South Island - Mount Nicholas meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Mount Nicholas 2000 (code 2128) from March
+     * 2000.
+     */
+    public const EPSG_NZGD49_MOUNT_NICHOLAS_CIRCUIT = 'urn:ogc:def:crs:EPSG::27228';
+
+    /**
+     * NZGD49 / Mount Pleasant Circuit
+     * Extent: New Zealand - South Island - Mount Pleasant meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Mount Pleasant 2000 (code 2124) from March
+     * 2000.
+     */
+    public const EPSG_NZGD49_MOUNT_PLEASANT_CIRCUIT = 'urn:ogc:def:crs:EPSG::27224';
+
+    /**
+     * NZGD49 / Mount York Circuit
+     * Extent: New Zealand - South Island - Mount York meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Mount York 2000 (code 2129) from March 2000.
+     */
+    public const EPSG_NZGD49_MOUNT_YORK_CIRCUIT = 'urn:ogc:def:crs:EPSG::27229';
+
+    /**
+     * NZGD49 / Nelson Circuit
+     * Extent: New Zealand - South Island - Nelson meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Nelson 2000 (code 2115) from March 2000.
+     */
+    public const EPSG_NZGD49_NELSON_CIRCUIT = 'urn:ogc:def:crs:EPSG::27215';
+
+    /**
+     * NZGD49 / New Zealand Map Grid
+     * Extent: New Zealand - North Island, South Island, Stewart Island - onshore
+     * Replaces 27291 (NZGD49 / North Island Grid) and 27292 (NZGD49 / South Island Grid) from 1972. Replaced by
+     * NZGD2000 / New Zealand Transverse Mercator 2000 from July 2001.
+     */
+    public const EPSG_NZGD49_NEW_ZEALAND_MAP_GRID = 'urn:ogc:def:crs:EPSG::27200';
+
+    /**
+     * NZGD49 / North Island Grid
+     * Extent: New Zealand - North Island
+     * Sears 1922 British foot-metre conversion factor applied to ellipsoid. Replaced by 27200 (GD49 / New Zealand Map
+     * Grid) in 1972.
+     */
+    public const EPSG_NZGD49_NORTH_ISLAND_GRID = 'urn:ogc:def:crs:EPSG::27291';
+
+    /**
+     * NZGD49 / North Taieri Circuit
+     * Extent: New Zealand - South Island - North Taieri meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / North Taieri 2000 (code 2131) from March 2000.
+     */
+    public const EPSG_NZGD49_NORTH_TAIERI_CIRCUIT = 'urn:ogc:def:crs:EPSG::27231';
+
+    /**
+     * NZGD49 / Observation Point Circuit
+     * Extent: New Zealand - South Island - Observation Point meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Observation Point 2000 (code 2130) from March
+     * 2000.
+     */
+    public const EPSG_NZGD49_OBSERVATION_POINT_CIRCUIT = 'urn:ogc:def:crs:EPSG::27230';
+
+    /**
+     * NZGD49 / Okarito Circuit
+     * Extent: New Zealand - South Island - Okarito meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Okarito 2000 (code 2122) from March 2000.
+     */
+    public const EPSG_NZGD49_OKARITO_CIRCUIT = 'urn:ogc:def:crs:EPSG::27222';
+
+    /**
+     * NZGD49 / Poverty Bay Circuit
+     * Extent: New Zealand - North Island - Poverty Bay meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Poverty Bay 2000 (code 2107) from March 2000.
+     */
+    public const EPSG_NZGD49_POVERTY_BAY_CIRCUIT = 'urn:ogc:def:crs:EPSG::27207';
+
+    /**
+     * NZGD49 / South Island Grid
+     * Extent: New Zealand - South Island, Stewart Island
+     * Sears 1922 British foot-metre conversion factor applied to ellipsoid. Replaced by 27200 (GD49 / New Zealand Map
+     * Grid) in 1972.
+     */
+    public const EPSG_NZGD49_SOUTH_ISLAND_GRID = 'urn:ogc:def:crs:EPSG::27292';
+
+    /**
+     * NZGD49 / Taranaki Circuit
+     * Extent: New Zealand - North Island - Taranaki meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Taranaki 2000 (code 2109) from March 2000.
+     */
+    public const EPSG_NZGD49_TARANAKI_CIRCUIT = 'urn:ogc:def:crs:EPSG::27209';
+
+    /**
+     * NZGD49 / Timaru Circuit
+     * Extent: New Zealand - South Island - Timaru meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Timaru 2000 (code 2126) from March 2000.
+     */
+    public const EPSG_NZGD49_TIMARU_CIRCUIT = 'urn:ogc:def:crs:EPSG::27226';
+
+    /**
+     * NZGD49 / Tuhirangi Circuit
+     * Extent: New Zealand - North Island - Tuhirangi meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Tuhirangi 2000 (code 2110) from March 2000.
+     */
+    public const EPSG_NZGD49_TUHIRANGI_CIRCUIT = 'urn:ogc:def:crs:EPSG::27210';
+
+    /**
+     * NZGD49 / UTM zone 58S
+     * Extent: New Zealand - nearshore west of 168°E
+     * Replaced by NZGD2000 / UTM zone 58S (code 2133) from March 2000.
+     */
+    public const EPSG_NZGD49_UTM_ZONE_58S = 'urn:ogc:def:crs:EPSG::27258';
+
+    /**
+     * NZGD49 / UTM zone 59S
+     * Extent: New Zealand - nearshore between 168°E and 174°E
+     * Replaced by NZGD2000 / UTM zone 59S (code 2134) from March 2000.
+     */
+    public const EPSG_NZGD49_UTM_ZONE_59S = 'urn:ogc:def:crs:EPSG::27259';
+
+    /**
+     * NZGD49 / UTM zone 60S
+     * Extent: New Zealand - nearshore east of 174°E
+     * Replaced by NZGD2000 / UTM zone 60S (code 2135) from March 2000.
+     */
+    public const EPSG_NZGD49_UTM_ZONE_60S = 'urn:ogc:def:crs:EPSG::27260';
+
+    /**
+     * NZGD49 / Wairarapa Circuit
+     * Extent: New Zealand - North Island - Wairarapa meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Wairarapa 2000 (code 2112) from March 2000.
+     */
+    public const EPSG_NZGD49_WAIRARAPA_CIRCUIT = 'urn:ogc:def:crs:EPSG::27212';
+
+    /**
+     * NZGD49 / Wanganui Circuit
+     * Extent: New Zealand - North Island - Wanganui meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Wanganui 2000 (code 2111) from March 2000.
+     */
+    public const EPSG_NZGD49_WANGANUI_CIRCUIT = 'urn:ogc:def:crs:EPSG::27211';
+
+    /**
+     * NZGD49 / Wellington Circuit
+     * Extent: New Zealand - North Island - Wellington meridional circuit area
+     * Replaced Imperial measure version in 1972. Replaced by NZGD2000 / Wellington 2000 (code 2113) from March 2000.
+     */
+    public const EPSG_NZGD49_WELLINGTON_CIRCUIT = 'urn:ogc:def:crs:EPSG::27213';
+
+    /**
+     * Ocotepeque 1935 / Costa Rica Norte
+     * Extent: Costa Rica - onshore north of 9°32'N
+     * Replaced by Costa Rica 2005 / CTM05 from March 2007.
+     */
+    public const EPSG_OCOTEPEQUE_1935_COSTA_RICA_NORTE = 'urn:ogc:def:crs:EPSG::5456';
+
+    /**
+     * Ocotepeque 1935 / Costa Rica Sur
+     * Extent: Costa Rica - onshore south of 9°56'N
+     * Replaced by Costa Rica 2005 / CTM05 from March 2007.
+     */
+    public const EPSG_OCOTEPEQUE_1935_COSTA_RICA_SUR = 'urn:ogc:def:crs:EPSG::5457';
+
+    /**
+     * Ocotepeque 1935 / El Salvador Lambert
+     * Extent: El Salvador - onshore
+     * Replaced in El Salvador by SIRGAS_ES2007 from August 2007.
+     */
+    public const EPSG_OCOTEPEQUE_1935_EL_SALVADOR_LAMBERT = 'urn:ogc:def:crs:EPSG::5460';
+
+    /**
+     * Ocotepeque 1935 / Guatemala Norte
+     * Extent: Guatemala - north of 15°51'30"N.
+     */
+    public const EPSG_OCOTEPEQUE_1935_GUATEMALA_NORTE = 'urn:ogc:def:crs:EPSG::5559';
+
+    /**
+     * Ocotepeque 1935 / Guatemala Sur
+     * Extent: Guatemala - south of 15°51'30"N.
+     */
+    public const EPSG_OCOTEPEQUE_1935_GUATEMALA_SUR = 'urn:ogc:def:crs:EPSG::5459';
+
+    /**
+     * Ocotepeque 1935 / Nicaragua Norte
+     * Extent: Nicaragua - onshore north of 12°48'N.
+     */
+    public const EPSG_OCOTEPEQUE_1935_NICARAGUA_NORTE = 'urn:ogc:def:crs:EPSG::5461';
+
+    /**
+     * Ocotepeque 1935 / Nicaragua Sur
+     * Extent: Nicaragua - onshore south of 12°48'N.
+     */
+    public const EPSG_OCOTEPEQUE_1935_NICARAGUA_SUR = 'urn:ogc:def:crs:EPSG::5462';
+
+    /**
+     * Old Hawaiian / Hawaii zone 1
+     * Extent: USA - Hawaii - island of Hawaii - onshore
+     * Sometimes erroneously referred to as NAD27 / Hawaii zone 1.
+     */
+    public const EPSG_OLD_HAWAIIAN_HAWAII_ZONE_1 = 'urn:ogc:def:crs:EPSG::3561';
+
+    /**
+     * Old Hawaiian / Hawaii zone 2
+     * Extent: USA - Hawaii - Maui; Kahoolawe; Lanai; Molokai - onshore
+     * Sometimes erroneously referred to as NAD27 / Hawaii zone 2.
+     */
+    public const EPSG_OLD_HAWAIIAN_HAWAII_ZONE_2 = 'urn:ogc:def:crs:EPSG::3562';
+
+    /**
+     * Old Hawaiian / Hawaii zone 3
+     * Extent: USA - Hawaii - Oahu - onshore
+     * Sometimes erroneously referred to as NAD27 / Hawaii zone 3.
+     */
+    public const EPSG_OLD_HAWAIIAN_HAWAII_ZONE_3 = 'urn:ogc:def:crs:EPSG::3563';
+
+    /**
+     * Old Hawaiian / Hawaii zone 4
+     * Extent: USA - Hawaii - Kauai - onshore
+     * Sometimes erroneously referred to as NAD27 / Hawaii zone 4.
+     */
+    public const EPSG_OLD_HAWAIIAN_HAWAII_ZONE_4 = 'urn:ogc:def:crs:EPSG::3564';
+
+    /**
+     * Old Hawaiian / Hawaii zone 5
+     * Extent: USA - Hawaii - Niihau - onshore
+     * Sometimes erroneously referred to as NAD27 / Hawaii zone 5.
+     */
+    public const EPSG_OLD_HAWAIIAN_HAWAII_ZONE_5 = 'urn:ogc:def:crs:EPSG::3565';
+
+    /**
+     * ONGD14 / UTM zone 39N
+     * Extent: Oman west of 54°E
+     * In Oman replaced usage of WGS 84 / UTM zone 39N projCRS (code 32639) in 2014. Replaced by ONGD17 / UTM zone 39N
+     * (code 9295) in 2019.
+     */
+    public const EPSG_ONGD14_UTM_ZONE_39N = 'urn:ogc:def:crs:EPSG::7374';
+
+    /**
+     * ONGD14 / UTM zone 40N
+     * Extent: Oman between 54°E and 60°E
+     * In Oman replaced usage of WGS 84 / UTM zone 40N projCRS (code 32640) in 2014. Replaced by ONGD17 / UTM zone 40N
+     * (code 9296) in 2019.
+     */
+    public const EPSG_ONGD14_UTM_ZONE_40N = 'urn:ogc:def:crs:EPSG::7375';
+
+    /**
+     * ONGD14 / UTM zone 41N
+     * Extent: Oman - offshore east of 60°E
+     * Replaced by ONGD17 / UTM zone 41N (code 9296) in 2019.
+     */
+    public const EPSG_ONGD14_UTM_ZONE_41N = 'urn:ogc:def:crs:EPSG::7376';
+
+    /**
+     * ONGD17 / UTM zone 39N
+     * Extent: Oman west of 54°E
+     * Replaces ONGD14 / UTM zone 39N projCRS (code 7374) from March 2019.
+     */
+    public const EPSG_ONGD17_UTM_ZONE_39N = 'urn:ogc:def:crs:EPSG::9295';
+
+    /**
+     * ONGD17 / UTM zone 40N
+     * Extent: Oman between 54°E and 60°E
+     * Replaced ONGD14 / UTM zone 40N projCRS (code 7375) from March 2019.
+     */
+    public const EPSG_ONGD17_UTM_ZONE_40N = 'urn:ogc:def:crs:EPSG::9296';
+
+    /**
+     * ONGD17 / UTM zone 41N
+     * Extent: Oman - offshore east of 60°E
+     * Replaced ONGD14 / UTM zone 41N projCRS (code 7376) from March 2019.
+     */
+    public const EPSG_ONGD17_UTM_ZONE_41N = 'urn:ogc:def:crs:EPSG::9297';
+
+    /**
+     * OSGB36 / British National Grid
+     * Extent: UK - offshore to boundary of UKCS within 49°45'N to 61°N and 9°W to 2°E; onshore Great Britain
+     * (England, Wales and Scotland). Isle of Man onshore.
+     */
+    public const EPSG_OSGB36_BRITISH_NATIONAL_GRID = 'urn:ogc:def:crs:EPSG::27700';
+
+    /**
+     * OSGB36 / Heathrow Airport GIS Grid 2026
+     * Extent: UK - Heathrow airport and surrounding area
+     * Heathrow Airport GIS Grid 2026 approximates Heathrow Airport Grid (HAG) (CRS code 11378) to an accuracy of
+     * better than 12mm within airport area and 89 mm across full area of use (2D RMS 0.007 and 0.039 m respectively
+     * derived through comparison of coordinates at 100m spacing throughout the airport area). Created for use in GIS
+     * applications that do not support the true HAG definition through engineering CRS (code 11378) and similarity
+     * transformation to British National Grid (code 11388). Accuracy of approximation deteriorates beyond airport
+     * extent - do not use this CRS beyond that area.
+     */
+    public const EPSG_OSGB36_HEATHROW_AIRPORT_GIS_GRID_2026 = 'urn:ogc:def:crs:EPSG::11390';
+
+    /**
+     * OSNI 1952 / Irish National Grid
+     * Extent: UK - Northern Ireland (Ulster) - onshore
+     * Not used in Republic of Ireland. Replaced in 1975 by TM75 / Irish Grid (CRS code 29903).
+     */
+    public const EPSG_OSNI_1952_IRISH_NATIONAL_GRID = 'urn:ogc:def:crs:EPSG::29901';
+
+    /**
+     * Ostenfeld reconstruction
+     * Extent: Denmark - onshore northern Schleswig and surrounding islands (i.e. Jutland south of the pre-1920 border
+     * near the Kongea river)
+     * A reconstruction in modern terms of the Prussian system Ostenfeld, as it was realized in the post-1920 Danish
+     * areas. Defined through transformation ETRS89 to Ostenfeld-IRF (1) (code 10271) together with projection
+     * Ostenfeld-reconstruction (code 10269).
+     */
+    public const EPSG_OSTENFELD_RECONSTRUCTION = 'urn:ogc:def:crs:EPSG::10270';
+
+    /**
+     * OxWo08 Grid
+     * Extent: UK - on or related to the rail route from Oxford to Worcester
+     * Defined through transformation ETRS89-GBR [OSNet v2009] to OxWo08-IRF (1) (code 10230) and map projection
+     * OxWo08-TM (code 10234). Emulates the OxWo08 Snake projection applied to ETRS89 as realized through OSNet v2009.
+     */
+    public const EPSG_OXWO08_GRID = 'urn:ogc:def:crs:EPSG::10235';
+
+    /**
+     * Palestine 1923 / Israeli CS Grid
+     * Extent: Israel - onshore; Palestine onshore
+     * See projection remarks. Replaced by Israeli TM Grid (EPSG code 2039).
+     */
+    public const EPSG_PALESTINE_1923_ISRAELI_CS_GRID = 'urn:ogc:def:crs:EPSG::28193';
+
+    /**
+     * Palestine 1923 / Palestine Belt
+     * Extent: Israel - onshore; Jordan; Palestine - onshore
+     * See projection remarks. Also found without 1 million added to FN: see CRS code 7142.
+     */
+    public const EPSG_PALESTINE_1923_PALESTINE_BELT = 'urn:ogc:def:crs:EPSG::28192';
+
+    /**
+     * Palestine 1923 / Palestine Grid
+     * Extent: Israel - onshore; Jordan; Palestine - onshore
+     * Replaced by CRS 28192 (AMS use) and 28193 (in Israel).
+     */
+    public const EPSG_PALESTINE_1923_PALESTINE_GRID = 'urn:ogc:def:crs:EPSG::28191';
+
+    /**
+     * Palestine 1923 / Palestine Grid modified
+     * Extent: Israel - onshore; Jordan; Palestine - onshore
+     * See projection remarks. Also found with 1 million added to FN: see CRS code 28192.
+     */
+    public const EPSG_PALESTINE_1923_PALESTINE_GRID_MODIFIED = 'urn:ogc:def:crs:EPSG::7142';
+
+    /**
+     * Pampa del Castillo / Argentina 1
+     * Extent: Argentina - Chibut province west of 70°30'W and south of approximately 44°55'S and Santa Cruz province
+     * west of 70°30'W and north of approximately 50°20'S
+     * Replaced by Campo Inchauspe / Argentina 1 (CRS code 22191) for topographic mapping, but use continues for oil
+     * exploration and production in Golfo San Jorge basin (44°S to 47.5°S).
+     */
+    public const EPSG_PAMPA_DEL_CASTILLO_ARGENTINA_1 = 'urn:ogc:def:crs:EPSG::9284';
+
+    /**
+     * Pampa del Castillo / Argentina 2
+     * Extent: Argentina - Chibut province between 70°30'W and 67°30'W and south of approximately 42°30'S and Santa
+     * Cruz province between 70°30'W and 67°30'W and north of approximately 50°20'S
+     * Replaced by Campo Inchauspe / Argentina 2 (CRS code 22192) for topographic mapping, but use continues for oil
+     * exploration and production in Golfo San Jorge basin (44°S to 47.5°S).
+     */
+    public const EPSG_PAMPA_DEL_CASTILLO_ARGENTINA_2 = 'urn:ogc:def:crs:EPSG::2082';
+
+    /**
+     * Pampa del Castillo / Argentina 3
+     * Extent: Argentina - Chibut province east of 67°30'W and south of approximately 43°35'S, Santa Cruz province
+     * east of 67°30'W and north of approximately 49°23'S, and offshore Golfo san Jorge
+     * Replaced by Campo Inchauspe / Argentina 3 (CRS code 22193) for topographic mapping, but use continues for oil
+     * exploration and production in Golfo San Jorge basin (44°S to 47.5°S).
+     */
+    public const EPSG_PAMPA_DEL_CASTILLO_ARGENTINA_3 = 'urn:ogc:def:crs:EPSG::9285';
+
+    /**
+     * Panama-Colon 1911 / Panama Lambert
+     * Extent: Panama - onshore
+     * Replaces Panama-Colon / Panama Polyconic from 1940s.
+     */
+    public const EPSG_PANAMA_COLON_1911_PANAMA_LAMBERT = 'urn:ogc:def:crs:EPSG::5469';
+
+    /**
+     * Panama-Colon 1911 / Panama Polyconic
+     * Extent: Panama - onshore
+     * Replaced by Panama-Colon / Panama Lambert from 1940s.
+     */
+    public const EPSG_PANAMA_COLON_1911_PANAMA_POLYCONIC = 'urn:ogc:def:crs:EPSG::5472';
+
+    /**
+     * PATRF2022e2020 / American Samoa
+     * Extent: American Samoa - Tutuila, Aunu'u, Ofu, Olesega and Ta'u islands
+     * See code 24300 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_PATRF2022E2020_AMERICAN_SAMOA = 'urn:ogc:def:crs:EPSG::24299';
+
+    /**
+     * PATRF2022e2020 / American Samoa (ft)
+     * Extent: American Samoa - Tutuila, Aunu'u, Ofu, Olesega and Ta'u islands
+     * See code 24299 for equivalent CRS in meters.
+     */
+    public const EPSG_PATRF2022E2020_AMERICAN_SAMOA_FT = 'urn:ogc:def:crs:EPSG::24300';
+
+    /**
+     * PATRF2022e2020 / Hawaii
+     * Extent: USA - Hawaii - main islands onshore
+     * See code 22094 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_PATRF2022E2020_HAWAII = 'urn:ogc:def:crs:EPSG::22093';
+
+    /**
+     * PATRF2022e2020 / Hawaii (ft)
+     * Extent: USA - Hawaii - main islands onshore
+     * See code 22093 for equivalent CRS in meters.
+     */
+    public const EPSG_PATRF2022E2020_HAWAII_FT = 'urn:ogc:def:crs:EPSG::22094';
+
+    /**
+     * PD/83 / 3-degree Gauss-Kruger zone 3
+     * Extent: Germany - Thuringen - west of 10°30'E
+     * Consistent with DHDN (CRS code 4314) at the 1-metre level. For low accuracy applications PD/83 can be considered
+     * the same as DHDN. See CRS code 5666 for variant with axes order reversed to easting before northing for use in
+     * GIS applications.
+     */
+    public const EPSG_PD_83_3_DEGREE_GAUSS_KRUGER_ZONE_3 = 'urn:ogc:def:crs:EPSG::3396';
+
+    /**
+     * PD/83 / 3-degree Gauss-Kruger zone 3 (E-N)
+     * Extent: Germany - Thuringen - west of 10°30'E
+     * PD/83 / 3-degree Gauss-Kruger zone 3 (CRS code 3396) but with axis order reversed (and axis abbreviations
+     * changed) for GIS applications.
+     */
+    public const EPSG_PD_83_3_DEGREE_GAUSS_KRUGER_ZONE_3_E_N = 'urn:ogc:def:crs:EPSG::5666';
+
+    /**
+     * PD/83 / 3-degree Gauss-Kruger zone 4
+     * Extent: Germany - Thuringen - east of 10°30'E
+     * Consistent with DHDN (CRS code 4314) at the 1-metre level. For low accuracy applications PD/83 can be considered
+     * the same as DHDN. See CRS code 5667 for variant with axes order reversed to easting before northing for use in
+     * GIS applications.
+     */
+    public const EPSG_PD_83_3_DEGREE_GAUSS_KRUGER_ZONE_4 = 'urn:ogc:def:crs:EPSG::3397';
+
+    /**
+     * PD/83 / 3-degree Gauss-Kruger zone 4 (E-N)
+     * Extent: Germany - Thuringen - east of 10°30'E
+     * PD/83 / 3-degree Gauss-Kruger zone 4 (CRS code 3397) but with axis order reversed (and axis abbreviations
+     * changed) for GIS applications.
+     */
+    public const EPSG_PD_83_3_DEGREE_GAUSS_KRUGER_ZONE_4_E_N = 'urn:ogc:def:crs:EPSG::5667';
+
+    /**
+     * Perroud 1950 / Terre Adelie Polar Stereographic
+     * Extent: Antarctica - Adelie Land - coastal area between 136°E and 142°E
+     * Replaced by RGTAAF07 / Terre Adelie Polar Stereographic (CRS code 7082).
+     */
+    public const EPSG_PERROUD_1950_TERRE_ADELIE_POLAR_STEREOGRAPHIC = 'urn:ogc:def:crs:EPSG::2986';
+
+    /**
+     * Peru96 / UTM zone 17S
+     * Extent: Peru - between 84°W and 78°W.
+     */
+    public const EPSG_PERU96_UTM_ZONE_17S = 'urn:ogc:def:crs:EPSG::5839';
+
+    /**
+     * Peru96 / UTM zone 18S
+     * Extent: Peru - between 78°W and 72°W.
+     */
+    public const EPSG_PERU96_UTM_ZONE_18S = 'urn:ogc:def:crs:EPSG::5387';
+
+    /**
+     * Peru96 / UTM zone 19S
+     * Extent: Peru - east of 72°W.
+     */
+    public const EPSG_PERU96_UTM_ZONE_19S = 'urn:ogc:def:crs:EPSG::5389';
+
+    /**
+     * Petrels 1972 / Terre Adelie Polar Stereographic
+     * Extent: Antarctica - Adelie Land - Petrels island
+     * Replaced by RGTAAF07 / Terre Adelie Polar Stereographic (CRS code 7082).
+     */
+    public const EPSG_PETRELS_1972_TERRE_ADELIE_POLAR_STEREOGRAPHIC = 'urn:ogc:def:crs:EPSG::2985';
+
+    /**
+     * Pitcairn 1967 / UTM zone 9S
+     * Extent: Pitcairn - Pitcairn Island
+     * Replaced by Pitcairn 2006 / Pitcairn TM 2006 (CRS code 3783).
+     */
+    public const EPSG_PITCAIRN_1967_UTM_ZONE_9S = 'urn:ogc:def:crs:EPSG::3784';
+
+    /**
+     * Pitcairn 2006 / Pitcairn TM 2006
+     * Extent: Pitcairn - Pitcairn Island
+     * Replaces Pitcairn 1967 / UTM zone 9S (CRS code 3784). For practical purposes may be considered to be WGS 84 /
+     * Pitcairn TM 2006.
+     */
+    public const EPSG_PITCAIRN_2006_PITCAIRN_TM_2006 = 'urn:ogc:def:crs:EPSG::3783';
+
+    /**
+     * PN68 / UTM zone 27N
+     * Extent: Spain - Canary Islands - El Hierro onshore west of 18°W
+     * Replaced by PN84 / UTM zone 27N and then by REGCAN95 / UTM zone 27N (CRS code 3629).
+     */
+    public const EPSG_PN68_UTM_ZONE_27N = 'urn:ogc:def:crs:EPSG::9404';
+
+    /**
+     * PN68 / UTM zone 28N
+     * Extent: Spain - Canary Islands onshore - El Hierro east of 18°W, Fuerteventura, Gran Canaria, La Gomera, La
+     * Palma, Lanzarote and Tenerife
+     * Replaced by PN84 / UTM zone 28N only on western islands (El Hierro, La Gomera, La Palma and Tenerife). PN84
+     * later replaced by REGCAN95. On eastern islands (Fuerteventura, Gran Canaria and Lanzarote) replaced by REGCAN95
+     * / UTM zone 28N (CRS code 3630).
+     */
+    public const EPSG_PN68_UTM_ZONE_28N = 'urn:ogc:def:crs:EPSG::9405';
+
+    /**
+     * PN84 / UTM zone 27N
+     * Extent: Spain - Canary Islands - El Hierro onshore west of 18°W
+     * Replaces PN68 / UTM zone 27N (CRS code 9404). Replaced by REGCAN95 / UTM zone 27N (CRS code 3629).
+     */
+    public const EPSG_PN84_UTM_ZONE_27N = 'urn:ogc:def:crs:EPSG::9406';
+
+    /**
+     * PN84 / UTM zone 28N
+     * Extent: Spain - Canary Islands onshore - El Hierro east of 18°W, La Gomera, La Palma and Tenerife
+     * Replaces PN68 / UTM zone 28N (CRS code 9405). Replaced by REGCAN95 / UTM zone 28N (CRS code 3630).
+     */
+    public const EPSG_PN84_UTM_ZONE_28N = 'urn:ogc:def:crs:EPSG::9407';
+
+    /**
+     * PNG94 / PNGMG94 zone 54
+     * Extent: Papua New Guinea - west of 144°E.
+     */
+    public const EPSG_PNG94_PNGMG94_ZONE_54 = 'urn:ogc:def:crs:EPSG::5550';
+
+    /**
+     * PNG94 / PNGMG94 zone 55
+     * Extent: Papua New Guinea - between 144°E and 150°E.
+     */
+    public const EPSG_PNG94_PNGMG94_ZONE_55 = 'urn:ogc:def:crs:EPSG::5551';
+
+    /**
+     * PNG94 / PNGMG94 zone 56
+     * Extent: Papua New Guinea - between 150°E and 156°E.
+     */
+    public const EPSG_PNG94_PNGMG94_ZONE_56 = 'urn:ogc:def:crs:EPSG::5552';
+
+    /**
+     * PNG94 / PNGMG94 zone 57
+     * Extent: Papua New Guinea - between 156°E and 162°E.
+     */
+    public const EPSG_PNG94_PNGMG94_ZONE_57 = 'urn:ogc:def:crs:EPSG::9874';
+
+    /**
+     * PNG94 / PNGMG94 zone 58
+     * Extent: Papua New Guinea - east of 162°E to EEZ limit.
+     */
+    public const EPSG_PNG94_PNGMG94_ZONE_58 = 'urn:ogc:def:crs:EPSG::9875';
+
+    /**
+     * Pointe Noire / UTM zone 32S
+     * Extent: Congo.
+     */
+    public const EPSG_POINTE_NOIRE_UTM_ZONE_32S = 'urn:ogc:def:crs:EPSG::28232';
+
+    /**
+     * Porto Santo 1995 / UTM zone 28N
+     * Extent: Portugal - Madeira, Porto Santo and Desertas islands - onshore
+     * Replaced by PTRA08 / UTM zone 28N (CRS code 5016).
+     */
+    public const EPSG_PORTO_SANTO_1995_UTM_ZONE_28N = 'urn:ogc:def:crs:EPSG::3061';
+
+    /**
+     * Porto Santo / UTM zone 28N
+     * Extent: Portugal - Madeira, Porto Santo and Desertas islands - onshore.
+     */
+    public const EPSG_PORTO_SANTO_UTM_ZONE_28N = 'urn:ogc:def:crs:EPSG::2942';
+
+    /**
+     * POSGAR 2007 / Argentina 1
+     * Extent: Argentina - west of 70°30'W
+     * Adopted as official replacement of POSGAR 94 / Argentina 1 in May 2009. Also replaces de facto use of POSGAR 98
+     * / Argentina 1 as of same date.
+     */
+    public const EPSG_POSGAR_2007_ARGENTINA_1 = 'urn:ogc:def:crs:EPSG::5343';
+
+    /**
+     * POSGAR 2007 / Argentina 2
+     * Extent: Argentina - between 70°30'W and 67°30'W, onshore
+     * Adopted as official replacement of POSGAR 94 / Argentina 2 in May 2009. Also replaces de facto use of POSGAR 98
+     * / Argentina 2 as of same date.
+     */
+    public const EPSG_POSGAR_2007_ARGENTINA_2 = 'urn:ogc:def:crs:EPSG::5344';
+
+    /**
+     * POSGAR 2007 / Argentina 3
+     * Extent: Argentina - between 67°30'W and 64°30'W, onshore
+     * Adopted as official replacement of POSGAR 94 / Argentina 3 in May 2009. Also replaces de facto use of POSGAR 98
+     * / Argentina 3 as of same date.
+     */
+    public const EPSG_POSGAR_2007_ARGENTINA_3 = 'urn:ogc:def:crs:EPSG::5345';
+
+    /**
+     * POSGAR 2007 / Argentina 4
+     * Extent: Argentina - between 64°30'W and 61°30'W, onshore
+     * Adopted as official replacement of POSGAR 94 / Argentina 4 in May 2009. Also replaces de facto use of POSGAR 98
+     * / Argentina 4 as of same date.
+     */
+    public const EPSG_POSGAR_2007_ARGENTINA_4 = 'urn:ogc:def:crs:EPSG::5346';
+
+    /**
+     * POSGAR 2007 / Argentina 5
+     * Extent: Argentina - between 61°30'W and 58°30'W onshore
+     * Adopted as official replacement of POSGAR 94 / Argentina 5 in May 2009. Also replaces de facto use of POSGAR 98
+     * / Argentina 5 as of same date.
+     */
+    public const EPSG_POSGAR_2007_ARGENTINA_5 = 'urn:ogc:def:crs:EPSG::5347';
+
+    /**
+     * POSGAR 2007 / Argentina 6
+     * Extent: Argentina - between 58°30'W and 55°30'W, onshore
+     * Adopted as official replacement of POSGAR 94 / Argentina 6 in May 2009. Also replaces de facto use of POSGAR 98
+     * / Argentina 6 as of same date.
+     */
+    public const EPSG_POSGAR_2007_ARGENTINA_6 = 'urn:ogc:def:crs:EPSG::5348';
+
+    /**
+     * POSGAR 2007 / Argentina 7
+     * Extent: Argentina - east of 55°30'W, onshore
+     * Adopted as official replacement of POSGAR 94 / Argentina 7 in May 2009. Also replaces de facto use of POSGAR 98
+     * / Argentina 7 as of same date.
+     */
+    public const EPSG_POSGAR_2007_ARGENTINA_7 = 'urn:ogc:def:crs:EPSG::5349';
+
+    /**
+     * POSGAR 2007 / CABA 2019
+     * Extent: Argentina - autonomous city of Buenos Aires
+     * Replaces the "0 de Flores" plane grid of 1919 from May 2020.
+     */
+    public const EPSG_POSGAR_2007_CABA_2019 = 'urn:ogc:def:crs:EPSG::9498';
+
+    /**
+     * POSGAR 2007 / UTM zone 19S
+     * Extent: Argentina - Tierra del Fuego offshore Atlantic west of 66°W.
+     */
+    public const EPSG_POSGAR_2007_UTM_ZONE_19S = 'urn:ogc:def:crs:EPSG::9265';
+
+    /**
+     * POSGAR 94 / Argentina 1
+     * Extent: Argentina - west of 70°30'W
+     * Legally adopted in May 1997. Replaced by POSGAR 98 / Argentina 1 for scientific and many practical purposes
+     * until May 2009. Officially replaced by POSGAR 2007 / Argentina 1 in May 2009.
+     */
+    public const EPSG_POSGAR_94_ARGENTINA_1 = 'urn:ogc:def:crs:EPSG::22181';
+
+    /**
+     * POSGAR 94 / Argentina 2
+     * Extent: Argentina - between 70°30'W and 67°30'W, onshore
+     * Legally adopted in May 1997. Replaced by POSGAR 98 / Argentina 2 for scientific and many practical purposes
+     * until May 2009. Officially replaced by POSGAR 2007 / Argentina 2 in May 2009.
+     */
+    public const EPSG_POSGAR_94_ARGENTINA_2 = 'urn:ogc:def:crs:EPSG::22182';
+
+    /**
      * POSGAR 94 / Argentina 3
      * Extent: Argentina - between 67°30'W and 64°30'W, onshore
      * Legally adopted in May 1997. Replaced by POSGAR 98 / Argentina 3 for scientific and many practical purposes
@@ -3521,20 +4569,17 @@ trait ProjectedConstantsChunk4
     public const EPSG_REGCAN95_UTM_ZONE_28N = 'urn:ogc:def:crs:EPSG::4083';
 
     /**
-     * REGVEN / UTM zone 18N
-     * Extent: Venezuela - west of 72°W.
+     * @deprecated use EPSG_SIRGAS_REGVEN_UTM_ZONE_18N instead
      */
     public const EPSG_REGVEN_UTM_ZONE_18N = 'urn:ogc:def:crs:EPSG::2201';
 
     /**
-     * REGVEN / UTM zone 19N
-     * Extent: Venezuela - between 72°W and 66°W.
+     * @deprecated use EPSG_SIRGAS_REGVEN_UTM_ZONE_19N instead
      */
     public const EPSG_REGVEN_UTM_ZONE_19N = 'urn:ogc:def:crs:EPSG::2202';
 
     /**
-     * REGVEN / UTM zone 20N
-     * Extent: Venezuela - east of 66°W.
+     * @deprecated use EPSG_SIRGAS_REGVEN_UTM_ZONE_20N instead
      */
     public const EPSG_REGVEN_UTM_ZONE_20N = 'urn:ogc:def:crs:EPSG::2203';
 
@@ -5040,6 +6085,30 @@ trait ProjectedConstantsChunk4
      * Replaces SIRGAS-Chile 2021 / UTM zone 19S (CRS code 20049).
      */
     public const EPSG_SIRGAS_CHILE_2025_UTM_ZONE_19S = 'urn:ogc:def:crs:EPSG::11476';
+
+    /**
+     * SIRGAS-REGVEN / UTM zone 18N
+     * Extent: Venezuela - west of 72°W.
+     */
+    public const EPSG_SIRGAS_REGVEN_UTM_ZONE_18N = 'urn:ogc:def:crs:EPSG::2201';
+
+    /**
+     * SIRGAS-REGVEN / UTM zone 19N
+     * Extent: Venezuela - between 72°W and 66°W.
+     */
+    public const EPSG_SIRGAS_REGVEN_UTM_ZONE_19N = 'urn:ogc:def:crs:EPSG::2202';
+
+    /**
+     * SIRGAS-REGVEN / UTM zone 20N
+     * Extent: Venezuela - between 66°W and 60°W.
+     */
+    public const EPSG_SIRGAS_REGVEN_UTM_ZONE_20N = 'urn:ogc:def:crs:EPSG::2203';
+
+    /**
+     * SIRGAS-REGVEN / UTM zone 21N
+     * Extent: Venezuela - east of 60°W.
+     */
+    public const EPSG_SIRGAS_REGVEN_UTM_ZONE_21N = 'urn:ogc:def:crs:EPSG::12615';
 
     /**
      * SIRGAS-ROU98 / UTM zone 21S

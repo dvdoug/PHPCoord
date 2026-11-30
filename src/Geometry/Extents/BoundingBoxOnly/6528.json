@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6528",
+    "title": "North America/USA - Texas - Washington",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-98.50999999999999, 28.56], [-95.9, 28.56], [-95.9, 30.5], [-98.50999999999999, 30.5], [-98.50999999999999, 28.56]
+        ]
+    ]
+}

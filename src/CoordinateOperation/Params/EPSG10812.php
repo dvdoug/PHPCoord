@@ -17,7 +17,7 @@ use PHPCoord\UnitOfMeasure\UnitOfMeasureFactory;
     'zAxisRotation' => UnitOfMeasureFactory::makeUnit(2.76102, 'urn:ogc:def:uom:EPSG::1031'),
     'scaleDifference' => UnitOfMeasureFactory::makeUnit(-3.684, 'urn:ogc:def:uom:EPSG::1028'),
     'pointMotionVelocityGridFile' => 'PHPCoord\\CoordinateOperation\\GeoTiffNKGRF17velEuropeProvider',
+    'EPSGCodeForInterpolationCRS' => 'urn:ogc:def:crs:EPSG::10807',
     'sourceEpoch' => UnitOfMeasureFactory::makeUnit(2000.0, 'urn:ogc:def:uom:EPSG::1029'),
     'targetEpoch' => UnitOfMeasureFactory::makeUnit(2003.75, 'urn:ogc:def:uom:EPSG::1029'),
-    'EPSGCodeForInterpolationCRS' => 'urn:ogc:def:crs:EPSG::10807',
 ];

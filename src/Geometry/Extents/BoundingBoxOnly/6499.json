@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6499",
+    "title": "North America/USA - Texas - Gray",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-101.19, 35.08], [-99.89, 35.08], [-99.89, 36.6], [-101.19, 36.6], [-101.19, 35.08]
+        ]
+    ]
+}

@@ -697,6 +697,12 @@ class Geographic3D extends Geographic
     public const EPSG_GDM2020 = 'urn:ogc:def:crs:EPSG::12286';
 
     /**
+     * GGD2015
+     * Extent: Guyana.
+     */
+    public const EPSG_GGD2015 = 'urn:ogc:def:crs:EPSG::12522';
+
+    /**
      * GR96
      * Extent: Greenland.
      */
@@ -728,7 +734,7 @@ class Geographic3D extends Geographic
 
     /**
      * Hartebeesthoek94
-     * Extent: Eswatini (Swaziland); Lesotho; South Africa.
+     * Extent: South Africa - mainland onshore.
      */
     public const EPSG_HARTEBEESTHOEK94 = 'urn:ogc:def:crs:EPSG::4941';
 
@@ -1451,13 +1457,6 @@ class Geographic3D extends Geographic
     public const EPSG_REGCAN95 = 'urn:ogc:def:crs:EPSG::4080';
 
     /**
-     * REGVEN
-     * Extent: Venezuela
-     * Densification in Venezuela of SIRGAS.
-     */
-    public const EPSG_REGVEN = 'urn:ogc:def:crs:EPSG::4963';
-
-    /**
      * RGAF09
      * Extent: French Antilles - Guadeloupe (including Grande Terre, Basse Terre, Marie Galante, Les Saintes, Iles de
      * la Petite Terre, La Desirade); Martinique; St Barthélemy; St Martin
@@ -1665,8 +1664,7 @@ class Geographic3D extends Geographic
     /**
      * SHGD2015
      * Extent: St Helena, Ascension and Tristan da Cunha - St Helena Island - onshore
-     * Closely aligned to SHGD2015 (CRS code xxxx) with difference attributable to different reference epoch and 10 cm
-     * difference in ellipsoid height.
+     * Replaces St. Helena Tritan (code 7880) from 2015.
      */
     public const EPSG_SHGD2015 = 'urn:ogc:def:crs:EPSG::7885';
 
@@ -1845,6 +1843,13 @@ class Geographic3D extends Geographic
     public const EPSG_SIRGAS_CHILE_2025 = 'urn:ogc:def:crs:EPSG::11472';
 
     /**
+     * SIRGAS-REGVEN
+     * Extent: Venezuela
+     * Densification in Venezuela of SIRGAS 1995.
+     */
+    public const EPSG_SIRGAS_REGVEN = 'urn:ogc:def:crs:EPSG::4963';
+
+    /**
      * SIRGAS-ROU98
      * Extent: Uruguay
      * Densification of SIRGAS 1995 in Uruguay.
@@ -1874,6 +1879,12 @@ class Geographic3D extends Geographic
      * from 2025-02-25T14:10Z.
      */
     public const EPSG_SRGI2013_EPOCH_2021_0 = 'urn:ogc:def:crs:EPSG::11030';
+
+    /**
+     * SVY21
+     * Extent: Singapore.
+     */
+    public const EPSG_SVY21 = 'urn:ogc:def:crs:EPSG::26011';
 
     /**
      * Saba
@@ -2032,6 +2043,11 @@ class Geographic3D extends Geographic
      * Extent: Yemen.
      */
     public const EPSG_YEMEN_NGN96 = 'urn:ogc:def:crs:EPSG::4981';
+
+    /**
+     * @deprecated use EPSG_SIRGAS_REGVEN instead
+     */
+    public const EPSG_REGVEN = 'urn:ogc:def:crs:EPSG::4963';
 
     /**
      * @deprecated use EPSG_ETRS89_BGR_BGS2005 instead

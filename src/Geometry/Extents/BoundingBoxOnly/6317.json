@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6317",
+    "title": "North America/USA - Nebraska - Omaha",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-96.58, 40.89], [-95.74000000000001, 40.89], [-95.74000000000001, 41.5], [-96.58, 41.5], [-96.58, 40.89]
+        ]
+    ]
+}

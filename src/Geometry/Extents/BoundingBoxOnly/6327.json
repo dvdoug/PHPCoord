@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6327",
+    "title": "North America/USA - North Dakota - Williston",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-104.14999999999999, 47.22], [-102.45, 47.22], [-102.45, 49.1], [-104.14999999999999, 49.1], [-104.14999999999999, 47.22]
+        ]
+    ]
+}

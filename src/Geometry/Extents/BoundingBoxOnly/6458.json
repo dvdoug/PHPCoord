@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6458",
+    "title": "North America/USA - South Dakota - Black Hills",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-104.16, 43.37], [-103.23, 43.37], [-103.23, 44.52], [-104.16, 44.52], [-104.16, 43.37]
+        ]
+    ]
+}

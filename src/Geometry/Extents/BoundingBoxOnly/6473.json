@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6473",
+    "title": "North America/USA - South Dakota - Francis Case",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-99.64, 42.73], [-97.96000000000001, 42.73], [-97.96000000000001, 43.6], [-99.64, 43.6], [-99.64, 42.73]
+        ]
+    ]
+}

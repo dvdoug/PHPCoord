@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6309",
+    "title": "North America/USA - Nebraska - Sidney",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-103.49, 40.9], [-102.5, 40.9], [-102.5, 42.11], [-103.49, 42.11], [-103.49, 40.9]
+        ]
+    ]
+}

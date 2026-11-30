@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6241",
+    "title": "North America/USA - Minnesota - US71 Corridor",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-95.28999999999999, 45.67], [-94.54, 45.67], [-94.54, 47.52], [-95.28999999999999, 47.52], [-95.28999999999999, 45.67]
+        ]
+    ]
+}

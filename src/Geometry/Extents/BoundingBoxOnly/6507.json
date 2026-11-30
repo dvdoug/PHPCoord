@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6507",
+    "title": "North America/USA - Texas - Kimble",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-102.5, 30.18], [-99.2, 30.18], [-99.2, 31.19], [-102.5, 31.19], [-102.5, 30.18]
+        ]
+    ]
+}

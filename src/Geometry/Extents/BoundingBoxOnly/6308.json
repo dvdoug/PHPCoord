@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6308",
+    "title": "North America/USA - Nebraska - Scottsbluff",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-104.16, 40.9], [-103.26, 40.9], [-103.26, 42.11], [-104.16, 42.11], [-104.16, 40.9]
+        ]
+    ]
+}

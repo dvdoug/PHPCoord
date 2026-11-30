@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6481",
+    "title": "North America/USA - South Dakota - Yankton",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-98.27, 42.37], [-96.34, 42.37], [-96.34, 43.27], [-98.27, 43.27], [-98.27, 42.37]
+        ]
+    ]
+}

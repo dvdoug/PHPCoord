@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6431",
+    "title": "North America/USA - Oklahoma - Boise City",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-103.11, 36.4], [-101.92, 36.4], [-101.92, 37.11], [-103.11, 37.11], [-103.11, 36.4]
+        ]
+    ]
+}

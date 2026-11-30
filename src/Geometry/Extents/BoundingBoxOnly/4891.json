@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::4891",
+    "title": "North America/USA - Hawaii NW islands onshore east of 177°15'W",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-176.16, 22.9], [-161.75, 22.9], [-161.75, 28.12], [-176.16, 28.12], [-176.16, 22.9]
+        ]
+    ]
+}

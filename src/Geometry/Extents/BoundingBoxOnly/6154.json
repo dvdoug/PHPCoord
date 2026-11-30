@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6154",
+    "title": "North America/USA - California - San Francisco",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-123.74, 34.79], [-119.37, 34.79], [-119.37, 38.97], [-123.74, 38.97], [-123.74, 34.79]
+        ]
+    ]
+}

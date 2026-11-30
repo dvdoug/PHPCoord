@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6152",
+    "title": "North America/USA - Arkansas - SPCS 16",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-92.25, 32.9], [-90.77000000000001, 32.9], [-90.77000000000001, 34.22], [-92.25, 34.22], [-92.25, 32.9]
+        ]
+    ]
+}

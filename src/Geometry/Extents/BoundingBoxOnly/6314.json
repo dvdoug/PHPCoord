@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6314",
+    "title": "North America/USA - Nebraska - Ord",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-99.33, 40.94], [-98.18, 40.94], [-98.18, 42.190000000000005], [-99.33, 42.190000000000005], [-99.33, 40.94]
+        ]
+    ]
+}

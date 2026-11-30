@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6432",
+    "title": "North America/USA - Oklahoma - Guymon",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-102.14, 36.39], [-100.84, 36.39], [-100.84, 37.1], [-102.14, 37.1], [-102.14, 36.39]
+        ]
+    ]
+}

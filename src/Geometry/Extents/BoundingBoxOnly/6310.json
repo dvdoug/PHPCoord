@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6310",
+    "title": "North America/USA - Nebraska - Chappell",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-102.78, 40.9], [-101.88000000000001, 40.9], [-101.88000000000001, 42.11], [-102.78, 42.11], [-102.78, 40.9]
+        ]
+    ]
+}

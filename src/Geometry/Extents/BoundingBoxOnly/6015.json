@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6015",
+    "title": "North America/USA - Alabama - Tuscaloosa",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-88.1, 32.9], [-86.99000000000001, 32.9], [-86.99000000000001, 33.71], [-88.1, 33.71], [-88.1, 32.9]
+        ]
+    ]
+}

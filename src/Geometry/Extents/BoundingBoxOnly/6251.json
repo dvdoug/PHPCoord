@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6251",
+    "title": "North America/USA - Minnesota - Willmar",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-96.55999999999999, 44.65], [-94.15, 44.65], [-94.15, 45.52], [-96.55999999999999, 45.52], [-96.55999999999999, 44.65]
+        ]
+    ]
+}

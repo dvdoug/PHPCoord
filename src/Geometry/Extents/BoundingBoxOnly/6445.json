@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6445",
+    "title": "North America/USA - Oklahoma - Duncan",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-98.25, 33.74], [-97.43, 33.74], [-97.43, 34.79], [-98.25, 34.79], [-98.25, 33.74]
+        ]
+    ]
+}

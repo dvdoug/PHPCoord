@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6301",
+    "title": "North America/USA - Nebraska - Alliance",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-103.61, 41.9], [-102.59, 41.9], [-102.59, 43.11], [-103.61, 43.11], [-103.61, 41.9]
+        ]
+    ]
+}

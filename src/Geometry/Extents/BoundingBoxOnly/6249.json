@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6249",
+    "title": "North America/USA - Minnesota - Metro East",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-93.25, 44.64], [-92.54, 44.64], [-92.54, 45.84], [-93.25, 45.84], [-93.25, 44.64]
+        ]
+    ]
+}

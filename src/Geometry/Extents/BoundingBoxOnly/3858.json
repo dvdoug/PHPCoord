@@ -1,10 +1,10 @@
 {
     "id": "urn:ogc:def:area:EPSG::3858",
-    "title": "South America/Venezuela - east of 66°W",
+    "title": "South America/Venezuela - 66°W to 60°W",
     "type": "Polygon",
     "coordinates": [
         [
-            [-66.1, 0.54], [-58.85, 0.54], [-58.85, 16.85], [-66.1, 16.85], [-66.1, 0.54]
+            [-66.1, 0.54], [-59.89, 0.54], [-59.89, 16.85], [-66.1, 16.85], [-66.1, 0.54]
         ]
     ]
 }

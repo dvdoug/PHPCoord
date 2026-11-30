@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6205",
+    "title": "North America/USA - Kentucky - South East",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-84.61, 36.48], [-81.86, 36.48], [-81.86, 38.11], [-84.61, 38.11], [-84.61, 36.48]
+        ]
+    ]
+}

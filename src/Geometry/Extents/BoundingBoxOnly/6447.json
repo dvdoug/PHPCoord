@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6447",
+    "title": "North America/USA - Oklahoma - Stillwater",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-97.46, 34.79], [-96.14, 34.79], [-96.14, 36.67], [-97.46, 36.67], [-97.46, 34.79]
+        ]
+    ]
+}

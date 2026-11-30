@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6286",
+    "title": "North America/USA - Missouri - Warrensburg",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-94.22999999999999, 37.72], [-93.39, 37.72], [-93.39, 39.04], [-94.22999999999999, 39.04], [-94.22999999999999, 37.72]
+        ]
+    ]
+}

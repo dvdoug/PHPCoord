@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6261",
+    "title": "North America/USA - Missouri - Kennett",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-90.47999999999999, 35.89], [-89.43, 35.89], [-89.43, 36.74], [-90.47999999999999, 36.74], [-90.47999999999999, 35.89]
+        ]
+    ]
+}

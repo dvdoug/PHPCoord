@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6281",
+    "title": "North America/USA - Missouri - Lebanon",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-93.74, 37.309999999999995], [-92.14, 37.309999999999995], [-92.14, 38.01], [-93.74, 38.01], [-93.74, 37.309999999999995]
+        ]
+    ]
+}

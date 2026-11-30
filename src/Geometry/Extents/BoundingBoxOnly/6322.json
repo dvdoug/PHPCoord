@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6322",
+    "title": "North America/USA - Nebraska - York",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-98.39, 39.9], [-97.26, 39.9], [-97.26, 41.5], [-98.39, 41.5], [-98.39, 39.9]
+        ]
+    ]
+}

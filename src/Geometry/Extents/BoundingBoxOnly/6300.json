@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6300",
+    "title": "North America/USA - Nebraska - Harrison",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-104.16, 41.9], [-103.30000000000001, 41.9], [-103.30000000000001, 43.11], [-104.16, 43.11], [-104.16, 41.9]
+        ]
+    ]
+}

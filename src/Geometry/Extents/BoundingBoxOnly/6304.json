@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6304",
+    "title": "North America/USA - Nebraska - Ainsworth",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-100.3, 41.98], [-99.13000000000001, 41.98], [-99.13000000000001, 43.1], [-100.3, 43.1], [-100.3, 41.98]
+        ]
+    ]
+}
