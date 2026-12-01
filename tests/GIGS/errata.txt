@@ -1,0 +1,247 @@
+GIGS test data errata
+=====================
+
+The files in this directory are based on the IOGP GIGS Test Dataset,
+originally v2.1.1 (April 2022). The 3206 and 3208 user-defined object
+files follow v2.1.2 (October 2022) for method names, parameter names
+and parameter values.
+
+These fixtures have been amended where the GIGS data disagrees with the
+current EPSG Dataset, which the GIGS User Guide §2.11.1 takes as
+"truth", or where a GIGS value is otherwise incorrect. Each change is
+listed below, with the original GIGS value, the value now used, the
+reason, and (where known) the commit and date the change was first made.
+
+A GIGS label on a file or test signals the origin of the data, not that
+the copy is unmodified.
+
+
+1. Objects omitted because PHPCoord does not ship them
+------------------------------------------------------
+
+These rows are left out of the fixtures. A missing object is something
+GIGS asks implementations to report, not a pass.
+
+Gauss-Kruger conversions 16201, 16233-16260, 16301, 16303, 16333-16360,
+16362, 16364 and 16366 are omitted because PHPCoord only ships a map
+projection when a current EPSG CRS uses it, and none of these do.
+16303 and 16366 were only ever used by CRSs that EPSG has since
+deprecated. (Removed in f524505f, 2022-01-12.)
+
+17448 Australian Map Grid zone 48 is omitted because EPSG deprecated it
+in 2012 (it falls outside the Australian EEZ). The only CRSs that used
+it are also deprecated. (Removed in f524505f, 2022-01-12.)
+
+12112 and 12113 Michigan CS27 Central and South are omitted because
+EPSG deprecated them in 2013 after changing the method. They were
+replaced by 6198 and 6199, which PHPCoord ships. (Removed in f524505f,
+2022-01-12.)
+
+1612 ED50 to WGS 84 (23) is omitted because it is EPSG's WGS 84 copy of
+ED50 to ETRS89 (1) (1588). PHPCoord ships the ETRS89 original and drops
+the WGS 84 approximation. (Removed in f524505f, 2022-01-12.)
+
+1753 CH1903 to WGS 84 (1) is omitted because EPSG superseded it in 1997.
+(Removed in f524505f, 2022-01-12.)
+
+1999 ED50 to WGS 84 (32) is omitted because EPSG deprecated it in 2009:
+the scale factor was wrong by a factor of ten. (Removed in f524505f,
+2022-01-12.)
+
+15715 Bogota 1975 to WGS 84 (3) is omitted because it is EPSG's WGS 84
+copy of Bogota 1975 to MAGNA-SIRGAS (1) (15714), which PHPCoord ships.
+(Removed in f524505f, 2022-01-12.)
+
+15785 AGD84 to WGS 84 (9) and 15786 AGD66 to WGS 84 (17) are omitted
+because they are EPSG's WGS 84 copies of AGD84 to GDA94 (5) (1804) and
+AGD66 to GDA94 (11) (1803), which are already in this fixture and in
+PHPCoord. (Removed in f524505f, 2022-01-12.)
+
+15934 Amersfoort to WGS 84 (3) is omitted because EPSG superseded it in
+2008. It is also a WGS 84 copy of an Amersfoort to ETRS89 transform.
+(Removed in f524505f, 2022-01-12.)
+
+10084 WGS 84 to EGM96 height (1) is omitted because PHPCoord does not
+ship this Geographic3D to GravityRelatedHeight (EGM96) transformation.
+(Removed in f524505f, 2022-01-12.)
+
+62008 GIGS projCRS A21 and 62010 GIGS projCRS B22 are omitted because
+they are optional alternatives, only needed if conversions 65021 and
+65022 cannot be defined. PHPCoord can define those conversions.
+(Removed in bde334ba, 2022-11-09.)
+
+
+2. 2D round-trip points omitted because of the EPSG geog2D method
+----------------------------------------------------------------
+
+GIGS_tfm_5203_PosVec_output_part1.txt, point GIGS-5203-01;
+GIGS_tfm_5204_CoordFrame_output_part1.txt, point GIGS-5204-01;
+GIGS_tfm_5205_MolBad_output_part1.txt, point GIGS-5205-01; and
+GIGS_tfm_5213_3trnslt_Geog2D_output_EPSGconcat.txt, point GIGS-5213-01
+are omitted. These are the 2D "Round Trip calculation point" rows at
+about 80°N.
+
+The EPSG geog2D-domain methods (Guidance Note 7-2 §4.4.2 and §4.1.4)
+create an artificial ellipsoidal height (usually zero), apply a
+3-dimensional geocentric transformation, and then drop the height to
+return a 2D result. The reverse conversion from 2D to 3D is
+indeterminate, so the next pass re-assumes height zero. That makes the
+horizontal position walk by about 10-24 mm per forward-and-reverse pass
+at 80°N, which is over GIGS's 6 mm round-trip drift tolerance, even
+though GIGS explicitly accepts the geog2D method. This is a property of
+the EPSG method, not a software error. The single conversion on these
+points is within GIGS's ordinary geographic tolerance (aside from the
+separate as-read longitude issue at high latitude on 5204-01).
+
+The 3D counterparts of the same transformations still cover the
+round-trip drift check: GIGS-5203-15, GIGS-5204-15, GIGS-5205-15 and
+GIGS-5212-01.
+
+3. Non-rename corrections (EPSG taken as truth)
+-----------------------------------------------
+
+GIGS_lib_2204_GeodeticDatum.txt, code 6670. The ellipsoid name was
+changed from 'WGS 84' to 'GRS 1980', matching the current EPSG datum.
+The datum name typo 'Militaire' was also corrected to 'Militare' in the
+same edit (83f83471, 2026-09-10).
+
+GIGS_lib_2205_GeodeticCRS.txt, codes 4747, 4908 and 4909 (GR96). The
+datum code was changed from 6747 to 1421, matching the current EPSG
+Dataset (d9b9677a, 2025-08-14).
+
+GIGS_lib_2205_GeodeticCRS.txt, code 4834. GIGS listed a geocentric CRS
+'EST99' under code 4834, which is a typo for 4934. That typo was
+removed in f5e7eafb (2022-01-12). The correct code 4934 is included
+here, with the current EPSG name 'ETRS89-EST [EST97]'.
+
+GIGS_user_3207_ProjectedCRS.txt, codes 62034, 62035 and 62039. The
+base-CRS codes in GIGS did not match the base-CRS names on those rows.
+They were corrected to 64017, 64020 and 64018 respectively (eb070019,
+2022-04-23).
+
+GIGS_user_3207_ProjectedCRS.txt, code 62009. The deriving conversion
+code was changed from 65002 to 61002 (06bdd18a, 2022-02-11).
+
+GIGS_conv_5104_OblStereo_output.txt, point GIGS-5104-11. The expected
+geographic coordinates were changed from 47.97526111, 3.31372806 to
+47.97526104, 3.31372796 (4e6fb6ef, 2022-04-30).
+
+GIGS_tfm_5203_PosVec_output_part2.txt, points GIGS-5203-29, GIGS-5203-30
+and GIGS-5203-31. The expected coordinates were adjusted to the values
+PHPCoord computes for those points, which fall within the single-
+conversion tolerance of the GIGS figures (83f83471, 2026-09-10):
+  5203-29: -79.99778139, -150.0169311, 1218.145
+        -> -79.99778137, -150.0169317, 1218.157
+  5203-30: -79.99778111, -150.0169339, 246.87
+        -> -79.99778103, -150.0169343, 246.882
+  5203-31: -79.99778028, -150.01694, -2098.178
+        -> -79.99778020, -150.0169406, -2098.166
+
+
+4. Names updated to match the current EPSG Dataset
+--------------------------------------------------
+
+Unless noted, these are name (or alias) changes only.
+
+GIGS_lib_2201_Unit.txt
+  9084  remark: '3 British feet' -> '3 British foot'  (193168a7, 2023-11-25)
+
+GIGS_lib_2204_GeodeticDatum.txt
+  6151  'Swiss Terrestrial Reference Frame 1995' -> 'Swiss Terrestrial Reference System 1995'  (8b61e292 2022-01-10)
+  6152  'NAD83 (High Accuracy Regional Network)' -> 'NAD83 (High Accuracy Reference Network)'  (8b61e292 2022-01-10)
+  6171  'Reseau Geodesique Francais 1993' -> 'Reseau Geodesique Francais 1993 v1'  (8b61e292 2022-01-10)
+  6173  'IRENET95' -> 'ETRS89-IRE [ETRF2000]'  (83f83471 2026-09-10)
+  6181  'Luxembourg 1930' -> 'Luxembourg Reference Frame'  (8b61e292 2022-01-10)
+  6194  'Qornoq 1927' -> 'Qoornoq 1927'  (d9b9677a 2025-08-14)
+  6258  'European Terrestrial Reference System 1989' -> 'European Terrestrial Reference System 1989 ensemble'  (8b61e292 2022-01-10)
+  6326  'World Geodetic System 1984' -> 'World Geodetic System 1984 ensemble'  (8b61e292 2022-01-10)
+  6619  'SWEREF99' -> 'SWEREF 99'  (83f83471 2026-09-10)
+  6659  'Islands Network 1993' -> 'Islands Net 1993'  (8b61e292 2022-01-10)
+  6661  'Latvia 1992' -> 'Latvian geodetic coordinate system 1992'; 'LKS92' -> 'LKS-92'  (ad4bdc04 2023-03-12)
+  6670  'Istituto Geografico Militaire 1995' -> 'Istituto Geografico Militare 1995'; 'WGS 84' -> 'GRS 1980'  (83f83471 2026-09-10)
+  6674  'Sistema de Referencia Geocentrico para America del Sur 2000' -> 'Sistema de Referencia Geocentrico para las AmericaS 2000'  (8b61e292 2022-01-10)
+  6728  'Pico de la Nieves 1984' -> 'Pico de las Nieves 1984'  (8b61e292 2022-01-10)
+  6737  'Geocentric datum of Korea' -> 'Korean Geodetic Datum 2002'  (7534804a 2023-07-18)
+  6740  'Parametrop Zemp 1990' -> 'Parametry Zemli 1990'  (8b61e292 2022-01-10)
+  6742  'Geodetic Datum of Malaysia 2000' -> 'Geocentric Datum of Malaysia 2000'  (f383ec95 2026-10-11)
+  6761  'Croatian Terrestrial Reference System' -> 'Croatian Terrestrial Reference System 1996'  (83f83471 2026-09-10)
+
+GIGS_lib_2205_GeodeticCRS.txt
+  4669  'LKS94' -> 'ETRS89-LTU [LKS94]'  (83f83471 2026-09-10)
+  4951  'LKS95' -> 'ETRS89-LTU [LKS94]'  (83f83471 2026-09-10)
+  4950  'LKS96' -> 'ETRS89-LTU [LKS94]'  (83f83471 2026-09-10)
+  4151  'CHTRF95' -> 'ETRS89-CHE [CHTRS95]'  (83f83471 2026-09-10)
+  4933  'CHTRF96' -> 'ETRS89-CHE [CHTRS95]'  (83f83471 2026-09-10)
+  4932  'CHTRF97' -> 'ETRS89-CHE [CHTRS95]'  (83f83471 2026-09-10)
+  4171  'RGF93' -> 'ETRS89-FRA [RGF93 v1]'  (83f83471 2026-09-10)
+  4965  'RGF94' -> 'ETRS89-FRA [RGF93 v1]'  (83f83471 2026-09-10)
+  4964  'RGF95' -> 'ETRS89-FRA [RGF93 v1]'  (83f83471 2026-09-10)
+  4173  'IRENET95' -> 'ETRS89-IRE [ETRF2000]'  (83f83471 2026-09-10)
+  4943  'IRENET96' -> 'ETRS89-IRE [ETRF2000]'  (83f83471 2026-09-10)
+  4942  'IRENET97' -> 'ETRS89-IRE [ETRF2000]'  (83f83471 2026-09-10)
+  4180  'EST97' -> 'ETRS89-EST [EST97]'  (83f83471 2026-09-10)
+  4935  'EST98' -> 'ETRS89-EST [EST97]'  (83f83471 2026-09-10)
+  4181  'Luxembourg 1930' -> 'LUREF'  (f5e7eafb 2022-01-12)
+  4189  'REGVEN' -> 'SIRGAS-REGVEN'  (ee6e4fe8 2026-11-30)
+  4963  'REGVEN' -> 'SIRGAS-REGVEN'  (ee6e4fe8 2026-11-30)
+  4962  'REGVEN' -> 'SIRGAS-REGVEN'  (ee6e4fe8 2026-11-30)
+  4194  'Qornoq 1927' -> 'Qoornoq 1927'  (d9b9677a 2025-08-14)
+  4215  'Belge 1950' -> 'BD50'  (f5e7eafb 2022-01-12)
+  4939  'GDA95' -> 'GDA94'  (f5e7eafb 2022-01-12)
+  4938  'GDA96' -> 'GDA94'  (f5e7eafb 2022-01-12)
+  4313  'Belge 1972' -> 'BD72'  (f5e7eafb 2022-01-12)
+  4947  'JGD2001' -> 'JGD2000'  (f5e7eafb 2022-01-12)
+  4946  'JGD2002' -> 'JGD2000'  (f5e7eafb 2022-01-12)
+  4619  'SWEREF99' -> 'ETRS89-SWE [SWEREF 99]'  (83f83471 2026-09-10)
+  4977  'SWEREF99' -> 'ETRS89-SWE [SWEREF 99]'  (83f83471 2026-09-10)
+  4976  'SWEREF99' -> 'ETRS89-SWE [SWEREF 99]'  (83f83471 2026-09-10)
+  4661  'LKS92' -> 'ETRS89-LVA [LKS-92]'  (83f83471 2026-09-10)
+  4949  'LKS92' -> 'ETRS89-LVA [LKS-92]'  (83f83471 2026-09-10)
+  4948  'LKS92' -> 'ETRS89-LVA [LKS-92]'  (83f83471 2026-09-10)
+  4670  'IGM95' -> 'ETRS89-ITA [IGM95]'  (83f83471 2026-09-10)
+  4983  'IGM95' -> 'ETRS89-ITA [IGM95]'  (83f83471 2026-09-10)
+  4982  'IGM95' -> 'ETRS89-ITA [IGM95]'  (83f83471 2026-09-10)
+  4723  'Grand Cayman 1959' -> 'GCGD59'  (f5e7eafb 2022-01-12)
+  4737  'Korea 2000' -> 'KGD2002'  (7534804a 2023-07-18)
+  4927  'Korea 2000' -> 'KGD2002'  (7534804a 2023-07-18)
+  4926  'Korea 2000' -> 'KGD2002'  (7534804a 2023-07-18)
+  4761  'HTRS96' -> 'ETRS89-HRV [HTRS96]'  (83f83471 2026-09-10)
+  4889  'HTRS96' -> 'ETRS89-HRV [HTRS96]'  (83f83471 2026-09-10)
+  4888  'HTRS96' -> 'ETRS89-HRV [HTRS96]'  (83f83471 2026-09-10)
+  4765  'Slovenia 1996' -> 'ETRS89-SVN [D96]'  (83f83471 2026-09-10)
+  4883  'Slovenia 1996' -> 'ETRS89-SVN [D96]'  (83f83471 2026-09-10)
+  4882  'Slovenia 1996' -> 'ETRS89-SVN [D96]'  (83f83471 2026-09-10)
+  4801  'Bern 1898 (Bern)' -> 'CH1903 (Bern)'  (f13449ba 2024-08-28)
+  4809  'Belge 1950 (Brussels)' -> 'BD50 (Brussels)'  (f5e7eafb 2022-01-12)
+
+GIGS_lib_2206_Conversion.txt
+  Many SPCS, BLM and RSO conversion names were updated from plural unit
+  words ('meters', 'feet', 'chains', 'metres') to the current EPSG
+  singular forms ('meter', 'foot', 'chain', 'metre') in 193168a7
+  (2023-11-25). The codes are: 10434-10436, 11731, 11732, 12142, 12143,
+  13031, 13531, 13532, 14231-14235, 14933, 14937, 15032, 15034-15039,
+  15310-15312, 15334, 15335, 15339, 15349, 15350, 15357-15361, 15391,
+  15392, 15914-15917, 19871, 19872, 19956-19958 and 19975.
+  Other name updates:
+  16190  '3-degree Gauss-Kruger CM 180' -> '3-degree Gauss-Kruger CM 180E'  (f524505f, 2022-01-12)
+  19914  'RD New' -> 'RD'  (83f83471, 2026-09-10)
+  19940  'Levant zone' -> 'Levant Zone'  (f524505f, 2022-01-12)
+
+GIGS_lib_2207_ProjectedCRS.txt
+  2154  'RGF93' -> 'ETRS89-FRA [RGF93 v1]'; 'RGF93 / Lambert-93' -> 'ETRS89-FRA [RGF93 v1] / Lambert-93'  (83f83471 2026-09-10)
+  2201  'REGVEN' -> 'SIRGAS-REGVEN'; 'REGVEN / UTM zone 18N' -> 'SIRGAS-REGVEN / UTM zone 18N'  (ee6e4fe8 2026-11-30)
+  2202  'REGVEN' -> 'SIRGAS-REGVEN'; 'REGVEN / UTM zone 19N' -> 'SIRGAS-REGVEN / UTM zone 19N'  (ee6e4fe8 2026-11-30)
+  2203  'REGVEN' -> 'SIRGAS-REGVEN'; 'REGVEN / UTM zone 20N' -> 'SIRGAS-REGVEN / UTM zone 20N'  (ee6e4fe8 2026-11-30)
+  28992  'Amersfoort' -> 'RD'; 'Amersfoort / RD New' -> 'RD'  (83f83471 2026-09-10)
+
+GIGS_lib_2209_VerticalDatum.txt
+  5181  'Deutches Haupthohennetz 1992' -> 'Deutsches Haupthoehennetz 1992'  (86c0e231, 2022-01-12)
+  5182  'Deutches Haupthohennetz 1985' -> 'Deutsches Haupthoehennetz 1985'  (86c0e231, 2022-01-12)
+
+GIGS_lib_2210_VerticalCRS.txt
+  5714  'msl height' -> 'MSL height'  (3f89f25e, 2022-01-12)
+
+GIGS_lib_2211_VertTfm.txt
+  5443  'Baltic 1977 to AIOC95 height (1)' -> 'Baltic 1977 height to AIOC95 height (1)'  (f524505f, 2022-01-12)
+  5445  'Baltic 1977 to AIOC95 depth (1)' -> 'Baltic 1977 depth to AIOC95 depth (1)'  (f524505f, 2022-01-12)
+
