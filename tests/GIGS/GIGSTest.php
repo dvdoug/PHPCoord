@@ -1648,7 +1648,7 @@ class GIGSTest extends TestCase
     }
 
     /**
-     * Measure round-trip drift from the first calculated value (GIGS User Guide §2.6).
+     * Measure round-trip drift from the first calculated value (GIGS User Guide §2.10).
      */
     private function assertRoundTripDrift(GeographicPoint $first, GeographicPoint $later, float $geographicTolerance, ?float $heightTolerance): void
     {
