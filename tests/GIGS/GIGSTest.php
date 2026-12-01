@@ -44,13 +44,18 @@ use PHPUnit\Framework\Attributes\Group;
 use PHPUnit\Framework\TestCase;
 use SplFileObject;
 
+use function abs;
 use function array_filter;
+use function array_keys;
 use function array_flip;
 use function array_map;
 use function class_exists;
+use function cos;
+use function deg2rad;
 use function explode;
 use function in_array;
 use function lcfirst;
+use function max;
 use function min;
 use function preg_match;
 use function str_contains;
@@ -574,7 +579,7 @@ class GIGSTest extends TestCase
             $gigsParams = CoordinateOperations::getParamData('urn:ogc:def:coordinateOperation:GIGS::' . $gigsCode);
 
             $this->assertEquals($originalOperation['method'], $gigsOperation['method']);
-            $this->assertEquals($originalParams, $gigsParams);
+            $this->assertSameOperationParams($originalParams, $gigsParams);
         } else {
             $this->expectNotToPerformAssertions();
         }
@@ -689,10 +694,10 @@ class GIGSTest extends TestCase
         }
 
         $method = match ($methodName) {
-            'Geocentric translations' => CoordinateOperationMethods::EPSG_GEOCENTRIC_TRANSLATIONS_GEOG2D_DOMAIN,
-            'Position Vector 7-param. transformation' => CoordinateOperationMethods::EPSG_POSITION_VECTOR_TRANSFORMATION_GEOG2D_DOMAIN,
-            'Coordinate Frame rotation' => CoordinateOperationMethods::EPSG_COORDINATE_FRAME_ROTATION_GEOG2D_DOMAIN,
-            'Molodensky-Badekas 10-parameter transformation' => CoordinateOperationMethods::EPSG_MOLODENSKY_BADEKAS_CF_GEOG2D_DOMAIN,
+            'Geocentric translations', 'Geocentric translations (geog2D domain)' => CoordinateOperationMethods::EPSG_GEOCENTRIC_TRANSLATIONS_GEOG2D_DOMAIN,
+            'Position Vector 7-param. transformation', 'Position Vector transformation (geog2D domain)' => CoordinateOperationMethods::EPSG_POSITION_VECTOR_TRANSFORMATION_GEOG2D_DOMAIN,
+            'Coordinate Frame rotation', 'Coordinate Frame rotation (geog2D domain)' => CoordinateOperationMethods::EPSG_COORDINATE_FRAME_ROTATION_GEOG2D_DOMAIN,
+            'Molodensky-Badekas 10-parameter transformation', 'Molodensky-Badekas (CF geog2D domain)' => CoordinateOperationMethods::EPSG_MOLODENSKY_BADEKAS_CF_GEOG2D_DOMAIN,
             'Longitude rotation' => CoordinateOperationMethods::EPSG_LONGITUDE_ROTATION,
             'NTv2' => CoordinateOperationMethods::EPSG_NTV2,
             'NADCON' => CoordinateOperationMethods::EPSG_NADCON5_2D,
@@ -709,7 +714,7 @@ class GIGSTest extends TestCase
                 $originalOperation = CoordinateOperations::getOperationData('urn:ogc:def:coordinateOperation:EPSG::' . $epsgOperationCode);
                 $originalParams = CoordinateOperations::getParamData('urn:ogc:def:coordinateOperation:EPSG::' . $epsgOperationCode);
                 $this->assertEquals($originalOperation['method'], $gigsOperation['method']);
-                $this->assertEquals($originalParams, $gigsParams);
+                $this->assertSameOperationParams($originalParams, $gigsParams);
             } catch (UnknownCoordinateOperationException) {
                 $this->expectNotToPerformAssertions(); // some EPSG operations are excluded
             }
@@ -817,7 +822,7 @@ class GIGSTest extends TestCase
             $gigsParams = CoordinateOperations::getParamData('urn:ogc:def:coordinateOperation:GIGS::' . $gigsCode);
 
             $this->assertEquals($originalOperation['method'], $gigsOperation['method']);
-            $this->assertEquals($originalParams, $gigsParams);
+            $this->assertSameOperationParams($originalParams, $gigsParams);
         } else {
             $this->expectNotToPerformAssertions();
         }
@@ -884,12 +889,12 @@ class GIGSTest extends TestCase
             if ($roundTripPoint) {
                 $convertedGeographicPoint = $convertedProjectedPoint->convert($geographicCRS);
                 $this->assertEqualsWithDelta($geographicPoint->getLatitude()->getValue(), $convertedGeographicPoint->getLatitude()->getValue(), $roundTripGeographicTolerance);
-                $this->assertEqualsWithDelta($geographicPoint->getLongitude()->getValue(), $convertedGeographicPoint->getLongitude()->getValue(), $roundTripGeographicTolerance);
+                $this->assertEqualsWithDelta($geographicPoint->getLongitude()->getValue(), $convertedGeographicPoint->getLongitude()->getValue(), $this->longitudeTolerance($roundTripGeographicTolerance, $geographicPoint->getLatitude()->getValue()));
             }
         } else {
             $convertedGeographicPoint = $projectedPoint->convert($geographicCRS);
             $this->assertEqualsWithDelta($geographicPoint->getLatitude()->getValue(), $convertedGeographicPoint->getLatitude()->getValue(), $geographicTolerance);
-            $this->assertEqualsWithDelta($geographicPoint->getLongitude()->getValue(), $convertedGeographicPoint->getLongitude()->getValue(), $geographicTolerance);
+            $this->assertEqualsWithDelta($geographicPoint->getLongitude()->getValue(), $convertedGeographicPoint->getLongitude()->getValue(), $this->longitudeTolerance($geographicTolerance, $geographicPoint->getLatitude()->getValue()));
 
             if ($roundTripPoint) {
                 $convertedProjectedPoint = $convertedGeographicPoint->convert($projectedCRS);
@@ -1279,7 +1284,7 @@ class GIGSTest extends TestCase
         if (!$inReverse) {
             $convertedGeographicPoint = $geocentricPoint->geographicGeocentric($geographicCRS);
             $this->assertEqualsWithDelta($geographicPoint->getLatitude()->getValue(), $convertedGeographicPoint->getLatitude()->getValue(), $geographicTolerance);
-            $this->assertEqualsWithDelta($geographicPoint->getLongitude()->getValue(), $convertedGeographicPoint->getLongitude()->getValue(), $geographicTolerance);
+            $this->assertEqualsWithDelta($geographicPoint->getLongitude()->getValue(), $convertedGeographicPoint->getLongitude()->getValue(), $this->longitudeTolerance($geographicTolerance, $geographicPoint->getLatitude()->getValue()));
             $this->assertEqualsWithDelta($geographicPoint->getHeight()->getValue(), $convertedGeographicPoint->getHeight()->getValue(), $cartesianTolerance);
 
             if ($roundTripPoint) {
@@ -1297,7 +1302,7 @@ class GIGSTest extends TestCase
             if ($roundTripPoint) {
                 $convertedGeographicPoint = $convertedGeocentricPoint->geographicGeocentric($geographicCRS);
                 $this->assertEqualsWithDelta($geographicPoint->getLatitude()->getValue(), $convertedGeographicPoint->getLatitude()->getValue(), $roundTripGeographicTolerance);
-                $this->assertEqualsWithDelta($geographicPoint->getLongitude()->getValue(), $convertedGeographicPoint->getLongitude()->getValue(), $roundTripGeographicTolerance);
+                $this->assertEqualsWithDelta($geographicPoint->getLongitude()->getValue(), $convertedGeographicPoint->getLongitude()->getValue(), $this->longitudeTolerance($roundTripGeographicTolerance, $geographicPoint->getLatitude()->getValue()));
                 $this->assertEqualsWithDelta($geographicPoint->getHeight()->getValue(), $convertedGeographicPoint->getHeight()->getValue(), $roundTripCartesianTolerance);
             }
         }
@@ -1351,38 +1356,48 @@ class GIGSTest extends TestCase
         if (!$inReverse) {
             $convertedGeographicPoint2 = $geographicPoint1->performOperation($operation, $geographicCRS2, false, new Metre(0));
             $this->assertEqualsWithDelta($geographicPoint2->getLatitude()->getValue(), $convertedGeographicPoint2->getLatitude()->getValue(), $geographicTolerance);
-            $this->assertEqualsWithDelta($geographicPoint2->getLongitude()->getValue(), $convertedGeographicPoint2->getLongitude()->getValue(), $geographicTolerance);
+            $this->assertEqualsWithDelta($geographicPoint2->getLongitude()->getValue(), $convertedGeographicPoint2->getLongitude()->getValue(), $this->longitudeTolerance($geographicTolerance, $geographicPoint2->getLatitude()->getValue()));
             if ($height1) {
                 $this->assertEqualsWithDelta($geographicPoint2->getHeight()->getValue(), $convertedGeographicPoint2->getHeight()->getValue(), $cartesianTolerance);
             }
 
             if ($roundTripPoint) {
-                $originalConvertedGeographicPoint2 = $convertedGeographicPoint2;
-                for ($i = 0; $i < 500; ++$i) {
-                    $convertedGeographicPoint1 = $convertedGeographicPoint2->performOperation($operation, $geographicCRS1, true, new Metre(0));
-                    $convertedGeographicPoint2 = $geographicPoint1->performOperation($operation, $geographicCRS2, false, new Metre(0));
+                $firstForward = $convertedGeographicPoint2;
+                $firstReverse = null;
+                $currentForward = $firstForward;
+                $currentReverse = null;
+                for ($i = 0; $i < 1000; ++$i) {
+                    $currentReverse = $currentForward->performOperation($operation, $geographicCRS1, true, new Metre(0));
+                    if ($firstReverse === null) {
+                        $firstReverse = $currentReverse;
+                    }
+                    $currentForward = $currentReverse->performOperation($operation, $geographicCRS2, false, new Metre(0));
                 }
-                $this->assertEqualsWithDelta($originalConvertedGeographicPoint2->getLatitude()->getValue(), $convertedGeographicPoint2->getLatitude()->getValue(), $roundTripGeographicTolerance);
-                $this->assertEqualsWithDelta($originalConvertedGeographicPoint2->getLongitude()->getValue(), $convertedGeographicPoint2->getLongitude()->getValue(), $roundTripGeographicTolerance);
-                if ($height1) {
-                    $this->assertEqualsWithDelta($geographicPoint1->getHeight()->getValue(), $convertedGeographicPoint1->getHeight()->getValue(), $roundTripCartesianTolerance);
-                }
+                $this->assertRoundTripDrift($firstForward, $currentForward, $roundTripGeographicTolerance, $height1 ? $roundTripCartesianTolerance : null);
+                $this->assertRoundTripDrift($firstReverse, $currentReverse, $roundTripGeographicTolerance, $height1 ? $roundTripCartesianTolerance : null);
             }
         } else {
             $convertedGeographicPoint1 = $geographicPoint2->performOperation($operation, $geographicCRS1, true, new Metre(0));
             $this->assertEqualsWithDelta($geographicPoint1->getLatitude()->getValue(), $convertedGeographicPoint1->getLatitude()->getValue(), $geographicTolerance);
-            $this->assertEqualsWithDelta($geographicPoint1->getLongitude()->getValue(), $convertedGeographicPoint1->getLongitude()->getValue(), $geographicTolerance);
+            $this->assertEqualsWithDelta($geographicPoint1->getLongitude()->getValue(), $convertedGeographicPoint1->getLongitude()->getValue(), $this->longitudeTolerance($geographicTolerance, $geographicPoint1->getLatitude()->getValue()));
             if ($height1) {
                 $this->assertEqualsWithDelta($geographicPoint1->getHeight()->getValue(), $convertedGeographicPoint1->getHeight()->getValue(), $cartesianTolerance);
             }
 
             if ($roundTripPoint) {
-                $convertedGeographicPoint2 = $convertedGeographicPoint1->performOperation($operation, $geographicCRS2, false, new Metre(0));
-                $this->assertEqualsWithDelta($geographicPoint2->getLatitude()->getValue(), $convertedGeographicPoint2->getLatitude()->getValue(), $roundTripGeographicTolerance);
-                $this->assertEqualsWithDelta($geographicPoint2->getLongitude()->getValue(), $convertedGeographicPoint2->getLongitude()->getValue(), $roundTripGeographicTolerance);
-                if ($height1) {
-                    $this->assertEqualsWithDelta($geographicPoint2->getHeight()->getValue(), $convertedGeographicPoint2->getHeight()->getValue(), $cartesianTolerance);
+                $firstReverse = $convertedGeographicPoint1;
+                $firstForward = null;
+                $currentReverse = $firstReverse;
+                $currentForward = null;
+                for ($i = 0; $i < 1000; ++$i) {
+                    $currentForward = $currentReverse->performOperation($operation, $geographicCRS2, false, new Metre(0));
+                    if ($firstForward === null) {
+                        $firstForward = $currentForward;
+                    }
+                    $currentReverse = $currentForward->performOperation($operation, $geographicCRS1, true, new Metre(0));
                 }
+                $this->assertRoundTripDrift($firstReverse, $currentReverse, $roundTripGeographicTolerance, $height1 ? $roundTripCartesianTolerance : null);
+                $this->assertRoundTripDrift($firstForward, $currentForward, $roundTripGeographicTolerance, $height1 ? $roundTripCartesianTolerance : null);
             }
         }
     }
@@ -1584,6 +1599,78 @@ class GIGSTest extends TestCase
             $string = 'offsetsFile';
         }
 
-        return $string;
+        $aliases = [
+            'azimuthOfInitialLine' => 'azimuthAtProjectionCentre',
+            'scaleFactorOnInitialLine' => 'scaleFactorAtProjectionCentre',
+        ];
+
+        return $aliases[$string] ?? $string;
+    }
+
+    /**
+     * Compare operation parameters by value after converting to a common unit, rather than by string or object identity.
+     *
+     * @param array<string, mixed> $expected
+     * @param array<string, mixed> $actual
+     */
+    private function assertSameOperationParams(array $expected, array $actual): void
+    {
+        $this->assertSame(array_keys($expected), array_keys($actual));
+
+        foreach ($expected as $name => $expectedParam) {
+            $actualParam = $actual[$name];
+
+            if ($expectedParam instanceof Angle && $actualParam instanceof Angle) {
+                $this->assertEqualsWithDelta(
+                    $expectedParam->asDegrees()->getValue(),
+                    $actualParam->asDegrees()->getValue(),
+                    1e-8,
+                    $name
+                );
+            } elseif ($expectedParam instanceof Length && $actualParam instanceof Length) {
+                $this->assertEqualsWithDelta(
+                    $expectedParam->asMetres()->getValue(),
+                    $actualParam->asMetres()->getValue(),
+                    1e-4,
+                    $name
+                );
+            } elseif ($expectedParam instanceof Scale && $actualParam instanceof Scale) {
+                $this->assertEqualsWithDelta(
+                    $expectedParam->asUnity()->getValue(),
+                    $actualParam->asUnity()->getValue(),
+                    1e-12,
+                    $name
+                );
+            } else {
+                $this->assertEquals($expectedParam, $actualParam, $name);
+            }
+        }
+    }
+
+    /**
+     * Measure round-trip drift from the first calculated value (GIGS User Guide §2.6).
+     */
+    private function assertRoundTripDrift(GeographicPoint $first, GeographicPoint $later, float $geographicTolerance, ?float $heightTolerance): void
+    {
+        $this->assertEqualsWithDelta($first->getLatitude()->getValue(), $later->getLatitude()->getValue(), $geographicTolerance);
+        $this->assertEqualsWithDelta($first->getLongitude()->getValue(), $later->getLongitude()->getValue(), $this->longitudeTolerance($geographicTolerance, $first->getLatitude()->getValue()));
+        if ($heightTolerance !== null) {
+            $this->assertEqualsWithDelta($first->getHeight()->getValue(), $later->getHeight()->getValue(), $heightTolerance);
+        }
+    }
+
+    /**
+     * A degree of longitude shrinks by cos(latitude). GIGS states each
+     * geographic tolerance as a metric/degree equivalence pair (for example
+     * 0.03 m or 0.0000003°), which only holds at the equator. The as-read
+     * degree tolerance is therefore scaled so that it represents the same
+     * ground distance at the point's latitude. Near the poles, |cos(lat)|
+     * is clamped so the divisor cannot reach zero.
+     */
+    private function longitudeTolerance(float $tolerance, float $latitude): float
+    {
+        $cosLatitude = abs(cos(deg2rad($latitude)));
+
+        return $tolerance / max($cosLatitude, 1e-6);
     }
 }
