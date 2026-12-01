@@ -103,6 +103,7 @@
 4179	Geographic 2D	Pulkovo 1942(58)	Pulkovo 1942(56)	6179	Europe - onshore - eastern - S-42(58)
 4180	Geographic 2D	ETRS89-EST [EST97]		6180	Estonia
 4935	Geographic 3D	ETRS89-EST [EST97]		6180	Estonia
+4934	Geocentric	ETRS89-EST [EST97]		6180	Estonia
 4181	Geographic 2D	LUREF	LUREF	6181	Luxembourg
 4182	Geographic 2D	Azores Occidental 1939		6182	Portugal - Azores W - onshore
 4183	Geographic 2D	Azores Central 1948	Graciosa	6183	Portugal - Azores C - onshore
