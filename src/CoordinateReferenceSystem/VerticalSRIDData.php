@@ -676,7 +676,7 @@ trait VerticalSRIDData
             'coordinate_system' => 'urn:ogc:def:cs:EPSG::6499',
             'datum' => 'urn:ogc:def:datum:EPSG::5149',
             'extent' => ['urn:ogc:def:area:EPSG::3390'],
-            'extent_name' => 'Asia - Middle East -SE Iraq and SW Iran',
+            'extent_name' => 'Asia - Middle East - SE Iraq and SW Iran',
             'help' => 'Replaced by Bandar Abbas (CRS code 5752) in Iran and Fao 1979 (code 3886) in Iraq. At time of record creation NIOC data in Ahwaz area of Iran and some irrigation project data in Iraq still usually referenced to Fao. Usage in Iraqi oil industry uncertain.',
         ],
         'urn:ogc:def:crs:EPSG::5752' => [

@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+### Changed
+- Updates to data for Liechtenstein, Switzerland and UK
 
 ## [5.13.0] - 2026-11-30
 ### Added
