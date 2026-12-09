@@ -34052,6 +34052,30 @@ class CoordinateOperations
             'extent' => ['urn:ogc:def:area:EPSG::1210'],
             'extent_name' => 'Singapore',
         ],
+        'urn:ogc:def:coordinateOperation:EPSG::26013' => [
+            'name' => 'ETRF2014 to ETRS89-CHE [CHTRS95] (1)',
+            'method' => 'urn:ogc:def:method:EPSG::1053',
+            'extent' => ['urn:ogc:def:area:EPSG::1286'],
+            'extent_name' => 'Europe - Liechtenstein and Switzerland',
+        ],
+        'urn:ogc:def:coordinateOperation:EPSG::26014' => [
+            'name' => 'ETRF2020 to ETRS89-CHE [CHTRS95] (1)',
+            'method' => 'urn:ogc:def:method:EPSG::1053',
+            'extent' => ['urn:ogc:def:area:EPSG::1286'],
+            'extent_name' => 'Europe - Liechtenstein and Switzerland',
+        ],
+        'urn:ogc:def:coordinateOperation:EPSG::26015' => [
+            'name' => 'ITRF2014 to ETRS89-CHE [CHTRS95] (1)',
+            'method' => 'urn:ogc:def:method:EPSG::1053',
+            'extent' => ['urn:ogc:def:area:EPSG::1286'],
+            'extent_name' => 'Europe - Liechtenstein and Switzerland',
+        ],
+        'urn:ogc:def:coordinateOperation:EPSG::26016' => [
+            'name' => 'ITRF2020 to ETRS89-CHE [CHTRS95] (1)',
+            'method' => 'urn:ogc:def:method:EPSG::1053',
+            'extent' => ['urn:ogc:def:area:EPSG::1286'],
+            'extent_name' => 'Europe - Liechtenstein and Switzerland',
+        ],
         'urn:ogc:def:coordinateOperation:EPSG::32768' => [
             'name' => 'WGS 84 to WGS 84 (G2296) (geocen)',
             'method' => 'urn:ogc:def:method:EPSG::32768',

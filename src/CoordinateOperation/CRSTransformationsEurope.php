@@ -390,6 +390,13 @@ class CRSTransformationsEurope
             'accuracy' => 1.0,
         ],
         [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::26014',
+            'name' => 'ETRF2020 to ETRS89-CHE [CHTRS95] (1)',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::10569',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::4932',
+            'accuracy' => 0.01,
+        ],
+        [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::10625',
             'name' => 'ECML14-TM',
             'source_crs' => 'urn:ogc:def:crs:EPSG::10623',
@@ -6844,6 +6851,13 @@ class CRSTransformationsEurope
             'accuracy' => 0.1,
         ],
         [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::26015',
+            'name' => 'ITRF2014 to ETRS89-CHE [CHTRS95] (1)',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::7789',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::4932',
+            'accuracy' => 0.01,
+        ],
+        [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::8366',
             'name' => 'ITRF2014 to ETRF2014 (1)',
             'source_crs' => 'urn:ogc:def:crs:EPSG::7789',
@@ -7059,6 +7073,13 @@ class CRSTransformationsEurope
             'source_crs' => 'urn:ogc:def:crs:EPSG::8401',
             'target_crs' => 'urn:ogc:def:crs:EPSG::10805',
             'accuracy' => 0.003,
+        ],
+        [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::26013',
+            'name' => 'ETRF2014 to ETRS89-CHE [CHTRS95] (1)',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::8401',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::4932',
+            'accuracy' => 0.01,
         ],
         [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::10888',
@@ -7696,6 +7717,13 @@ class CRSTransformationsEurope
             'source_crs' => 'urn:ogc:def:crs:EPSG::9988',
             'target_crs' => 'urn:ogc:def:crs:EPSG::4882',
             'accuracy' => 0.1,
+        ],
+        [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::26016',
+            'name' => 'ITRF2020 to ETRS89-CHE [CHTRS95] (1)',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::9988',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::4932',
+            'accuracy' => 0.01,
         ],
         [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::11221',

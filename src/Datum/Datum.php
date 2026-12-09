@@ -8402,8 +8402,8 @@ class Datum
      * Extent: Liechtenstein; Switzerland
      * ETRS89 (ETRF93) at epoch 1993.0.
      * First realized through CHTRF95 and subsequently CHTRF98, with an aim to re-measure every 6 years. CHTRF98,
-     * CHTRF2004, CHTRF2010 and CHTRF2016 are all within 2cm of CHTRF95 and used for scientific applications, but for
-     * most practical purposes differences are considered insignificant.
+     * CHTRF2004, CHTRF2010, CHTRF2016 and CHTRF2022 are all within 2cm of CHTRF95 and used for scientific
+     * applications, but for most practical purposes differences are considered insignificant.
      */
     public const EPSG_SWISS_TERRESTRIAL_REFERENCE_SYSTEM_1995 = 'urn:ogc:def:datum:EPSG::6151';
 
@@ -15502,7 +15502,7 @@ Orthometric heights.',
             'conventional_rs' => null,
             'frame_reference_epoch' => null,
             'anchor_epoch' => null,
-            'extent_name' => 'Asia - Middle East -SE Iraq and SW Iran',
+            'extent_name' => 'Asia - Middle East - SE Iraq and SW Iran',
             'ensemble_accuracy' => null,
             'help' => 'Established by Hunting Surveys for IPC. In Iran replaced by Bandar Abbas (code 5150). At time of record creation NIOC data in Ahwaz area still usually referenced to Fao. In Iraq replaced by Fao 1979 (code 1028).',
         ],
@@ -17214,7 +17214,7 @@ Replaces Cape datum (code 6222).',
             'extent_name' => 'Europe - Liechtenstein and Switzerland',
             'ensemble_accuracy' => null,
             'help' => 'ETRS89 (ETRF93) at epoch 1993.0.
-First realized through CHTRF95 and subsequently CHTRF98, with an aim to re-measure every 6 years. CHTRF98, CHTRF2004, CHTRF2010 and CHTRF2016 are all within 2cm of CHTRF95 and used for scientific applications, but for most practical purposes differences are considered insignificant.',
+First realized through CHTRF95 and subsequently CHTRF98, with an aim to re-measure every 6 years. CHTRF98, CHTRF2004, CHTRF2010, CHTRF2016 and CHTRF2022 are all within 2cm of CHTRF95 and used for scientific applications, but for most practical purposes differences are considered insignificant.',
         ],
         'urn:ogc:def:datum:EPSG::6152' => [
             'name' => 'NAD83 (High Accuracy Reference Network)',

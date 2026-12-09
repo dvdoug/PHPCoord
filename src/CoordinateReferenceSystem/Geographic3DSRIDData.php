@@ -381,7 +381,7 @@ trait Geographic3DSRIDData
             'scope' => [
                 1027,
             ],
-            'help' => 'First realized through CHTRF95 and subsequently CHTRF98, with an aim to re-measure every 6 years. CHTRF98, CHTRF2004, CHTRF2010 and CHTRF2016 are all within 2cm of CHTRF95 and used for scientific applications, but for most practical purposes differences are considered insignificant. For CRS used for topographic and cadastral purposes see CH1903+ (CRS code 4150).',
+            'help' => 'First realized through CHTRF95 and subsequently CHTRF98, with an aim to re-measure every 6 years. CHTRF98, CHTRF2004, CHTRF2010, CHTRF2016 and CHTRF2022 are all within 2cm of CHTRF95 and used for scientific applications, but for most practical purposes differences are considered insignificant. For CRS used for topographic and cadastral purposes see CH1903+ (CRS code 4150).',
         ],
         'urn:ogc:def:crs:EPSG::4935' => [
             'name' => 'ETRS89-EST [EST97]',
