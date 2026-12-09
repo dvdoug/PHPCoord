@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+
+## [5.13.1] - 2026-12-09
 ### Changed
 - Updates to data for Liechtenstein, Switzerland and UK
 
@@ -402,7 +404,8 @@ Initial release of this fork (based off of v2.3 of original)
  - Eastings and northings are rounded to 1m, and lat/long to 5dp (approx 1m) to avoid any misconceptions that precision is the same thing as accuracy.
  - When calculating surface distances, a more accurate mean radius is now used rather than that derived from historical definitions of a nautical mile
 
-[Unreleased]: https://github.com/dvdoug/PHPCoord/compare/v5.13.0..master
+[Unreleased]: https://github.com/dvdoug/PHPCoord/compare/v5.13.1..master
+[5.13.1]: https://github.com/dvdoug/PHPCoord/compare/v5.13.0..v5.13.1
 [5.13.0]: https://github.com/dvdoug/PHPCoord/compare/v5.12.0..v5.13.0
 
 [5.12.0]: https://github.com/dvdoug/PHPCoord/compare/v5.11.1..v5.12.0
