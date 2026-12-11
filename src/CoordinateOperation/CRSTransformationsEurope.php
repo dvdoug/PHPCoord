@@ -7720,7 +7720,7 @@ class CRSTransformationsEurope
         ],
         [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::26016',
-            'name' => 'ITRF2020 to ETRS89-CHE [CHTRS95] (1)',
+            'name' => 'ITRF2020 to ETRS89-CHE [CHTRS95] (2)',
             'source_crs' => 'urn:ogc:def:crs:EPSG::9988',
             'target_crs' => 'urn:ogc:def:crs:EPSG::4932',
             'accuracy' => 0.01,

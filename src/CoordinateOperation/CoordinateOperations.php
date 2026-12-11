@@ -34071,7 +34071,7 @@ class CoordinateOperations
             'extent_name' => 'Europe - Liechtenstein and Switzerland',
         ],
         'urn:ogc:def:coordinateOperation:EPSG::26016' => [
-            'name' => 'ITRF2020 to ETRS89-CHE [CHTRS95] (1)',
+            'name' => 'ITRF2020 to ETRS89-CHE [CHTRS95] (2)',
             'method' => 'urn:ogc:def:method:EPSG::1053',
             'extent' => ['urn:ogc:def:area:EPSG::1286'],
             'extent_name' => 'Europe - Liechtenstein and Switzerland',
