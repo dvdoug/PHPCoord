@@ -3606,7 +3606,7 @@ to ITRF2020 (Geocentric)
     :header: "EPSG", "PHPCoord"
     :widths: 40, 60
 
-    "| Name: ITRF2020 to ETRS89-CHE [CHTRS95] (1)
+    "| Name: ITRF2020 to ETRS89-CHE [CHTRS95] (2)
     | Code: ``urn:ogc:def:coordinateOperation:EPSG::26016``
     | Extent: Europe - Liechtenstein and Switzerland",".. code-block:: php
 
@@ -11640,7 +11640,7 @@ to ETRS89-CHE [CHTRS95] (Geocentric)
     :header: "EPSG", "PHPCoord"
     :widths: 40, 60
 
-    "| Name: ITRF2020 to ETRS89-CHE [CHTRS95] (1)
+    "| Name: ITRF2020 to ETRS89-CHE [CHTRS95] (2)
     | Code: ``urn:ogc:def:coordinateOperation:EPSG::26016``
     | Extent: Europe - Liechtenstein and Switzerland",".. code-block:: php
 
