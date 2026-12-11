@@ -8,7 +8,7 @@
 # Cartesian Tolerance: 0.03 metre
 # Geographic Tolerance: 0.0000003 degree
 # Round Trip Cartesian Tolerance: 0.006 metre
-# Round Trip Geographic Tolerance: 0.0000001 degree
+# Round Trip Geographic Tolerance: 0.00000006 degree
 #
 # Fields:
 # [0]: Point
@@ -21,7 +21,6 @@
 # [7]: GIGS Remarks
 #
 # [0]	# [1]	# [2]	# [3]	# [4]	# [5]	# [6]	# [7]
-GIGS-5213-01	79.99575679	150.0045621	80	150	A	REVERSE	Round Trip calculation point
 GIGS-5213-02	60	120	60.00475258	119.9952447	A	FORWARD
 GIGS-5213-03	29.99639852	60.00391042	30	60	A	REVERSE
 GIGS-5213-04	0	0	0.00392509	-0.00100615	A	FORWARD

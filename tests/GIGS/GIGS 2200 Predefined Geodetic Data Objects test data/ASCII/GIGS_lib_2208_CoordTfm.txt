@@ -20,6 +20,7 @@
 1243	NAD27 to NAD83 (2)		NGS-Usa AK	NADCON	USA - Alaska including EEZ
 1311	ED50 to WGS 84 (18)	ED50 to WGS 84 (Common Offshore)	UKOOA-CO	Position Vector 7-param. transformation	Europe - common offshore
 1313	NAD27 to NAD83 (4)	NAD27 to NAD83(Original) [CAv1]	GC-Can NT2	NTv2	Canada
+1327	Camacupa 1948 to WGS 84 (10)	Camacupa to WGS 84 (10)	ELF-Ago N	Geocentric translations	Angola - offshore blocks 2 3 17-18 and 31-33
 1613	ED50 to WGS 84 (24)		EPSG-Nor S62 2001	Position Vector 7-param. transformation	Norway - North Sea - offshore south of 62°N
 1693	NAD27 to WGS 84 (33)		EPSG-Can	NTv2	Canada	EPSG copy of 1313
 1763	NTF (Paris) to NTF (1)		IGN-Fra	Longitude rotation	France - onshore - mainland and Corsica	Uses unusual unit (grad) as rotation unit

@@ -9,7 +9,7 @@
 # Cartesian Tolerance: 0.03 metre
 # Geographic Tolerance: 0.0000003 degree
 # Round Trip Cartesian Tolerance: 0.006 metre
-# Round Trip Geographic Tolerance: 0.0000006 degree
+# Round Trip Geographic Tolerance: 0.00000006 degree
 #
 # Fields:
 # [0]: Point
