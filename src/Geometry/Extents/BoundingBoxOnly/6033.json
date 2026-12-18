@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6033",
+    "title": "North America/USA - Alaska - Ruby",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-168.32, 63.17], [-152.9, 63.17], [-152.9, 65.53999999999999], [-168.32, 65.53999999999999], [-168.32, 63.17]
+        ]
+    ]
+}

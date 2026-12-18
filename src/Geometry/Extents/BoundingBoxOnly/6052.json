@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6052",
+    "title": "North America/USA - Alaska - Heiden",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-160.01, 55.41], [-152.89000000000001, 55.41], [-152.89000000000001, 59.75], [-160.01, 59.75], [-160.01, 55.41]
+        ]
+    ]
+}

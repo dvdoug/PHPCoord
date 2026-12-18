@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6184",
+    "title": "North America/USA - Colorado - Washington",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-103.80999999999999, 39.46], [-102.67, 39.46], [-102.67, 40.54], [-103.80999999999999, 40.54], [-103.80999999999999, 39.46]
+        ]
+    ]
+}

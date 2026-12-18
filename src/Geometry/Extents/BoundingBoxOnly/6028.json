@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6028",
+    "title": "North America/USA - Alaska - Lower Yukon",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-166.39, 60.71], [-152.9, 60.71], [-152.9, 63.42], [-166.39, 63.42], [-166.39, 60.71]
+        ]
+    ]
+}

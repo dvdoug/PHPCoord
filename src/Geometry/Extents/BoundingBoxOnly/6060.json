@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6060",
+    "title": "North America/USA - Alaska - North Brooks Range",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-161.31, 68.09], [-149.3, 68.09], [-149.3, 69.35], [-161.31, 69.35], [-161.31, 68.09]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6051",
+    "title": "North America/USA - Alaska - Glenn Highway-Richardson Highway",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-147.35, 60.96], [-144.84, 60.96], [-144.84, 63.35], [-147.35, 63.35], [-147.35, 60.96]
+        ]
+    ]
+}

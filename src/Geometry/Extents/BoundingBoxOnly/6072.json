@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6072",
+    "title": "North America/USA - Alaska - Valdez-Cordova",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-147.63, 59.61], [-140.9, 59.61], [-140.9, 61.75], [-147.63, 61.75], [-147.63, 59.61]
+        ]
+    ]
+}

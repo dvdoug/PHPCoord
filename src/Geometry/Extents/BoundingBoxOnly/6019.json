@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6019",
+    "title": "North America/USA - Alaska - Kenai",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-154.85, 58.55], [-148.46, 58.55], [-148.46, 61.53], [-154.85, 61.53], [-154.85, 58.55]
+        ]
+    ]
+}

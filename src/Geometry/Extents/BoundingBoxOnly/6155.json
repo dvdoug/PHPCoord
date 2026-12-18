@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6155",
+    "title": "North America/USA - Colorado - Yampa",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-109.16, 39.54], [-107.21000000000001, 39.54], [-107.21000000000001, 41.11], [-109.16, 41.11], [-109.16, 39.54]
+        ]
+    ]
+}

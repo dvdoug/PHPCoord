@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6062",
+    "title": "North America/USA - Alaska - Nushagak",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-160.2, 58.23], [-153.09, 58.23], [-153.09, 62.7], [-160.2, 62.7], [-160.2, 58.23]
+        ]
+    ]
+}

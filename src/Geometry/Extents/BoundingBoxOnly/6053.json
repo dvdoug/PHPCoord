@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6053",
+    "title": "North America/USA - Alaska - Huslia-Hughes",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-157.1, 64.79], [-151, 64.79], [-151, 66.8], [-157.1, 66.8], [-157.1, 64.79]
+        ]
+    ]
+}

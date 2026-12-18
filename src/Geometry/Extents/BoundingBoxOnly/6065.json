@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6065",
+    "title": "North America/USA - Alaska - Seward-Whittier",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-150.95, 59.12], [-147.14000000000001, 59.12], [-147.14000000000001, 61.75], [-150.95, 61.75], [-150.95, 59.12]
+        ]
+    ]
+}

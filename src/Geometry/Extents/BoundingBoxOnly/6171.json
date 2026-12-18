@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6171",
+    "title": "North America/USA - Colorado - Rocky Mountain",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-106.03, 39.46], [-104.84, 39.46], [-104.84, 41.1], [-106.03, 41.1], [-106.03, 39.46]
+        ]
+    ]
+}

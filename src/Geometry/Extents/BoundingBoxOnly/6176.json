@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6176",
+    "title": "North America/USA - Colorado - Sangre De Cristo",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-105.61, 36.89], [-103.30000000000001, 36.89], [-103.30000000000001, 38.120000000000005], [-105.61, 38.120000000000005], [-105.61, 36.89]
+        ]
+    ]
+}

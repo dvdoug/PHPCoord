@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6017",
+    "title": "North America/USA - Alaska - Gulf of Alaska-Prince William Sound",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-149.04999999999998, 58.69], [-137.39000000000001, 58.69], [-137.39000000000001, 61.53], [-149.04999999999998, 61.53], [-149.04999999999998, 58.69]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6055",
+    "title": "North America/USA - Alaska - King Salmon-Pedro Bay",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-158.85999999999999, 57.15], [-152.29, 57.15], [-152.29, 61], [-158.85999999999999, 61], [-158.85999999999999, 57.15]
+        ]
+    ]
+}

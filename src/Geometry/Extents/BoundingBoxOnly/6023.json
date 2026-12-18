@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6023",
+    "title": "North America/USA - Alaska - Unalaska-Adak",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-179.34, 51.07], [-165.82, 51.07], [-165.82, 54.17], [-179.34, 54.17], [-179.34, 51.07]
+        ]
+    ]
+}

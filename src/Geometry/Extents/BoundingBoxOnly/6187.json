@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6187",
+    "title": "North America/USA - Colorado - Kit Carson",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-103.28, 38.51], [-101.94000000000001, 38.51], [-101.94000000000001, 39.68], [-103.28, 39.68], [-103.28, 38.51]
+        ]
+    ]
+}

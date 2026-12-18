@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6068",
+    "title": "North America/USA - Alaska - Tanana-Circle",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-156.1, 64.72], [-140.9, 64.72], [-140.9, 66.55999999999999], [-156.1, 66.55999999999999], [-156.1, 64.72]
+        ]
+    ]
+}

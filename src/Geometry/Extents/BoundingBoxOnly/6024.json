@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6024",
+    "title": "North America/USA - Alaska - Attu-Amchitka",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [172.24, 51.19], [179.96, 51.19], [179.96, 53.17], [172.24, 53.17], [172.24, 51.19]
+        ]
+    ]
+}

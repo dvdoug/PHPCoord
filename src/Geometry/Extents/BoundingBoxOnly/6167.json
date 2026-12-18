@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6167",
+    "title": "North America/USA - Colorado - Dillon",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-106.55, 39.25], [-105.67, 39.25], [-105.67, 40.03], [-106.55, 40.03], [-106.55, 39.25]
+        ]
+    ]
+}

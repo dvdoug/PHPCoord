@@ -1013,6 +1013,13 @@ class CRSTransformationsOceania
             'accuracy' => 0,
         ],
         [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::26018',
+            'name' => 'Australia Telstra LCC',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::4283',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::26019',
+            'accuracy' => 0,
+        ],
+        [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::17348',
             'name' => 'Map Grid of Australia zone 48',
             'source_crs' => 'urn:ogc:def:crs:EPSG::4283',

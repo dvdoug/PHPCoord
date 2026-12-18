@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6050",
+    "title": "North America/USA - Alaska - Fairbanks-Ruby",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-156.1, 63.69], [-143.8, 63.69], [-143.8, 65.69999999999999], [-156.1, 65.69999999999999], [-156.1, 63.69]
+        ]
+    ]
+}

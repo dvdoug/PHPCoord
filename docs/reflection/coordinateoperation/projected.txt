@@ -18480,6 +18480,32 @@ to GDA94 (Geographic2D)
 
     "
 
+GDA94 / Australia Telstra LCC
+-----------------------------
+``Projected::fromSRID(Projected::EPSG_GDA94_AUSTRALIA_TELSTRA_LCC)``
+
+to GDA94 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: Australia Telstra LCC
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::26018``
+    | Extent: Australia - onshore",".. code-block:: php
+
+        $point->lambertConicConformal2SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_GDA94),
+            latitudeOfFalseOrigin: new Degree(-27),
+            longitudeOfFalseOrigin: new Degree(134),
+            latitudeOf1stStandardParallel: new Degree(-15),
+            latitudeOf2ndStandardParallel: new Degree(-39),
+            eastingAtFalseOrigin: new Metre(5000000),
+            northingAtFalseOrigin: new Metre(5000000)
+        )
+
+    "
+
 GDA94 / Australian Albers
 -------------------------
 ``Projected::fromSRID(Projected::EPSG_GDA94_AUSTRALIAN_ALBERS)``
@@ -92505,6 +92531,3132 @@ to NATRF2022e2020 (Geographic2D)
 
     "
 
+NATRF2022e2020 / Alaska Aleutians East
+--------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ALEUTIANS_EAST)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Aleutians East zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11655``
+    | Extent: USA - Alaska - Aleutians East",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(54.85),
+            longitudeOfProjectionCentre: new Degree(-162.5),
+            azimuthAtProjectionCentre: new Degree(56),
+            angleFromRectifiedToSkewGrid: new Degree(56),
+            scaleFactorAtProjectionCentre: new Unity(0.999985),
+            eastingAtProjectionCentre: new Metre(1409700),
+            northingAtProjectionCentre: new Metre(876300)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Aleutians East (ft)
+-------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ALEUTIANS_EAST_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Aleutians East zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11656``
+    | Extent: USA - Alaska - Aleutians East",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(54.85),
+            longitudeOfProjectionCentre: new Degree(-162.5),
+            azimuthAtProjectionCentre: new Degree(56),
+            angleFromRectifiedToSkewGrid: new Degree(56),
+            scaleFactorAtProjectionCentre: new Unity(0.999985),
+            eastingAtProjectionCentre: new Foot(4625000),
+            northingAtProjectionCentre: new Foot(2875000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Ambler
+------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_AMBLER)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Ambler zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11687``
+    | Extent: USA - Alaska - Ambler",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(66.85),
+            longitudeOfProjectionCentre: new Degree(-155.8),
+            azimuthAtProjectionCentre: new Degree(-83),
+            angleFromRectifiedToSkewGrid: new Degree(-83),
+            scaleFactorAtProjectionCentre: new Unity(1.000019),
+            eastingAtProjectionCentre: new Metre(838200),
+            northingAtProjectionCentre: new Metre(152400)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Ambler (ft)
+-----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_AMBLER_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Ambler zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11688``
+    | Extent: USA - Alaska - Ambler",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(66.85),
+            longitudeOfProjectionCentre: new Degree(-155.8),
+            azimuthAtProjectionCentre: new Degree(-83),
+            angleFromRectifiedToSkewGrid: new Degree(-83),
+            scaleFactorAtProjectionCentre: new Unity(1.000019),
+            eastingAtProjectionCentre: new Foot(2750000),
+            northingAtProjectionCentre: new Foot(500000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Anaktuvuk
+---------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ANAKTUVUK)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Anaktuvuk zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11689``
+    | Extent: USA - Alaska - Anaktuvuk",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(67.85),
+            longitudeOfProjectionCentre: new Degree(-155.45),
+            azimuthAtProjectionCentre: new Degree(-79),
+            angleFromRectifiedToSkewGrid: new Degree(-79),
+            scaleFactorAtProjectionCentre: new Unity(1.000058),
+            eastingAtProjectionCentre: new Metre(838200),
+            northingAtProjectionCentre: new Metre(114300)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Anaktuvuk (ft)
+--------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ANAKTUVUK_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Anaktuvuk zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11690``
+    | Extent: USA - Alaska - Anaktuvuk",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(67.85),
+            longitudeOfProjectionCentre: new Degree(-155.45),
+            azimuthAtProjectionCentre: new Degree(-79),
+            angleFromRectifiedToSkewGrid: new Degree(-79),
+            scaleFactorAtProjectionCentre: new Unity(1.000058),
+            eastingAtProjectionCentre: new Foot(2750000),
+            northingAtProjectionCentre: new Foot(375000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Anchorage
+---------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ANCHORAGE)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Anchorage zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11647``
+    | Extent: USA - Alaska - Anchorage",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(53.5),
+            longitudeOfNaturalOrigin: new Degree(-149.5),
+            scaleFactorAtNaturalOrigin: new Unity(1.000008),
+            falseEasting: new Metre(952500),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Anchorage (ft)
+--------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ANCHORAGE_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Anchorage zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11648``
+    | Extent: USA - Alaska - Anchorage",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(53.5),
+            longitudeOfNaturalOrigin: new Degree(-149.5),
+            scaleFactorAtNaturalOrigin: new Unity(1.000008),
+            falseEasting: new Foot(3125000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Anchorage-Homer
+---------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ANCHORAGE_HOMER)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Anchorage-Homer zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11691``
+    | Extent: USA - Alaska - Anchorage-Homer",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(60.55),
+            longitudeOfProjectionCentre: new Degree(-150.75),
+            azimuthAtProjectionCentre: new Degree(25),
+            angleFromRectifiedToSkewGrid: new Degree(25),
+            scaleFactorAtProjectionCentre: new Unity(1),
+            eastingAtProjectionCentre: new Metre(762000),
+            northingAtProjectionCentre: new Metre(266700)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Anchorage-Homer (ft)
+--------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ANCHORAGE_HOMER_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Anchorage-Homer zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11692``
+    | Extent: USA - Alaska - Anchorage-Homer",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(60.55),
+            longitudeOfProjectionCentre: new Degree(-150.75),
+            azimuthAtProjectionCentre: new Degree(25),
+            angleFromRectifiedToSkewGrid: new Degree(25),
+            scaleFactorAtProjectionCentre: new Unity(1),
+            eastingAtProjectionCentre: new Foot(2500000),
+            northingAtProjectionCentre: new Foot(875000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Attu-Amchitka
+-------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ATTU_AMCHITKA)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Attu-Amchitka zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11659``
+    | Extent: USA - Alaska - Attu-Amchitka",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(52.35),
+            longitudeOfProjectionCentre: new Degree(176),
+            azimuthAtProjectionCentre: new Degree(-74),
+            angleFromRectifiedToSkewGrid: new Degree(-74),
+            scaleFactorAtProjectionCentre: new Unity(1.000005),
+            eastingAtProjectionCentre: new Metre(1295400),
+            northingAtProjectionCentre: new Metre(914400)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Attu-Amchitka (ft)
+------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ATTU_AMCHITKA_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Attu-Amchitka zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11660``
+    | Extent: USA - Alaska - Attu-Amchitka",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(52.35),
+            longitudeOfProjectionCentre: new Degree(176),
+            azimuthAtProjectionCentre: new Degree(-74),
+            angleFromRectifiedToSkewGrid: new Degree(-74),
+            scaleFactorAtProjectionCentre: new Unity(1.000005),
+            eastingAtProjectionCentre: new Foot(4250000),
+            northingAtProjectionCentre: new Foot(3000000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Barrow
+------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_BARROW)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Barrow zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11693``
+    | Extent: USA - Alaska - Barrow",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(70.85),
+            longitudeOfNaturalOrigin: new Degree(-154),
+            scaleFactorAtNaturalOrigin: new Unity(0.999982),
+            falseEasting: new Metre(914400),
+            falseNorthing: new Metre(114300)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Barrow (ft)
+-----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_BARROW_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Barrow zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11694``
+    | Extent: USA - Alaska - Barrow",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(70.85),
+            longitudeOfNaturalOrigin: new Degree(-154),
+            scaleFactorAtNaturalOrigin: new Unity(0.999982),
+            falseEasting: new Foot(3000000),
+            falseNorthing: new Foot(375000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Bremner
+-------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_BREMNER)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Bremner zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11695``
+    | Extent: USA - Alaska - Bremner",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(61.45),
+            longitudeOfProjectionCentre: new Degree(-143.2),
+            azimuthAtProjectionCentre: new Degree(56),
+            angleFromRectifiedToSkewGrid: new Degree(56),
+            scaleFactorAtProjectionCentre: new Unity(1.000019),
+            eastingAtProjectionCentre: new Metre(762000),
+            northingAtProjectionCentre: new Metre(152400)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Bremner (ft)
+------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_BREMNER_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Bremner zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11696``
+    | Extent: USA - Alaska - Bremner",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(61.45),
+            longitudeOfProjectionCentre: new Degree(-143.2),
+            azimuthAtProjectionCentre: new Degree(56),
+            angleFromRectifiedToSkewGrid: new Degree(56),
+            scaleFactorAtProjectionCentre: new Unity(1.000019),
+            eastingAtProjectionCentre: new Foot(2500000),
+            northingAtProjectionCentre: new Foot(500000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Chandalar-Arctic Village
+------------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHANDALAR_ARCTIC_VILLAGE)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Chandalar-Arctic Village zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11697``
+    | Extent: USA - Alaska - Chandalar-Arctic Village",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(67.85),
+            longitudeOfProjectionCentre: new Degree(-145.35),
+            azimuthAtProjectionCentre: new Degree(77),
+            angleFromRectifiedToSkewGrid: new Degree(77),
+            scaleFactorAtProjectionCentre: new Unity(1.000088),
+            eastingAtProjectionCentre: new Metre(800100),
+            northingAtProjectionCentre: new Metre(190500)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Chandalar-Arctic Village (ft)
+-----------------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHANDALAR_ARCTIC_VILLAGE_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Chandalar-Arctic Village zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11698``
+    | Extent: USA - Alaska - Chandalar-Arctic Village",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(67.85),
+            longitudeOfProjectionCentre: new Degree(-145.35),
+            azimuthAtProjectionCentre: new Degree(77),
+            angleFromRectifiedToSkewGrid: new Degree(77),
+            scaleFactorAtProjectionCentre: new Unity(1.000088),
+            eastingAtProjectionCentre: new Foot(2625000),
+            northingAtProjectionCentre: new Foot(625000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Chicken-Eagle
+-------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHICKEN_EAGLE)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Chicken-Eagle zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11699``
+    | Extent: USA - Alaska - Chicken-Eagle",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(64.8),
+            longitudeOfProjectionCentre: new Degree(-142.55),
+            azimuthAtProjectionCentre: new Degree(41),
+            angleFromRectifiedToSkewGrid: new Degree(41),
+            scaleFactorAtProjectionCentre: new Unity(1.000029),
+            eastingAtProjectionCentre: new Metre(685800),
+            northingAtProjectionCentre: new Metre(190500)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Chicken-Eagle (ft)
+------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHICKEN_EAGLE_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Chicken-Eagle zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11700``
+    | Extent: USA - Alaska - Chicken-Eagle",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(64.8),
+            longitudeOfProjectionCentre: new Degree(-142.55),
+            azimuthAtProjectionCentre: new Degree(41),
+            angleFromRectifiedToSkewGrid: new Degree(41),
+            scaleFactorAtProjectionCentre: new Unity(1.000029),
+            eastingAtProjectionCentre: new Foot(2250000),
+            northingAtProjectionCentre: new Foot(625000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Chisana
+-------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHISANA)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Chisana zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11705``
+    | Extent: USA - Alaska - Chisana",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(62.8),
+            longitudeOfProjectionCentre: new Degree(-142.85),
+            azimuthAtProjectionCentre: new Degree(-65),
+            angleFromRectifiedToSkewGrid: new Degree(-65),
+            scaleFactorAtProjectionCentre: new Unity(1.000106),
+            eastingAtProjectionCentre: new Metre(647700),
+            northingAtProjectionCentre: new Metre(266700)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Chisana (ft)
+------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHISANA_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Chisana zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11706``
+    | Extent: USA - Alaska - Chisana",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(62.8),
+            longitudeOfProjectionCentre: new Degree(-142.85),
+            azimuthAtProjectionCentre: new Degree(-65),
+            angleFromRectifiedToSkewGrid: new Degree(-65),
+            scaleFactorAtProjectionCentre: new Unity(1.000106),
+            eastingAtProjectionCentre: new Foot(2125000),
+            northingAtProjectionCentre: new Foot(875000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Chitina-McCarthy
+----------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHITINA_MCCARTHY)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Chitina-McCarthy zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11707``
+    | Extent: USA - Alaska - Chitina-McCarthy",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(61.9),
+            longitudeOfProjectionCentre: new Degree(-142.95),
+            azimuthAtProjectionCentre: new Degree(61),
+            angleFromRectifiedToSkewGrid: new Degree(61),
+            scaleFactorAtProjectionCentre: new Unity(1.000053),
+            eastingAtProjectionCentre: new Metre(762000),
+            northingAtProjectionCentre: new Metre(190500)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Chitina-McCarthy (ft)
+---------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHITINA_MCCARTHY_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Chitina-McCarthy zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11708``
+    | Extent: USA - Alaska - Chitina-McCarthy",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(61.9),
+            longitudeOfProjectionCentre: new Degree(-142.95),
+            azimuthAtProjectionCentre: new Degree(61),
+            angleFromRectifiedToSkewGrid: new Degree(61),
+            scaleFactorAtProjectionCentre: new Unity(1.000053),
+            eastingAtProjectionCentre: new Foot(2500000),
+            northingAtProjectionCentre: new Foot(625000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Dalton Highway North
+--------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DALTON_HIGHWAY_NORTH)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Dalton Highway North zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11709``
+    | Extent: USA - Alaska - Dalton Highway North",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(70.05),
+            longitudeOfProjectionCentre: new Degree(-148.9),
+            azimuthAtProjectionCentre: new Degree(-22),
+            angleFromRectifiedToSkewGrid: new Degree(-22),
+            scaleFactorAtProjectionCentre: new Unity(1.000049),
+            eastingAtProjectionCentre: new Metre(685800),
+            northingAtProjectionCentre: new Metre(304800)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Dalton Highway North (ft)
+-------------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DALTON_HIGHWAY_NORTH_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Dalton Highway North zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11710``
+    | Extent: USA - Alaska - Dalton Highway North",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(70.05),
+            longitudeOfProjectionCentre: new Degree(-148.9),
+            azimuthAtProjectionCentre: new Degree(-22),
+            angleFromRectifiedToSkewGrid: new Degree(-22),
+            scaleFactorAtProjectionCentre: new Unity(1.000049),
+            eastingAtProjectionCentre: new Foot(2250000),
+            northingAtProjectionCentre: new Foot(1000000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Dalton Highway South
+--------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DALTON_HIGHWAY_SOUTH)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Dalton Highway South zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11711``
+    | Extent: USA - Alaska - Dalton Highway South",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(66.5),
+            longitudeOfProjectionCentre: new Degree(-150.1),
+            azimuthAtProjectionCentre: new Degree(-19),
+            angleFromRectifiedToSkewGrid: new Degree(-19),
+            scaleFactorAtProjectionCentre: new Unity(1.000046),
+            eastingAtProjectionCentre: new Metre(685800),
+            northingAtProjectionCentre: new Metre(152400)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Dalton Highway South (ft)
+-------------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DALTON_HIGHWAY_SOUTH_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Dalton Highway South zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11712``
+    | Extent: USA - Alaska - Dalton Highway South",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(66.5),
+            longitudeOfProjectionCentre: new Degree(-150.1),
+            azimuthAtProjectionCentre: new Degree(-19),
+            angleFromRectifiedToSkewGrid: new Degree(-19),
+            scaleFactorAtProjectionCentre: new Unity(1.000046),
+            eastingAtProjectionCentre: new Foot(2250000),
+            northingAtProjectionCentre: new Foot(500000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Denali
+------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DENALI)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Denali zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11671``
+    | Extent: USA - Alaska - Denali",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(64),
+            longitudeOfProjectionCentre: new Degree(-150),
+            azimuthAtProjectionCentre: new Degree(77),
+            angleFromRectifiedToSkewGrid: new Degree(77),
+            scaleFactorAtProjectionCentre: new Unity(1.00006),
+            eastingAtProjectionCentre: new Metre(1181100),
+            northingAtProjectionCentre: new Metre(914400)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Denali (ft)
+-----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DENALI_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Denali zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11672``
+    | Extent: USA - Alaska - Denali",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(64),
+            longitudeOfProjectionCentre: new Degree(-150),
+            azimuthAtProjectionCentre: new Degree(77),
+            angleFromRectifiedToSkewGrid: new Degree(77),
+            scaleFactorAtProjectionCentre: new Unity(1.00006),
+            eastingAtProjectionCentre: new Foot(3875000),
+            northingAtProjectionCentre: new Foot(3000000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Denali Highway
+--------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DENALI_HIGHWAY)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Denali Highway zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11713``
+    | Extent: USA - Alaska - Denali Highway",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(63.7),
+            longitudeOfNaturalOrigin: new Degree(-146.15),
+            scaleFactorAtNaturalOrigin: new Unity(1.000094),
+            falseEasting: new Metre(762000),
+            falseNorthing: new Metre(190500)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Denali Highway (ft)
+-------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DENALI_HIGHWAY_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Denali Highway zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11714``
+    | Extent: USA - Alaska - Denali Highway",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(63.7),
+            longitudeOfNaturalOrigin: new Degree(-146.15),
+            scaleFactorAtNaturalOrigin: new Unity(1.000094),
+            falseEasting: new Foot(2500000),
+            falseNorthing: new Foot(625000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Fairbanks
+---------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_FAIRBANKS)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Fairbanks zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11675``
+    | Extent: USA - Alaska - Fairbanks",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(65.15),
+            longitudeOfNaturalOrigin: new Degree(-147),
+            scaleFactorAtNaturalOrigin: new Unity(1.00001),
+            falseEasting: new Metre(1333500),
+            falseNorthing: new Metre(876300)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Fairbanks (ft)
+--------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_FAIRBANKS_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Fairbanks zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11676``
+    | Extent: USA - Alaska - Fairbanks",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(65.15),
+            longitudeOfNaturalOrigin: new Degree(-147),
+            scaleFactorAtNaturalOrigin: new Unity(1.00001),
+            falseEasting: new Foot(4375000),
+            falseNorthing: new Foot(2875000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Fairbanks-Ruby
+--------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_FAIRBANKS_RUBY)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Fairbanks-Ruby zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11715``
+    | Extent: USA - Alaska - Fairbanks-Ruby",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(64.65),
+            longitudeOfNaturalOrigin: new Degree(-147.75),
+            scaleFactorAtNaturalOrigin: new Unity(1.000022),
+            falseEasting: new Metre(1066800),
+            falseNorthing: new Metre(152400)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Fairbanks-Ruby (ft)
+-------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_FAIRBANKS_RUBY_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Fairbanks-Ruby zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11716``
+    | Extent: USA - Alaska - Fairbanks-Ruby",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(64.65),
+            longitudeOfNaturalOrigin: new Degree(-147.75),
+            scaleFactorAtNaturalOrigin: new Unity(1.000022),
+            falseEasting: new Foot(3500000),
+            falseNorthing: new Foot(500000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Gateway
+-------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_GATEWAY)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Gateway zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11673``
+    | Extent: USA - Alaska - Gateway",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(53.25),
+            longitudeOfNaturalOrigin: new Degree(-144),
+            scaleFactorAtNaturalOrigin: new Unity(1),
+            falseEasting: new Metre(1524000),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Gateway (ft)
+------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_GATEWAY_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Gateway zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11674``
+    | Extent: USA - Alaska - Gateway",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(53.25),
+            longitudeOfNaturalOrigin: new Degree(-144),
+            scaleFactorAtNaturalOrigin: new Unity(1),
+            falseEasting: new Foot(5000000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Glenn Highway-Richardson Highway
+--------------------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_GLENN_HIGHWAY_RICHARDSON_HIGHWAY)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Glenn Highway-Richardson Highway zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11721``
+    | Extent: USA - Alaska - Glenn Highway-Richardson Highway",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(61.8),
+            longitudeOfProjectionCentre: new Degree(-145.4),
+            azimuthAtProjectionCentre: new Degree(30),
+            angleFromRectifiedToSkewGrid: new Degree(30),
+            scaleFactorAtProjectionCentre: new Unity(1.00007),
+            eastingAtProjectionCentre: new Metre(762000),
+            northingAtProjectionCentre: new Metre(152400)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Glenn Highway-Richardson Highway (ft)
+-------------------------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_GLENN_HIGHWAY_RICHARDSON_HIGHWAY_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Glenn Highway-Richardson Highway zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11722``
+    | Extent: USA - Alaska - Glenn Highway-Richardson Highway",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(61.8),
+            longitudeOfProjectionCentre: new Degree(-145.4),
+            azimuthAtProjectionCentre: new Degree(30),
+            angleFromRectifiedToSkewGrid: new Degree(30),
+            scaleFactorAtProjectionCentre: new Unity(1.00007),
+            eastingAtProjectionCentre: new Foot(2500000),
+            northingAtProjectionCentre: new Foot(500000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Gulf of Alaska-Prince William Sound
+-----------------------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_GULF_OF_ALASKA_PRINCE_WILLIAM_SOUND)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Gulf of Alaska-Prince William Sound zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11645``
+    | Extent: USA - Alaska - Gulf of Alaska-Prince William Sound",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(59.75),
+            longitudeOfProjectionCentre: new Degree(-143),
+            azimuthAtProjectionCentre: new Degree(-68),
+            angleFromRectifiedToSkewGrid: new Degree(-68),
+            scaleFactorAtProjectionCentre: new Unity(0.99998),
+            eastingAtProjectionCentre: new Metre(1485900),
+            northingAtProjectionCentre: new Metre(876300)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Gulf of Alaska-Prince William Sound (ft)
+----------------------------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_GULF_OF_ALASKA_PRINCE_WILLIAM_SOUND_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Gulf of Alaska-Prince William Sound zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11646``
+    | Extent: USA - Alaska - Gulf of Alaska-Prince William Sound",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(59.75),
+            longitudeOfProjectionCentre: new Degree(-143),
+            azimuthAtProjectionCentre: new Degree(-68),
+            angleFromRectifiedToSkewGrid: new Degree(-68),
+            scaleFactorAtProjectionCentre: new Unity(0.99998),
+            eastingAtProjectionCentre: new Foot(4875000),
+            northingAtProjectionCentre: new Foot(2875000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Heiden
+------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_HEIDEN)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Heiden zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11723``
+    | Extent: USA - Alaska - Heiden",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(57.35),
+            longitudeOfProjectionCentre: new Degree(-157.3),
+            azimuthAtProjectionCentre: new Degree(48),
+            angleFromRectifiedToSkewGrid: new Degree(48),
+            scaleFactorAtProjectionCentre: new Unity(0.999994),
+            eastingAtProjectionCentre: new Metre(800100),
+            northingAtProjectionCentre: new Metre(266700)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Heiden (ft)
+-----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_HEIDEN_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Heiden zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11724``
+    | Extent: USA - Alaska - Heiden",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(57.35),
+            longitudeOfProjectionCentre: new Degree(-157.3),
+            azimuthAtProjectionCentre: new Degree(48),
+            angleFromRectifiedToSkewGrid: new Degree(48),
+            scaleFactorAtProjectionCentre: new Unity(0.999994),
+            eastingAtProjectionCentre: new Foot(2625000),
+            northingAtProjectionCentre: new Foot(875000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Highway
+-------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_HIGHWAY)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Highway zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11685``
+    | Extent: USA - Alaska - Highway",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(63.4),
+            longitudeOfProjectionCentre: new Degree(-143.7),
+            azimuthAtProjectionCentre: new Degree(-47),
+            angleFromRectifiedToSkewGrid: new Degree(-47),
+            scaleFactorAtProjectionCentre: new Unity(1.000067),
+            eastingAtProjectionCentre: new Metre(762000),
+            northingAtProjectionCentre: new Metre(152400)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Highway (ft)
+------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_HIGHWAY_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Highway zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11686``
+    | Extent: USA - Alaska - Highway",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(63.4),
+            longitudeOfProjectionCentre: new Degree(-143.7),
+            azimuthAtProjectionCentre: new Degree(-47),
+            angleFromRectifiedToSkewGrid: new Degree(-47),
+            scaleFactorAtProjectionCentre: new Unity(1.000067),
+            eastingAtProjectionCentre: new Foot(2500000),
+            northingAtProjectionCentre: new Foot(500000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Huslia-Hughes
+-------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_HUSLIA_HUGHES)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Huslia-Hughes zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11725``
+    | Extent: USA - Alaska - Huslia-Hughes",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(66.05),
+            longitudeOfProjectionCentre: new Degree(-153.8),
+            azimuthAtProjectionCentre: new Degree(64),
+            angleFromRectifiedToSkewGrid: new Degree(64),
+            scaleFactorAtProjectionCentre: new Unity(1.000012),
+            eastingAtProjectionCentre: new Metre(800100),
+            northingAtProjectionCentre: new Metre(190500)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Huslia-Hughes (ft)
+------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_HUSLIA_HUGHES_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Huslia-Hughes zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11726``
+    | Extent: USA - Alaska - Huslia-Hughes",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(66.05),
+            longitudeOfProjectionCentre: new Degree(-153.8),
+            azimuthAtProjectionCentre: new Degree(64),
+            angleFromRectifiedToSkewGrid: new Degree(64),
+            scaleFactorAtProjectionCentre: new Unity(1.000012),
+            eastingAtProjectionCentre: new Foot(2625000),
+            northingAtProjectionCentre: new Foot(625000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Kanektok
+--------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KANEKTOK)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Kanektok zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11727``
+    | Extent: USA - Alaska - Kanektok",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(61.9),
+            longitudeOfProjectionCentre: new Degree(-161.45),
+            azimuthAtProjectionCentre: new Degree(-6),
+            angleFromRectifiedToSkewGrid: new Degree(-6),
+            scaleFactorAtProjectionCentre: new Unity(0.999978),
+            eastingAtProjectionCentre: new Metre(685800),
+            northingAtProjectionCentre: new Metre(457200)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Kanektok (ft)
+-------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KANEKTOK_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Kanektok zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11728``
+    | Extent: USA - Alaska - Kanektok",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(61.9),
+            longitudeOfProjectionCentre: new Degree(-161.45),
+            azimuthAtProjectionCentre: new Degree(-6),
+            angleFromRectifiedToSkewGrid: new Degree(-6),
+            scaleFactorAtProjectionCentre: new Unity(0.999978),
+            eastingAtProjectionCentre: new Foot(2250000),
+            northingAtProjectionCentre: new Foot(1500000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Kenai
+-----------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KENAI)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Kenai zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11649``
+    | Extent: USA - Alaska - Kenai",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(60.25),
+            longitudeOfProjectionCentre: new Degree(-151.65),
+            azimuthAtProjectionCentre: new Degree(51),
+            angleFromRectifiedToSkewGrid: new Degree(51),
+            scaleFactorAtProjectionCentre: new Unity(1),
+            eastingAtProjectionCentre: new Metre(1333500),
+            northingAtProjectionCentre: new Metre(952500)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Kenai (ft)
+----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KENAI_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Kenai zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11650``
+    | Extent: USA - Alaska - Kenai",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(60.25),
+            longitudeOfProjectionCentre: new Degree(-151.65),
+            azimuthAtProjectionCentre: new Degree(51),
+            angleFromRectifiedToSkewGrid: new Degree(51),
+            scaleFactorAtProjectionCentre: new Unity(1),
+            eastingAtProjectionCentre: new Foot(4375000),
+            northingAtProjectionCentre: new Foot(3125000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska King Salmon-Pedro Bay
+---------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KING_SALMON_PEDRO_BAY)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska King Salmon-Pedro Bay zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11729``
+    | Extent: USA - Alaska - King Salmon-Pedro Bay",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(59.15),
+            longitudeOfProjectionCentre: new Degree(-156.05),
+            azimuthAtProjectionCentre: new Degree(49),
+            angleFromRectifiedToSkewGrid: new Degree(49),
+            scaleFactorAtProjectionCentre: new Unity(0.999998),
+            eastingAtProjectionCentre: new Metre(762000),
+            northingAtProjectionCentre: new Metre(228600)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska King Salmon-Pedro Bay (ft)
+--------------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KING_SALMON_PEDRO_BAY_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska King Salmon-Pedro Bay zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11730``
+    | Extent: USA - Alaska - King Salmon-Pedro Bay",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(59.15),
+            longitudeOfProjectionCentre: new Degree(-156.05),
+            azimuthAtProjectionCentre: new Degree(49),
+            angleFromRectifiedToSkewGrid: new Degree(49),
+            scaleFactorAtProjectionCentre: new Unity(0.999998),
+            eastingAtProjectionCentre: new Foot(2500000),
+            northingAtProjectionCentre: new Foot(750000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Kodiak
+------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KODIAK)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Kodiak zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11651``
+    | Extent: USA - Alaska - Kodiak",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(57.35),
+            longitudeOfProjectionCentre: new Degree(-154),
+            azimuthAtProjectionCentre: new Degree(48),
+            angleFromRectifiedToSkewGrid: new Degree(48),
+            scaleFactorAtProjectionCentre: new Unity(1),
+            eastingAtProjectionCentre: new Metre(1371600),
+            northingAtProjectionCentre: new Metre(952500)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Kodiak (ft)
+-----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KODIAK_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Kodiak zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11652``
+    | Extent: USA - Alaska - Kodiak",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(57.35),
+            longitudeOfProjectionCentre: new Degree(-154),
+            azimuthAtProjectionCentre: new Degree(48),
+            angleFromRectifiedToSkewGrid: new Degree(48),
+            scaleFactorAtProjectionCentre: new Unity(1),
+            eastingAtProjectionCentre: new Foot(4500000),
+            northingAtProjectionCentre: new Foot(3125000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Kotzebue-Point Hope
+-------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KOTZEBUE_POINT_HOPE)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Kotzebue-Point Hope zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11735``
+    | Extent: USA - Alaska - Kotzebue-Point Hope",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(67.05),
+            longitudeOfProjectionCentre: new Degree(-162.15),
+            azimuthAtProjectionCentre: new Degree(-50),
+            angleFromRectifiedToSkewGrid: new Degree(-50),
+            scaleFactorAtProjectionCentre: new Unity(0.999999),
+            eastingAtProjectionCentre: new Metre(838200),
+            northingAtProjectionCentre: new Metre(342900)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Kotzebue-Point Hope (ft)
+------------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KOTZEBUE_POINT_HOPE_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Kotzebue-Point Hope zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11736``
+    | Extent: USA - Alaska - Kotzebue-Point Hope",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(67.05),
+            longitudeOfProjectionCentre: new Degree(-162.15),
+            azimuthAtProjectionCentre: new Degree(-50),
+            angleFromRectifiedToSkewGrid: new Degree(-50),
+            scaleFactorAtProjectionCentre: new Unity(0.999999),
+            eastingAtProjectionCentre: new Foot(2750000),
+            northingAtProjectionCentre: new Foot(1125000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Kuskokwim
+---------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KUSKOKWIM)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Kuskokwim zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11737``
+    | Extent: USA - Alaska - Kuskokwim",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(62.25),
+            longitudeOfProjectionCentre: new Degree(-159.25),
+            azimuthAtProjectionCentre: new Degree(44),
+            angleFromRectifiedToSkewGrid: new Degree(44),
+            scaleFactorAtProjectionCentre: new Unity(0.999995),
+            eastingAtProjectionCentre: new Metre(952500),
+            northingAtProjectionCentre: new Metre(342900)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Kuskokwim (ft)
+--------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KUSKOKWIM_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Kuskokwim zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11738``
+    | Extent: USA - Alaska - Kuskokwim",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(62.25),
+            longitudeOfProjectionCentre: new Degree(-159.25),
+            azimuthAtProjectionCentre: new Degree(44),
+            angleFromRectifiedToSkewGrid: new Degree(44),
+            scaleFactorAtProjectionCentre: new Unity(0.999995),
+            eastingAtProjectionCentre: new Foot(3125000),
+            northingAtProjectionCentre: new Foot(1125000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Lower Yukon
+-----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_LOWER_YUKON)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Lower Yukon zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11667``
+    | Extent: USA - Alaska - Lower Yukon",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(62.05),
+            longitudeOfNaturalOrigin: new Degree(-159.5),
+            scaleFactorAtNaturalOrigin: new Unity(0.99994),
+            falseEasting: new Metre(1485900),
+            falseNorthing: new Metre(914400)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Lower Yukon (ft)
+----------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_LOWER_YUKON_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Lower Yukon zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11668``
+    | Extent: USA - Alaska - Lower Yukon",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(62.05),
+            longitudeOfNaturalOrigin: new Degree(-159.5),
+            scaleFactorAtNaturalOrigin: new Unity(0.99994),
+            falseEasting: new Foot(4875000),
+            falseNorthing: new Foot(3000000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Lower Yukon-Nunivak Island
+--------------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_LOWER_YUKON_NUNIVAK_ISLAND)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Lower Yukon-Nunivak Island zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11739``
+    | Extent: USA - Alaska - Lower Yukon-Nunivak Island",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(62.65),
+            longitudeOfProjectionCentre: new Degree(-161.35),
+            azimuthAtProjectionCentre: new Degree(44),
+            angleFromRectifiedToSkewGrid: new Degree(44),
+            scaleFactorAtProjectionCentre: new Unity(0.999998),
+            eastingAtProjectionCentre: new Metre(990600),
+            northingAtProjectionCentre: new Metre(342900)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Lower Yukon-Nunivak Island (ft)
+-------------------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_LOWER_YUKON_NUNIVAK_ISLAND_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Lower Yukon-Nunivak Island zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11740``
+    | Extent: USA - Alaska - Lower Yukon-Nunivak Island",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(62.65),
+            longitudeOfProjectionCentre: new Degree(-161.35),
+            azimuthAtProjectionCentre: new Degree(44),
+            angleFromRectifiedToSkewGrid: new Degree(44),
+            scaleFactorAtProjectionCentre: new Unity(0.999998),
+            eastingAtProjectionCentre: new Foot(3250000),
+            northingAtProjectionCentre: new Foot(1125000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Mat-Su
+------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_MAT_SU)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Mat-Su zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11669``
+    | Extent: USA - Alaska - Mat-Su",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(62.1),
+            longitudeOfNaturalOrigin: new Degree(-149.75),
+            scaleFactorAtNaturalOrigin: new Unity(0.999985),
+            falseEasting: new Metre(1257300),
+            falseNorthing: new Metre(876300)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Mat-Su (ft)
+-----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_MAT_SU_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Mat-Su zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11670``
+    | Extent: USA - Alaska - Mat-Su",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(62.1),
+            longitudeOfNaturalOrigin: new Degree(-149.75),
+            scaleFactorAtNaturalOrigin: new Unity(0.999985),
+            falseEasting: new Foot(4125000),
+            falseNorthing: new Foot(2875000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Nome-Kaltag
+-----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NOME_KALTAG)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Nome-Kaltag zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11741``
+    | Extent: USA - Alaska - Nome-Kaltag",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(64.8),
+            longitudeOfProjectionCentre: new Degree(-162.6),
+            azimuthAtProjectionCentre: new Degree(-84),
+            angleFromRectifiedToSkewGrid: new Degree(-84),
+            scaleFactorAtProjectionCentre: new Unity(0.999987),
+            eastingAtProjectionCentre: new Metre(838200),
+            northingAtProjectionCentre: new Metre(152400)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Nome-Kaltag (ft)
+----------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NOME_KALTAG_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Nome-Kaltag zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11742``
+    | Extent: USA - Alaska - Nome-Kaltag",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(64.8),
+            longitudeOfProjectionCentre: new Degree(-162.6),
+            azimuthAtProjectionCentre: new Degree(-84),
+            angleFromRectifiedToSkewGrid: new Degree(-84),
+            scaleFactorAtProjectionCentre: new Unity(0.999987),
+            eastingAtProjectionCentre: new Foot(2750000),
+            northingAtProjectionCentre: new Foot(500000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska North Brooks Range
+------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTH_BROOKS_RANGE)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska North Brooks Range zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11743``
+    | Extent: USA - Alaska - North Brooks Range",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(69),
+            longitudeOfNaturalOrigin: new Degree(-155.35),
+            scaleFactorAtNaturalOrigin: new Unity(1.00006),
+            falseEasting: new Metre(838200),
+            falseNorthing: new Metre(152400)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska North Brooks Range (ft)
+-----------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTH_BROOKS_RANGE_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska North Brooks Range zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11744``
+    | Extent: USA - Alaska - North Brooks Range",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(69),
+            longitudeOfNaturalOrigin: new Degree(-155.35),
+            scaleFactorAtNaturalOrigin: new Unity(1.00006),
+            falseEasting: new Foot(2750000),
+            falseNorthing: new Foot(500000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska North Slope
+-----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTH_SLOPE)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska North Slope zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11683``
+    | Extent: USA - Alaska - North Slope",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(69.9),
+            longitudeOfNaturalOrigin: new Degree(-154),
+            scaleFactorAtNaturalOrigin: new Unity(0.9998),
+            falseEasting: new Metre(1790700),
+            falseNorthing: new Metre(1028700)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska North Slope (ft)
+----------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTH_SLOPE_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska North Slope zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11684``
+    | Extent: USA - Alaska - North Slope",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(69.9),
+            longitudeOfNaturalOrigin: new Degree(-154),
+            scaleFactorAtNaturalOrigin: new Unity(0.9998),
+            falseEasting: new Foot(5875000),
+            falseNorthing: new Foot(3375000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Northwest
+---------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTHWEST)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Northwest zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11679``
+    | Extent: USA - Alaska - Northwest",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(66.85),
+            longitudeOfNaturalOrigin: new Degree(-161),
+            scaleFactorAtNaturalOrigin: new Unity(0.99991),
+            falseEasting: new Metre(1562100),
+            falseNorthing: new Metre(952500)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Northwest (ft)
+--------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTHWEST_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Northwest zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11680``
+    | Extent: USA - Alaska - Northwest",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(66.85),
+            longitudeOfNaturalOrigin: new Degree(-161),
+            scaleFactorAtNaturalOrigin: new Unity(0.99991),
+            falseEasting: new Foot(5125000),
+            falseNorthing: new Foot(3125000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Norton Sound South
+------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTON_SOUND_SOUTH)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Norton Sound South zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11745``
+    | Extent: USA - Alaska - Norton Sound South",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(63.3),
+            longitudeOfProjectionCentre: new Degree(-162.8),
+            azimuthAtProjectionCentre: new Degree(44),
+            angleFromRectifiedToSkewGrid: new Degree(44),
+            scaleFactorAtProjectionCentre: new Unity(0.999999),
+            eastingAtProjectionCentre: new Metre(800100),
+            northingAtProjectionCentre: new Metre(304800)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Norton Sound South (ft)
+-----------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTON_SOUND_SOUTH_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Norton Sound South zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11746``
+    | Extent: USA - Alaska - Norton Sound South",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(63.3),
+            longitudeOfProjectionCentre: new Degree(-162.8),
+            azimuthAtProjectionCentre: new Degree(44),
+            angleFromRectifiedToSkewGrid: new Degree(44),
+            scaleFactorAtProjectionCentre: new Unity(0.999999),
+            eastingAtProjectionCentre: new Foot(2625000),
+            northingAtProjectionCentre: new Foot(1000000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Nushagak
+--------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NUSHAGAK)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Nushagak zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11747``
+    | Extent: USA - Alaska - Nushagak",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(60.75),
+            longitudeOfProjectionCentre: new Degree(-155.4),
+            azimuthAtProjectionCentre: new Degree(44),
+            angleFromRectifiedToSkewGrid: new Degree(44),
+            scaleFactorAtProjectionCentre: new Unity(1),
+            eastingAtProjectionCentre: new Metre(914400),
+            northingAtProjectionCentre: new Metre(342900)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Nushagak (ft)
+-------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NUSHAGAK_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Nushagak zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11748``
+    | Extent: USA - Alaska - Nushagak",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(60.75),
+            longitudeOfProjectionCentre: new Degree(-155.4),
+            azimuthAtProjectionCentre: new Degree(44),
+            angleFromRectifiedToSkewGrid: new Degree(44),
+            scaleFactorAtProjectionCentre: new Unity(1),
+            eastingAtProjectionCentre: new Foot(3000000),
+            northingAtProjectionCentre: new Foot(1125000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Parks
+-----------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_PARKS)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Parks zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11749``
+    | Extent: USA - Alaska - Parks",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(65.05),
+            longitudeOfProjectionCentre: new Degree(-149.9),
+            azimuthAtProjectionCentre: new Degree(12),
+            angleFromRectifiedToSkewGrid: new Degree(12),
+            scaleFactorAtProjectionCentre: new Unity(1.000017),
+            eastingAtProjectionCentre: new Metre(838200),
+            northingAtProjectionCentre: new Metre(609600)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Parks (ft)
+----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_PARKS_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Parks zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11750``
+    | Extent: USA - Alaska - Parks",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(65.05),
+            longitudeOfProjectionCentre: new Degree(-149.9),
+            azimuthAtProjectionCentre: new Degree(12),
+            angleFromRectifiedToSkewGrid: new Degree(12),
+            scaleFactorAtProjectionCentre: new Unity(1.000017),
+            eastingAtProjectionCentre: new Foot(2750000),
+            northingAtProjectionCentre: new Foot(2000000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Peninsula
+---------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_PENINSULA)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Peninsula zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11653``
+    | Extent: USA - Alaska - Peninsula",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(58.5),
+            longitudeOfProjectionCentre: new Degree(-156.5),
+            azimuthAtProjectionCentre: new Degree(26),
+            angleFromRectifiedToSkewGrid: new Degree(26),
+            scaleFactorAtProjectionCentre: new Unity(1),
+            eastingAtProjectionCentre: new Metre(1638300),
+            northingAtProjectionCentre: new Metre(1104900)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Peninsula (ft)
+--------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_PENINSULA_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Peninsula zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11654``
+    | Extent: USA - Alaska - Peninsula",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(58.5),
+            longitudeOfProjectionCentre: new Degree(-156.5),
+            azimuthAtProjectionCentre: new Degree(26),
+            angleFromRectifiedToSkewGrid: new Degree(26),
+            scaleFactorAtProjectionCentre: new Unity(1),
+            eastingAtProjectionCentre: new Foot(5375000),
+            northingAtProjectionCentre: new Foot(3625000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Point Lay-Kaktovik
+------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_POINT_LAY_KAKTOVIK)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Point Lay-Kaktovik zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11751``
+    | Extent: USA - Alaska - Point Lay-Kaktovik",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(69.9),
+            longitudeOfNaturalOrigin: new Degree(-148.6),
+            scaleFactorAtNaturalOrigin: new Unity(0.999994),
+            falseEasting: new Metre(1219200),
+            falseNorthing: new Metre(190500)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Point Lay-Kaktovik (ft)
+-----------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_POINT_LAY_KAKTOVIK_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Point Lay-Kaktovik zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11752``
+    | Extent: USA - Alaska - Point Lay-Kaktovik",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(69.9),
+            longitudeOfNaturalOrigin: new Degree(-148.6),
+            scaleFactorAtNaturalOrigin: new Unity(0.999994),
+            falseEasting: new Foot(4000000),
+            falseNorthing: new Foot(625000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Ruby
+----------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_RUBY)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Ruby zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11677``
+    | Extent: USA - Alaska - Ruby",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(64.35),
+            longitudeOfNaturalOrigin: new Degree(-160.5),
+            scaleFactorAtNaturalOrigin: new Unity(0.99996),
+            falseEasting: new Metre(1485900),
+            falseNorthing: new Metre(914400)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Ruby (ft)
+---------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_RUBY_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Ruby zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11678``
+    | Extent: USA - Alaska - Ruby",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(64.35),
+            longitudeOfNaturalOrigin: new Degree(-160.5),
+            scaleFactorAtNaturalOrigin: new Unity(0.99996),
+            falseEasting: new Foot(4875000),
+            falseNorthing: new Foot(3000000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Seward-Whittier
+---------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SEWARD_WHITTIER)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Seward-Whittier zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11753``
+    | Extent: USA - Alaska - Seward-Whittier",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(59.7),
+            longitudeOfProjectionCentre: new Degree(-149.1),
+            azimuthAtProjectionCentre: new Degree(19),
+            angleFromRectifiedToSkewGrid: new Degree(19),
+            scaleFactorAtProjectionCentre: new Unity(0.999995),
+            eastingAtProjectionCentre: new Metre(762000),
+            northingAtProjectionCentre: new Metre(114300)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Seward-Whittier (ft)
+--------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SEWARD_WHITTIER_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Seward-Whittier zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11754``
+    | Extent: USA - Alaska - Seward-Whittier",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(59.7),
+            longitudeOfProjectionCentre: new Degree(-149.1),
+            azimuthAtProjectionCentre: new Degree(19),
+            angleFromRectifiedToSkewGrid: new Degree(19),
+            scaleFactorAtProjectionCentre: new Unity(0.999995),
+            eastingAtProjectionCentre: new Foot(2500000),
+            northingAtProjectionCentre: new Foot(375000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Shishmaref-Deering
+------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SHISHMAREF_DEERING)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Shishmaref-Deering zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11755``
+    | Extent: USA - Alaska - Shishmaref-Deering",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(66.15),
+            longitudeOfProjectionCentre: new Degree(-164.2),
+            azimuthAtProjectionCentre: new Degree(83),
+            angleFromRectifiedToSkewGrid: new Degree(83),
+            scaleFactorAtProjectionCentre: new Unity(0.999996),
+            eastingAtProjectionCentre: new Metre(838200),
+            northingAtProjectionCentre: new Metre(152400)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Shishmaref-Deering (ft)
+-----------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SHISHMAREF_DEERING_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Shishmaref-Deering zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11756``
+    | Extent: USA - Alaska - Shishmaref-Deering",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(66.15),
+            longitudeOfProjectionCentre: new Degree(-164.2),
+            azimuthAtProjectionCentre: new Degree(83),
+            angleFromRectifiedToSkewGrid: new Degree(83),
+            scaleFactorAtProjectionCentre: new Unity(0.999996),
+            eastingAtProjectionCentre: new Foot(2750000),
+            northingAtProjectionCentre: new Foot(500000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Southeast
+---------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SOUTHEAST)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Southeast zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11643``
+    | Extent: USA - Alaska - Southeast",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(57),
+            longitudeOfProjectionCentre: new Degree(-134),
+            azimuthAtProjectionCentre: new Degree(-30),
+            angleFromRectifiedToSkewGrid: new Degree(-30),
+            scaleFactorAtProjectionCentre: new Unity(0.99997),
+            eastingAtProjectionCentre: new Metre(1676400),
+            northingAtProjectionCentre: new Metre(1028700)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Southeast (ft)
+--------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SOUTHEAST_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Southeast zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11644``
+    | Extent: USA - Alaska - Southeast",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(57),
+            longitudeOfProjectionCentre: new Degree(-134),
+            azimuthAtProjectionCentre: new Degree(-30),
+            angleFromRectifiedToSkewGrid: new Degree(-30),
+            scaleFactorAtProjectionCentre: new Unity(0.99997),
+            eastingAtProjectionCentre: new Foot(5500000),
+            northingAtProjectionCentre: new Foot(3375000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Southwest
+---------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SOUTHWEST)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Southwest zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11665``
+    | Extent: USA - Alaska - Southwest",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(59.8),
+            longitudeOfNaturalOrigin: new Degree(-161.75),
+            scaleFactorAtNaturalOrigin: new Unity(0.99991),
+            falseEasting: new Metre(1485900),
+            falseNorthing: new Metre(952500)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Southwest (ft)
+--------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SOUTHWEST_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Southwest zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11666``
+    | Extent: USA - Alaska - Southwest",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(59.8),
+            longitudeOfNaturalOrigin: new Degree(-161.75),
+            scaleFactorAtNaturalOrigin: new Unity(0.99991),
+            falseEasting: new Foot(4875000),
+            falseNorthing: new Foot(3125000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska St Lawrence
+-----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ST_LAWRENCE)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska St Lawrence zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11663``
+    | Extent: USA - Alaska - St. Lawrence Island",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(63.4),
+            longitudeOfProjectionCentre: new Degree(-170.35),
+            azimuthAtProjectionCentre: new Degree(-66),
+            angleFromRectifiedToSkewGrid: new Degree(-66),
+            scaleFactorAtProjectionCentre: new Unity(1),
+            eastingAtProjectionCentre: new Metre(1028700),
+            northingAtProjectionCentre: new Metre(838200)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska St Lawrence (ft)
+----------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ST_LAWRENCE_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska St Lawrence zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11664``
+    | Extent: USA - Alaska - St. Lawrence Island",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(63.4),
+            longitudeOfProjectionCentre: new Degree(-170.35),
+            azimuthAtProjectionCentre: new Degree(-66),
+            angleFromRectifiedToSkewGrid: new Degree(-66),
+            scaleFactorAtProjectionCentre: new Unity(1),
+            eastingAtProjectionCentre: new Foot(3375000),
+            northingAtProjectionCentre: new Foot(2750000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Stevens Village-Ft Yukon
+------------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_STEVENS_VILLAGE_FT_YUKON)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Stevens Village-Ft Yukon zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11757``
+    | Extent: USA - Alaska - Stevens Village-Ft Yukon",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(66.8),
+            longitudeOfProjectionCentre: new Degree(-144.95),
+            azimuthAtProjectionCentre: new Degree(73),
+            angleFromRectifiedToSkewGrid: new Degree(73),
+            scaleFactorAtProjectionCentre: new Unity(1.00001),
+            eastingAtProjectionCentre: new Metre(838200),
+            northingAtProjectionCentre: new Metre(152400)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Stevens Village-Ft Yukon (ft)
+-----------------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_STEVENS_VILLAGE_FT_YUKON_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Stevens Village-Ft Yukon zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11758``
+    | Extent: USA - Alaska - Stevens Village-Ft Yukon",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(66.8),
+            longitudeOfProjectionCentre: new Degree(-144.95),
+            azimuthAtProjectionCentre: new Degree(73),
+            angleFromRectifiedToSkewGrid: new Degree(73),
+            scaleFactorAtProjectionCentre: new Unity(1.00001),
+            eastingAtProjectionCentre: new Foot(2750000),
+            northingAtProjectionCentre: new Foot(500000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Tanana-Circle
+-------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_TANANA_CIRCLE)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Tanana-Circle zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11759``
+    | Extent: USA - Alaska - Tanana-Circle",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(65.45),
+            longitudeOfProjectionCentre: new Degree(-149.05),
+            azimuthAtProjectionCentre: new Degree(72),
+            angleFromRectifiedToSkewGrid: new Degree(72),
+            scaleFactorAtProjectionCentre: new Unity(1.000026),
+            eastingAtProjectionCentre: new Metre(952500),
+            northingAtProjectionCentre: new Metre(152400)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Tanana-Circle (ft)
+------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_TANANA_CIRCLE_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Tanana-Circle zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11760``
+    | Extent: USA - Alaska - Tanana-Circle",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(65.45),
+            longitudeOfProjectionCentre: new Degree(-149.05),
+            azimuthAtProjectionCentre: new Degree(72),
+            angleFromRectifiedToSkewGrid: new Degree(72),
+            scaleFactorAtProjectionCentre: new Unity(1.000026),
+            eastingAtProjectionCentre: new Foot(3125000),
+            northingAtProjectionCentre: new Foot(500000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska The Saints
+----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_THE_SAINTS)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska The Saints zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11661``
+    | Extent: USA - Alaska - The Saints",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(58.3),
+            longitudeOfProjectionCentre: new Degree(-171),
+            azimuthAtProjectionCentre: new Degree(-20),
+            angleFromRectifiedToSkewGrid: new Degree(-20),
+            scaleFactorAtProjectionCentre: new Unity(1.000003),
+            eastingAtProjectionCentre: new Metre(1485900),
+            northingAtProjectionCentre: new Metre(990600)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska The Saints (ft)
+---------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_THE_SAINTS_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska The Saints zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11662``
+    | Extent: USA - Alaska - The Saints",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(58.3),
+            longitudeOfProjectionCentre: new Degree(-171),
+            azimuthAtProjectionCentre: new Degree(-20),
+            angleFromRectifiedToSkewGrid: new Degree(-20),
+            scaleFactorAtProjectionCentre: new Unity(1.000003),
+            eastingAtProjectionCentre: new Foot(4875000),
+            northingAtProjectionCentre: new Foot(3250000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Tok Cutoff
+----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_TOK_CUTOFF)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Tok Cutoff zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11761``
+    | Extent: USA - Alaska - Tok Cutoff",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(62.6),
+            longitudeOfProjectionCentre: new Degree(-144.75),
+            azimuthAtProjectionCentre: new Degree(44),
+            angleFromRectifiedToSkewGrid: new Degree(44),
+            scaleFactorAtProjectionCentre: new Unity(1.000099),
+            eastingAtProjectionCentre: new Metre(647700),
+            northingAtProjectionCentre: new Metre(152400)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Tok Cutoff (ft)
+---------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_TOK_CUTOFF_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Tok Cutoff zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11762``
+    | Extent: USA - Alaska - Tok Cutoff",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(62.6),
+            longitudeOfProjectionCentre: new Degree(-144.75),
+            azimuthAtProjectionCentre: new Degree(44),
+            angleFromRectifiedToSkewGrid: new Degree(44),
+            scaleFactorAtProjectionCentre: new Unity(1.000099),
+            eastingAtProjectionCentre: new Foot(2125000),
+            northingAtProjectionCentre: new Foot(500000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Tupikchak
+---------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_TUPIKCHAK)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Tupikchak zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11763``
+    | Extent: USA - Alaska - Tupikchak",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(68.3),
+            longitudeOfProjectionCentre: new Degree(-162.5),
+            azimuthAtProjectionCentre: new Degree(-18),
+            angleFromRectifiedToSkewGrid: new Degree(-18),
+            scaleFactorAtProjectionCentre: new Unity(1.000013),
+            eastingAtProjectionCentre: new Metre(685800),
+            northingAtProjectionCentre: new Metre(114300)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Tupikchak (ft)
+--------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_TUPIKCHAK_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Tupikchak zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11764``
+    | Extent: USA - Alaska - Tupikchak",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(68.3),
+            longitudeOfProjectionCentre: new Degree(-162.5),
+            azimuthAtProjectionCentre: new Degree(-18),
+            angleFromRectifiedToSkewGrid: new Degree(-18),
+            scaleFactorAtProjectionCentre: new Unity(1.000013),
+            eastingAtProjectionCentre: new Foot(2250000),
+            northingAtProjectionCentre: new Foot(375000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Unalaska-Adak
+-------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_UNALASKA_ADAK)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Unalaska-Adak zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11657``
+    | Extent: USA - Alaska - Unalaska-Adak",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(52.75),
+            longitudeOfProjectionCentre: new Degree(-172),
+            azimuthAtProjectionCentre: new Degree(73),
+            angleFromRectifiedToSkewGrid: new Degree(73),
+            scaleFactorAtProjectionCentre: new Unity(1),
+            eastingAtProjectionCentre: new Metre(1752600),
+            northingAtProjectionCentre: new Metre(952500)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Unalaska-Adak (ft)
+------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_UNALASKA_ADAK_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Unalaska-Adak zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11658``
+    | Extent: USA - Alaska - Unalaska-Adak",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(52.75),
+            longitudeOfProjectionCentre: new Degree(-172),
+            azimuthAtProjectionCentre: new Degree(73),
+            angleFromRectifiedToSkewGrid: new Degree(73),
+            scaleFactorAtProjectionCentre: new Unity(1),
+            eastingAtProjectionCentre: new Foot(5750000),
+            northingAtProjectionCentre: new Foot(3125000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Upper Kuskokwim
+---------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_UPPER_KUSKOKWIM)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Upper Kuskokwim zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11765``
+    | Extent: USA - Alaska - Upper Kuskokwim",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(62.95),
+            longitudeOfProjectionCentre: new Degree(-155.5),
+            azimuthAtProjectionCentre: new Degree(39),
+            angleFromRectifiedToSkewGrid: new Degree(39),
+            scaleFactorAtProjectionCentre: new Unity(1.000006),
+            eastingAtProjectionCentre: new Metre(838200),
+            northingAtProjectionCentre: new Metre(381000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Upper Kuskokwim (ft)
+--------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_UPPER_KUSKOKWIM_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Upper Kuskokwim zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11766``
+    | Extent: USA - Alaska - Upper Kuskokwim",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(62.95),
+            longitudeOfProjectionCentre: new Degree(-155.5),
+            azimuthAtProjectionCentre: new Degree(39),
+            angleFromRectifiedToSkewGrid: new Degree(39),
+            scaleFactorAtProjectionCentre: new Unity(1.000006),
+            eastingAtProjectionCentre: new Foot(2750000),
+            northingAtProjectionCentre: new Foot(1250000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Valdez-Cordova
+--------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_VALDEZ_CORDOVA)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Valdez-Cordova zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11767``
+    | Extent: USA - Alaska - Valdez-Cordova",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(60.55),
+            longitudeOfProjectionCentre: new Degree(-145.75),
+            azimuthAtProjectionCentre: new Degree(-52),
+            angleFromRectifiedToSkewGrid: new Degree(-52),
+            scaleFactorAtProjectionCentre: new Unity(1.000005),
+            eastingAtProjectionCentre: new Metre(762000),
+            northingAtProjectionCentre: new Metre(152400)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Valdez-Cordova (ft)
+-------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_VALDEZ_CORDOVA_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Valdez-Cordova zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11768``
+    | Extent: USA - Alaska - Valdez-Cordova",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(60.55),
+            longitudeOfProjectionCentre: new Degree(-145.75),
+            azimuthAtProjectionCentre: new Degree(-52),
+            angleFromRectifiedToSkewGrid: new Degree(-52),
+            scaleFactorAtProjectionCentre: new Unity(1.000005),
+            eastingAtProjectionCentre: new Foot(2500000),
+            northingAtProjectionCentre: new Foot(500000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Wevok
+-----------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_WEVOK)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Wevok zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11769``
+    | Extent: USA - Alaska - Wevok",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(68.25),
+            longitudeOfProjectionCentre: new Degree(-163.3),
+            azimuthAtProjectionCentre: new Degree(-43),
+            angleFromRectifiedToSkewGrid: new Degree(-43),
+            scaleFactorAtProjectionCentre: new Unity(1.000019),
+            eastingAtProjectionCentre: new Metre(762000),
+            northingAtProjectionCentre: new Metre(190500)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Wevok (ft)
+----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_WEVOK_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Wevok zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11770``
+    | Extent: USA - Alaska - Wevok",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(68.25),
+            longitudeOfProjectionCentre: new Degree(-163.3),
+            azimuthAtProjectionCentre: new Degree(-43),
+            angleFromRectifiedToSkewGrid: new Degree(-43),
+            scaleFactorAtProjectionCentre: new Unity(1.000019),
+            eastingAtProjectionCentre: new Foot(2500000),
+            northingAtProjectionCentre: new Foot(625000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Yakutat
+-------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_YAKUTAT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Yakutat zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11771``
+    | Extent: USA - Alaska - Yakutat",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(59.65),
+            longitudeOfProjectionCentre: new Degree(-139.85),
+            azimuthAtProjectionCentre: new Degree(-69),
+            angleFromRectifiedToSkewGrid: new Degree(-69),
+            scaleFactorAtProjectionCentre: new Unity(1.000002),
+            eastingAtProjectionCentre: new Metre(838200),
+            northingAtProjectionCentre: new Metre(190500)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Yakutat (ft)
+------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_YAKUTAT_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Yakutat zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11772``
+    | Extent: USA - Alaska - Yakutat",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(59.65),
+            longitudeOfProjectionCentre: new Degree(-139.85),
+            azimuthAtProjectionCentre: new Degree(-69),
+            angleFromRectifiedToSkewGrid: new Degree(-69),
+            scaleFactorAtProjectionCentre: new Unity(1.000002),
+            eastingAtProjectionCentre: new Foot(2750000),
+            northingAtProjectionCentre: new Foot(625000)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Yukon Flats
+-----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_YUKON_FLATS)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Yukon Flats zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11681``
+    | Extent: USA - Alaska - Yukon Flats",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(67.1),
+            longitudeOfNaturalOrigin: new Degree(-147),
+            scaleFactorAtNaturalOrigin: new Unity(0.99998),
+            falseEasting: new Metre(1409700),
+            falseNorthing: new Metre(914400)
+        )
+
+    "
+
+NATRF2022e2020 / Alaska Yukon Flats (ft)
+----------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_YUKON_FLATS_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Alaska Yukon Flats zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11682``
+    | Extent: USA - Alaska - Yukon Flats",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(67.1),
+            longitudeOfNaturalOrigin: new Degree(-147),
+            scaleFactorAtNaturalOrigin: new Unity(0.99998),
+            falseEasting: new Foot(4625000),
+            falseNorthing: new Foot(3000000)
+        )
+
+    "
+
 NATRF2022e2020 / Arizona
 ------------------------
 ``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA)``
@@ -93917,6 +97069,1776 @@ to NATRF2022e2020 (Geographic2D)
 
     "
 
+NATRF2022e2020 / Colorado Baca
+------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_BACA)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Baca zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12067``
+    | Extent: USA - Colorado - Baca",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(36.3),
+            longitudeOfNaturalOrigin: new Degree(-102.5),
+            scaleFactorAtNaturalOrigin: new Unity(1.00018),
+            falseEasting: new Metre(266700),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Baca (ft)
+-----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_BACA_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Baca zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12068``
+    | Extent: USA - Colorado - Baca",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(36.3),
+            longitudeOfNaturalOrigin: new Degree(-102.5),
+            scaleFactorAtNaturalOrigin: new Unity(1.00018),
+            falseEasting: new Foot(875000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Cheesman
+----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_CHEESMAN)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Cheesman zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12035``
+    | Extent: USA - Colorado - Cheesman",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.4),
+            longitudeOfNaturalOrigin: new Degree(-104),
+            scaleFactorAtNaturalOrigin: new Unity(1.000185),
+            falseEasting: new Metre(304800),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Cheesman (ft)
+---------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_CHEESMAN_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Cheesman zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12036``
+    | Extent: USA - Colorado - Cheesman",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.4),
+            longitudeOfNaturalOrigin: new Degree(-104),
+            scaleFactorAtNaturalOrigin: new Unity(1.000185),
+            falseEasting: new Foot(1000000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Dillon
+--------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_DILLON)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Dillon zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12019``
+    | Extent: USA - Colorado - Dillon",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(40),
+            longitudeOfNaturalOrigin: new Degree(-106.2),
+            scaleFactorAtNaturalOrigin: new Unity(1.000415),
+            falseEasting: new Metre(190500),
+            falseNorthing: new Metre(114300)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Dillon (ft)
+-------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_DILLON_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Dillon zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12020``
+    | Extent: USA - Colorado - Dillon",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(40),
+            longitudeOfNaturalOrigin: new Degree(-106.2),
+            scaleFactorAtNaturalOrigin: new Unity(1.000415),
+            falseEasting: new Foot(625000),
+            falseNorthing: new Foot(375000)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Douglas
+---------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_DOUGLAS)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Douglas zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12045``
+    | Extent: USA - Colorado - Douglas",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.4),
+            longitudeOfNaturalOrigin: new Degree(-105.4),
+            scaleFactorAtNaturalOrigin: new Unity(1.00027),
+            falseEasting: new Metre(152400),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Douglas (ft)
+--------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_DOUGLAS_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Douglas zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12046``
+    | Extent: USA - Colorado - Douglas",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.4),
+            longitudeOfNaturalOrigin: new Degree(-105.4),
+            scaleFactorAtNaturalOrigin: new Unity(1.00027),
+            falseEasting: new Foot(500000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Eagle
+-------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_EAGLE)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Eagle zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12021``
+    | Extent: USA - Colorado - Eagle",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.65),
+            longitudeOfNaturalOrigin: new Degree(-107.25),
+            scaleFactorAtNaturalOrigin: new Unity(1.00032),
+            falseEasting: new Metre(152400),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Eagle (ft)
+------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_EAGLE_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Eagle zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12022``
+    | Extent: USA - Colorado - Eagle",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.65),
+            longitudeOfNaturalOrigin: new Degree(-107.25),
+            scaleFactorAtNaturalOrigin: new Unity(1.00032),
+            falseEasting: new Foot(500000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Elbert
+--------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_ELBERT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Elbert zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12047``
+    | Extent: USA - Colorado - Elbert",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.15),
+            longitudeOfNaturalOrigin: new Degree(-103.75),
+            scaleFactorAtNaturalOrigin: new Unity(1.00025),
+            falseEasting: new Metre(304800),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Elbert (ft)
+-------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_ELBERT_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Elbert zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12048``
+    | Extent: USA - Colorado - Elbert",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.15),
+            longitudeOfNaturalOrigin: new Degree(-103.75),
+            scaleFactorAtNaturalOrigin: new Unity(1.00025),
+            falseEasting: new Foot(1000000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Evergreen
+-----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_EVERGREEN)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Evergreen zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12029``
+    | Extent: USA - Colorado - Evergreen",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.8),
+            longitudeOfNaturalOrigin: new Degree(-104),
+            scaleFactorAtNaturalOrigin: new Unity(1.00021),
+            falseEasting: new Metre(266700),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Evergreen (ft)
+----------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_EVERGREEN_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Evergreen zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12030``
+    | Extent: USA - Colorado - Evergreen",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.8),
+            longitudeOfNaturalOrigin: new Degree(-104),
+            scaleFactorAtNaturalOrigin: new Unity(1.00021),
+            falseEasting: new Foot(875000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Fort Morgan
+-------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_FORT_MORGAN)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Fort Morgan zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12051``
+    | Extent: USA - Colorado - Fort Morgan",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(39.05),
+            longitudeOfNaturalOrigin: new Degree(-103.8),
+            scaleFactorAtNaturalOrigin: new Unity(1.00021),
+            falseEasting: new Metre(266700),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Fort Morgan (ft)
+------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_FORT_MORGAN_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Fort Morgan zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12052``
+    | Extent: USA - Colorado - Fort Morgan",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(39.05),
+            longitudeOfNaturalOrigin: new Degree(-103.8),
+            scaleFactorAtNaturalOrigin: new Unity(1.00021),
+            falseEasting: new Foot(875000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Four Corners
+--------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_FOUR_CORNERS)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Four Corners zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12005``
+    | Extent: USA - Colorado - Four Corners",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(36.75),
+            longitudeOfProjectionCentre: new Degree(-108.5),
+            azimuthAtProjectionCentre: new Degree(-55),
+            angleFromRectifiedToSkewGrid: new Degree(-55),
+            scaleFactorAtProjectionCentre: new Unity(1.00026),
+            eastingAtProjectionCentre: new Metre(304800),
+            northingAtProjectionCentre: new Metre(38100)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Four Corners (ft)
+-------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_FOUR_CORNERS_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Four Corners zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12006``
+    | Extent: USA - Colorado - Four Corners",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(36.75),
+            longitudeOfProjectionCentre: new Degree(-108.5),
+            azimuthAtProjectionCentre: new Degree(-55),
+            angleFromRectifiedToSkewGrid: new Degree(-55),
+            scaleFactorAtProjectionCentre: new Unity(1.00026),
+            eastingAtProjectionCentre: new Foot(1000000),
+            northingAtProjectionCentre: new Foot(125000)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Front Range North
+-------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_FRONT_RANGE_NORTH)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Front Range North zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12053``
+    | Extent: USA - Colorado - Front Range North",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(39.2),
+            longitudeOfNaturalOrigin: new Degree(-104.6),
+            scaleFactorAtNaturalOrigin: new Unity(1.00022),
+            falseEasting: new Metre(304800),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Front Range North (ft)
+------------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_FRONT_RANGE_NORTH_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Front Range North zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12054``
+    | Extent: USA - Colorado - Front Range North",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(39.2),
+            longitudeOfNaturalOrigin: new Degree(-104.6),
+            scaleFactorAtNaturalOrigin: new Unity(1.00022),
+            falseEasting: new Foot(1000000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Glade Park
+------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_GLADE_PARK)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Glade Park zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11995``
+    | Extent: USA - Colorado - Glade Park",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(40),
+            longitudeOfNaturalOrigin: new Degree(-108.8),
+            scaleFactorAtNaturalOrigin: new Unity(1.00017),
+            falseEasting: new Metre(190500),
+            falseNorthing: new Metre(190500)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Glade Park (ft)
+-----------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_GLADE_PARK_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Glade Park zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11996``
+    | Extent: USA - Colorado - Glade Park",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(40),
+            longitudeOfNaturalOrigin: new Degree(-108.8),
+            scaleFactorAtNaturalOrigin: new Unity(1.00017),
+            falseEasting: new Foot(625000),
+            falseNorthing: new Foot(625000)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Grand Valley
+--------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_GRAND_VALLEY)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Grand Valley zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11993``
+    | Extent: USA - Colorado - Grand Valley",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(39),
+            longitudeOfNaturalOrigin: new Degree(-108.25),
+            scaleFactorAtNaturalOrigin: new Unity(1.00023),
+            falseEasting: new Metre(304800),
+            falseNorthing: new Metre(76200)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Grand Valley (ft)
+-------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_GRAND_VALLEY_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Grand Valley zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11994``
+    | Extent: USA - Colorado - Grand Valley",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(39),
+            longitudeOfNaturalOrigin: new Degree(-108.25),
+            scaleFactorAtNaturalOrigin: new Unity(1.00023),
+            falseEasting: new Foot(1000000),
+            falseNorthing: new Foot(250000)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Gunnison
+----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_GUNNISON)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Gunnison zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12011``
+    | Extent: USA - Colorado - Gunnison",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.5),
+            longitudeOfNaturalOrigin: new Degree(-106.75),
+            scaleFactorAtNaturalOrigin: new Unity(1.00037),
+            falseEasting: new Metre(381000),
+            falseNorthing: new Metre(114300)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Gunnison (ft)
+---------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_GUNNISON_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Gunnison zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12012``
+    | Extent: USA - Colorado - Gunnison",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.5),
+            longitudeOfNaturalOrigin: new Degree(-106.75),
+            scaleFactorAtNaturalOrigin: new Unity(1.00037),
+            falseEasting: new Foot(1250000),
+            falseNorthing: new Foot(375000)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Kit Carson
+------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_KIT_CARSON)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Kit Carson zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12063``
+    | Extent: USA - Colorado - Kit Carson",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(37.9),
+            longitudeOfNaturalOrigin: new Degree(-102.35),
+            scaleFactorAtNaturalOrigin: new Unity(1.00019),
+            falseEasting: new Metre(304800),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Kit Carson (ft)
+-----------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_KIT_CARSON_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Kit Carson zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12064``
+    | Extent: USA - Colorado - Kit Carson",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(37.9),
+            longitudeOfNaturalOrigin: new Degree(-102.35),
+            scaleFactorAtNaturalOrigin: new Unity(1.00019),
+            falseEasting: new Foot(1000000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Lamar
+-------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_LAMAR)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Lamar zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12065``
+    | Extent: USA - Colorado - Lamar",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.05),
+            longitudeOfNaturalOrigin: new Degree(-103.05),
+            scaleFactorAtNaturalOrigin: new Unity(1.00018),
+            falseEasting: new Metre(304800),
+            falseNorthing: new Metre(114300)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Lamar (ft)
+------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_LAMAR_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Lamar zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12066``
+    | Extent: USA - Colorado - Lamar",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.05),
+            longitudeOfNaturalOrigin: new Degree(-103.05),
+            scaleFactorAtNaturalOrigin: new Unity(1.00018),
+            falseEasting: new Foot(1000000),
+            falseNorthing: new Foot(375000)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Lincoln
+---------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_LINCOLN)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Lincoln zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12061``
+    | Extent: USA - Colorado - Lincoln",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(37.8),
+            longitudeOfNaturalOrigin: new Degree(-103.3),
+            scaleFactorAtNaturalOrigin: new Unity(1.00023),
+            falseEasting: new Metre(304800),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Lincoln (ft)
+--------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_LINCOLN_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Lincoln zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12062``
+    | Extent: USA - Colorado - Lincoln",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(37.8),
+            longitudeOfNaturalOrigin: new Degree(-103.3),
+            scaleFactorAtNaturalOrigin: new Unity(1.00023),
+            falseEasting: new Foot(1000000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Metro Denver
+--------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_METRO_DENVER)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Metro Denver zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12049``
+    | Extent: USA - Colorado - Metro Denver",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.8),
+            longitudeOfNaturalOrigin: new Degree(-104.8),
+            scaleFactorAtNaturalOrigin: new Unity(1.00025),
+            falseEasting: new Metre(228600),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Metro Denver (ft)
+-------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_METRO_DENVER_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Metro Denver zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12050``
+    | Extent: USA - Colorado - Metro Denver",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.8),
+            longitudeOfNaturalOrigin: new Degree(-104.8),
+            scaleFactorAtNaturalOrigin: new Unity(1.00025),
+            falseEasting: new Foot(750000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Montrose
+----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_MONTROSE)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Montrose zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12013``
+    | Extent: USA - Colorado - Montrose",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(39.2),
+            longitudeOfProjectionCentre: new Degree(-107.95),
+            azimuthAtProjectionCentre: new Degree(50),
+            angleFromRectifiedToSkewGrid: new Degree(50),
+            scaleFactorAtProjectionCentre: new Unity(1.00023),
+            eastingAtProjectionCentre: new Metre(228600),
+            northingAtProjectionCentre: new Metre(152400)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Montrose (ft)
+---------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_MONTROSE_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Montrose zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12014``
+    | Extent: USA - Colorado - Montrose",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(39.2),
+            longitudeOfProjectionCentre: new Degree(-107.95),
+            azimuthAtProjectionCentre: new Degree(50),
+            angleFromRectifiedToSkewGrid: new Degree(50),
+            scaleFactorAtProjectionCentre: new Unity(1.00023),
+            eastingAtProjectionCentre: new Foot(750000),
+            northingAtProjectionCentre: new Foot(500000)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado North Park
+------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_NORTH_PARK)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado North Park zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12025``
+    | Extent: USA - Colorado - North Park",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(39),
+            longitudeOfNaturalOrigin: new Degree(-106.25),
+            scaleFactorAtNaturalOrigin: new Unity(1.00038),
+            falseEasting: new Metre(304800),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado North Park (ft)
+-----------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_NORTH_PARK_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado North Park zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12026``
+    | Extent: USA - Colorado - North Park",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(39),
+            longitudeOfNaturalOrigin: new Degree(-106.25),
+            scaleFactorAtNaturalOrigin: new Unity(1.00038),
+            falseEasting: new Foot(1000000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Paradox
+---------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_PARADOX)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Paradox zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12003``
+    | Extent: USA - Colorado - Paradox",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(39.55),
+            longitudeOfProjectionCentre: new Degree(-108.4),
+            azimuthAtProjectionCentre: new Degree(32),
+            angleFromRectifiedToSkewGrid: new Degree(32),
+            scaleFactorAtProjectionCentre: new Unity(1.00023),
+            eastingAtProjectionCentre: new Metre(304800),
+            northingAtProjectionCentre: new Metre(266700)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Paradox (ft)
+--------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_PARADOX_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Paradox zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12004``
+    | Extent: USA - Colorado - Paradox",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(39.55),
+            longitudeOfProjectionCentre: new Degree(-108.4),
+            azimuthAtProjectionCentre: new Degree(32),
+            angleFromRectifiedToSkewGrid: new Degree(32),
+            scaleFactorAtProjectionCentre: new Unity(1.00023),
+            eastingAtProjectionCentre: new Foot(1000000),
+            northingAtProjectionCentre: new Foot(875000)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Pikes Peak
+------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_PIKES_PEAK)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Pikes Peak zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12043``
+    | Extent: USA - Colorado - Pikes Peak",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.25),
+            longitudeOfNaturalOrigin: new Degree(-104.7),
+            scaleFactorAtNaturalOrigin: new Unity(1.00023),
+            falseEasting: new Metre(342900),
+            falseNorthing: new Metre(114300)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Pikes Peak (ft)
+-----------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_PIKES_PEAK_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Pikes Peak zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12044``
+    | Extent: USA - Colorado - Pikes Peak",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.25),
+            longitudeOfNaturalOrigin: new Degree(-104.7),
+            scaleFactorAtNaturalOrigin: new Unity(1.00023),
+            falseEasting: new Foot(1125000),
+            falseNorthing: new Foot(375000)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Roaring Fork
+--------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_ROARING_FORK)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Roaring Fork zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12017``
+    | Extent: USA - Colorado - Roaring Fork",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(40.05),
+            longitudeOfProjectionCentre: new Degree(-107.35),
+            azimuthAtProjectionCentre: new Degree(50),
+            angleFromRectifiedToSkewGrid: new Degree(50),
+            scaleFactorAtProjectionCentre: new Unity(1.00027),
+            eastingAtProjectionCentre: new Metre(304800),
+            northingAtProjectionCentre: new Metre(190500)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Roaring Fork (ft)
+-------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_ROARING_FORK_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Roaring Fork zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12018``
+    | Extent: USA - Colorado - Roaring Fork",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(40.05),
+            longitudeOfProjectionCentre: new Degree(-107.35),
+            azimuthAtProjectionCentre: new Degree(50),
+            angleFromRectifiedToSkewGrid: new Degree(50),
+            scaleFactorAtProjectionCentre: new Unity(1.00027),
+            eastingAtProjectionCentre: new Foot(1000000),
+            northingAtProjectionCentre: new Foot(625000)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Rocky Mountain
+----------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_ROCKY_MOUNTAIN)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Rocky Mountain zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12027``
+    | Extent: USA - Colorado - Rocky Mountain",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.85),
+            longitudeOfNaturalOrigin: new Degree(-104),
+            scaleFactorAtNaturalOrigin: new Unity(1.00019),
+            falseEasting: new Metre(457200),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Rocky Mountain (ft)
+---------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_ROCKY_MOUNTAIN_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Rocky Mountain zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12028``
+    | Extent: USA - Colorado - Rocky Mountain",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.85),
+            longitudeOfNaturalOrigin: new Degree(-104),
+            scaleFactorAtNaturalOrigin: new Unity(1.00019),
+            falseEasting: new Foot(1500000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado San Juan
+----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SAN_JUAN)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado San Juan zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12007``
+    | Extent: USA - Colorado - San Juan",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(37),
+            longitudeOfNaturalOrigin: new Degree(-107.5),
+            scaleFactorAtNaturalOrigin: new Unity(1.000325),
+            falseEasting: new Metre(266700),
+            falseNorthing: new Metre(76200)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado San Juan (ft)
+---------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SAN_JUAN_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado San Juan zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12008``
+    | Extent: USA - Colorado - San Juan",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(37),
+            longitudeOfNaturalOrigin: new Degree(-107.5),
+            scaleFactorAtNaturalOrigin: new Unity(1.000325),
+            falseEasting: new Foot(875000),
+            falseNorthing: new Foot(250000)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado San Luis Valley
+-----------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SAN_LUIS_VALLEY)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado San Luis Valley zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12009``
+    | Extent: USA - Colorado - San Luis Valley",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(36.3),
+            longitudeOfNaturalOrigin: new Degree(-106),
+            scaleFactorAtNaturalOrigin: new Unity(1.00035),
+            falseEasting: new Metre(419100),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado San Luis Valley (ft)
+----------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SAN_LUIS_VALLEY_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado San Luis Valley zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12010``
+    | Extent: USA - Colorado - San Luis Valley",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(36.3),
+            longitudeOfNaturalOrigin: new Degree(-106),
+            scaleFactorAtNaturalOrigin: new Unity(1.00035),
+            falseEasting: new Foot(1375000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Sangre De Cristo
+------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SANGRE_DE_CRISTO)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Sangre De Cristo zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12041``
+    | Extent: USA - Colorado - Sangre De Cristo",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(36.3),
+            longitudeOfNaturalOrigin: new Degree(-104),
+            scaleFactorAtNaturalOrigin: new Unity(1.00024),
+            falseEasting: new Metre(381000),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Sangre De Cristo (ft)
+-----------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SANGRE_DE_CRISTO_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Sangre De Cristo zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12042``
+    | Extent: USA - Colorado - Sangre De Cristo",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(36.3),
+            longitudeOfNaturalOrigin: new Degree(-104),
+            scaleFactorAtNaturalOrigin: new Unity(1.00024),
+            falseEasting: new Foot(1250000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado South Park
+------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SOUTH_PARK)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado South Park zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12037``
+    | Extent: USA - Colorado - South Park",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(37.7),
+            longitudeOfNaturalOrigin: new Degree(-105.1),
+            scaleFactorAtNaturalOrigin: new Unity(1.0004),
+            falseEasting: new Metre(342900),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado South Park (ft)
+-----------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SOUTH_PARK_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado South Park zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12038``
+    | Extent: USA - Colorado - South Park",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(37.7),
+            longitudeOfNaturalOrigin: new Degree(-105.1),
+            scaleFactorAtNaturalOrigin: new Unity(1.0004),
+            falseEasting: new Foot(1125000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Steamboat
+-----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_STEAMBOAT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Steamboat zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12023``
+    | Extent: USA - Colorado - Steamboat",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(41),
+            longitudeOfNaturalOrigin: new Degree(-107.05),
+            scaleFactorAtNaturalOrigin: new Unity(1.00028),
+            falseEasting: new Metre(304800),
+            falseNorthing: new Metre(190500)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Steamboat (ft)
+----------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_STEAMBOAT_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Steamboat zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12024``
+    | Extent: USA - Colorado - Steamboat",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(41),
+            longitudeOfNaturalOrigin: new Degree(-107.05),
+            scaleFactorAtNaturalOrigin: new Unity(1.00028),
+            falseEasting: new Foot(1000000),
+            falseNorthing: new Foot(625000)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Sterling
+----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_STERLING)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Sterling zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12055``
+    | Extent: USA - Colorado - Sterling",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(40.8),
+            longitudeOfNaturalOrigin: new Degree(-103),
+            scaleFactorAtNaturalOrigin: new Unity(1.00019),
+            falseEasting: new Metre(266700),
+            falseNorthing: new Metre(114300)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Sterling (ft)
+---------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_STERLING_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Sterling zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12056``
+    | Extent: USA - Colorado - Sterling",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(40.8),
+            longitudeOfNaturalOrigin: new Degree(-103),
+            scaleFactorAtNaturalOrigin: new Unity(1.00019),
+            falseEasting: new Foot(875000),
+            falseNorthing: new Foot(375000)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Uncompahgre
+-------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_UNCOMPAHGRE)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Uncompahgre zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11997``
+    | Extent: USA - Colorado - Uncompahgre",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(39.95),
+            longitudeOfProjectionCentre: new Degree(-108.2),
+            azimuthAtProjectionCentre: new Degree(-50),
+            angleFromRectifiedToSkewGrid: new Degree(-50),
+            scaleFactorAtProjectionCentre: new Unity(1.00016),
+            eastingAtProjectionCentre: new Metre(304800),
+            northingAtProjectionCentre: new Metre(304800)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Uncompahgre (ft)
+------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_UNCOMPAHGRE_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Uncompahgre zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11998``
+    | Extent: USA - Colorado - Uncompahgre",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(39.95),
+            longitudeOfProjectionCentre: new Degree(-108.2),
+            azimuthAtProjectionCentre: new Degree(-50),
+            angleFromRectifiedToSkewGrid: new Degree(-50),
+            scaleFactorAtProjectionCentre: new Unity(1.00016),
+            eastingAtProjectionCentre: new Foot(1000000),
+            northingAtProjectionCentre: new Foot(1000000)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Washington
+------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_WASHINGTON)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Washington zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12057``
+    | Extent: USA - Colorado - Washington",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.85),
+            longitudeOfNaturalOrigin: new Degree(-103.1),
+            scaleFactorAtNaturalOrigin: new Unity(1.00021),
+            falseEasting: new Metre(266700),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Washington (ft)
+-----------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_WASHINGTON_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Washington zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12058``
+    | Extent: USA - Colorado - Washington",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.85),
+            longitudeOfNaturalOrigin: new Degree(-103.1),
+            scaleFactorAtNaturalOrigin: new Unity(1.00021),
+            falseEasting: new Foot(875000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado West Elk
+----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_WEST_ELK)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado West Elk zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12015``
+    | Extent: USA - Colorado - West Elk",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(37.95),
+            longitudeOfNaturalOrigin: new Degree(-108.25),
+            scaleFactorAtNaturalOrigin: new Unity(1.00027),
+            falseEasting: new Metre(114300),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado West Elk (ft)
+---------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_WEST_ELK_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado West Elk zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12016``
+    | Extent: USA - Colorado - West Elk",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(37.95),
+            longitudeOfNaturalOrigin: new Degree(-108.25),
+            scaleFactorAtNaturalOrigin: new Unity(1.00027),
+            falseEasting: new Foot(375000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Wet Mountain Valley
+---------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_WET_MOUNTAIN_VALLEY)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Wet Mountain Valley zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12039``
+    | Extent: USA - Colorado - Wet Mountain Valley",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.75),
+            longitudeOfNaturalOrigin: new Degree(-105.5),
+            scaleFactorAtNaturalOrigin: new Unity(1.00032),
+            falseEasting: new Metre(228600),
+            falseNorthing: new Metre(152400)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Wet Mountain Valley (ft)
+--------------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_WET_MOUNTAIN_VALLEY_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Wet Mountain Valley zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12040``
+    | Extent: USA - Colorado - Wet Mountain Valley",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.75),
+            longitudeOfNaturalOrigin: new Degree(-105.5),
+            scaleFactorAtNaturalOrigin: new Unity(1.00032),
+            falseEasting: new Foot(750000),
+            falseNorthing: new Foot(500000)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Yampa
+-------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_YAMPA)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Yampa zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11991``
+    | Extent: USA - Colorado - Yampa",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(40.25),
+            longitudeOfNaturalOrigin: new Degree(-108.25),
+            scaleFactorAtNaturalOrigin: new Unity(1.00028),
+            falseEasting: new Metre(342900),
+            falseNorthing: new Metre(114300)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Yampa (ft)
+------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_YAMPA_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Yampa zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::11992``
+    | Extent: USA - Colorado - Yampa",".. code-block:: php
+
+        $point->lambertConicConformal1SP(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(40.25),
+            longitudeOfNaturalOrigin: new Degree(-108.25),
+            scaleFactorAtNaturalOrigin: new Unity(1.00028),
+            falseEasting: new Foot(1125000),
+            falseNorthing: new Foot(375000)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Yuma
+------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_YUMA)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Yuma zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12059``
+    | Extent: USA - Colorado - Yuma",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.85),
+            longitudeOfNaturalOrigin: new Degree(-102.2),
+            scaleFactorAtNaturalOrigin: new Unity(1.00017),
+            falseEasting: new Metre(266700),
+            falseNorthing: new Metre(0)
+        )
+
+    "
+
+NATRF2022e2020 / Colorado Yuma (ft)
+-----------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_YUMA_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 Colorado Yuma zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12060``
+    | Extent: USA - Colorado - Yuma",".. code-block:: php
+
+        $point->transverseMercator(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfNaturalOrigin: new Degree(38.85),
+            longitudeOfNaturalOrigin: new Degree(-102.2),
+            scaleFactorAtNaturalOrigin: new Unity(1.00017),
+            falseEasting: new Foot(875000),
+            falseNorthing: new Foot(0)
+        )
+
+    "
+
 NATRF2022e2020 / Connecticut
 ----------------------------
 ``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_CONNECTICUT)``
@@ -94013,6 +98935,60 @@ to NATRF2022e2020 (Geographic2D)
             scaleFactorAtNaturalOrigin: new Unity(0.999994),
             falseEasting: new Foot(1250000),
             falseNorthing: new Foot(0)
+        )
+
+    "
+
+NATRF2022e2020 / District of Columbia
+-------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_DISTRICT_OF_COLUMBIA)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 District of Columbia zone (meter)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12073``
+    | Extent: USA - DC metropolitan",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(38.95),
+            longitudeOfProjectionCentre: new Degree(-77.05),
+            azimuthAtProjectionCentre: new Degree(50),
+            angleFromRectifiedToSkewGrid: new Degree(50),
+            scaleFactorAtProjectionCentre: new Unity(1.000003),
+            eastingAtProjectionCentre: new Metre(266700),
+            northingAtProjectionCentre: new Metre(114300)
+        )
+
+    "
+
+NATRF2022e2020 / District of Columbia (ft)
+------------------------------------------
+``Projected::fromSRID(Projected::EPSG_NATRF2022E2020_DISTRICT_OF_COLUMBIA_FT)``
+
+to NATRF2022e2020 (Geographic2D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: SPCS2022 District of Columbia zone (foot)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12074``
+    | Extent: USA - DC metropolitan",".. code-block:: php
+
+        $point->obliqueMercatorHotineVariantB(
+            to: Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            latitudeOfProjectionCentre: new Degree(38.95),
+            longitudeOfProjectionCentre: new Degree(-77.05),
+            azimuthAtProjectionCentre: new Degree(50),
+            angleFromRectifiedToSkewGrid: new Degree(50),
+            scaleFactorAtProjectionCentre: new Unity(1.000003),
+            eastingAtProjectionCentre: new Foot(875000),
+            northingAtProjectionCentre: new Foot(375000)
         )
 
     "

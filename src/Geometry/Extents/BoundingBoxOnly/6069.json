@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6069",
+    "title": "North America/USA - Alaska - Tok Cutoff",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-145.45, 61.64], [-142.44, 61.64], [-142.44, 63.480000000000004], [-145.45, 63.480000000000004], [-145.45, 61.64]
+        ]
+    ]
+}
