@@ -20,10 +20,12 @@ use function class_exists;
 use function floor;
 use function implode;
 use function intdiv;
+use function preg_match;
 use function str_pad;
 use function str_replace;
 use function strlen;
 use function strpos;
+use function strtoupper;
 use function substr;
 
 use const STR_PAD_LEFT;
@@ -42,10 +44,14 @@ class BritishNationalGridPoint extends ProjectedPoint
      */
     public static function fromGridReference(string $reference, ?DateTimeInterface $epoch = null, ?Length $accuracy = null): self
     {
-        $reference = str_replace(' ', '', $reference);
+        $reference = strtoupper(str_replace(' ', '', $reference));
 
         if (strlen($reference) % 2 !== 0) {
             throw new InvalidCoordinateException('Grid ref must be an even number of characters');
+        }
+
+        if (preg_match('/^[A-HJ-Z]{2}\d*$/D', $reference) !== 1) {
+            throw new InvalidCoordinateException('Grid ref must be two grid letters followed by digits');
         }
 
         // first (major) letter is the 500km grid sq, origin at -1000000, -500000
