@@ -9,7 +9,9 @@ declare(strict_types=1);
 
 namespace PHPCoord\Point;
 
+use PHPCoord\Exception\InvalidCoordinateException;
 use PHPCoord\UnitOfMeasure\Length\Metre;
+use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
 class IrishGridPointTest extends TestCase
@@ -19,6 +21,29 @@ class IrishGridPointTest extends TestCase
         $point = IrishGridPoint::fromGridReference('N000500');
         $expected = '(200000, 250000)';
         self::assertEquals($expected, $point);
+    }
+
+    public function testFromLowerCaseRef(): void
+    {
+        $point = IrishGridPoint::fromGridReference('w 675 718');
+        $expected = '(167500, 71800)';
+        self::assertEquals($expected, $point);
+    }
+
+    #[DataProvider('invalidGridReferences')]
+    public function testFromInvalidRef(string $reference): void
+    {
+        $this->expectException(InvalidCoordinateException::class);
+        IrishGridPoint::fromGridReference($reference);
+    }
+
+    public static function invalidGridReferences(): array
+    {
+        return [
+            'letter I is not used' => ['I675718'],
+            'not a letter' => ['16757189'],
+            'letters in digits' => ['W67X718'],
+        ];
     }
 
     public function testFromSixFigureRef2(): void

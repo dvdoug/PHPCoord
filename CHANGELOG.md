@@ -3,6 +3,10 @@
 ## [Unreleased]
 ### Changed
 - Updates to data for Liechtenstein and Switzerland
+### Fixed
+- British and Irish grid references given in lower case, or containing letters that are not grid letters or non-digit
+  characters, no longer silently produce coordinates for the wrong place: lower case is accepted and anything else
+  invalid throws `InvalidCoordinateException`
 
 ## [5.13.1] - 2026-12-09
 ### Changed

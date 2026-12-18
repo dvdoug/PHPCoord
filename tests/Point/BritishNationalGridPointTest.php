@@ -11,6 +11,7 @@ namespace PHPCoord\Point;
 
 use PHPCoord\Exception\InvalidCoordinateException;
 use PHPCoord\UnitOfMeasure\Length\Metre;
+use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
 class BritishNationalGridPointTest extends TestCase
@@ -33,6 +34,30 @@ class BritishNationalGridPointTest extends TestCase
     {
         $this->expectException(InvalidCoordinateException::class);
         $point = BritishNationalGridPoint::fromGridReference('AB1234567');
+    }
+
+    public function testFromLowerCaseString(): void
+    {
+        $point = BritishNationalGridPoint::fromGridReference('tq 301 842');
+        $expected = '(530100, 184200)';
+        self::assertEquals($expected, $point);
+    }
+
+    #[DataProvider('invalidGridReferences')]
+    public function testFromInvalidString(string $reference): void
+    {
+        $this->expectException(InvalidCoordinateException::class);
+        BritishNationalGridPoint::fromGridReference($reference);
+    }
+
+    public static function invalidGridReferences(): array
+    {
+        return [
+            'letter I is not used' => ['TI301842'],
+            'not a letter' => ['T1301842'],
+            'letters in digits' => ['TQ30AB42'],
+            'no letters' => ['12345678'],
+        ];
     }
 
     public function testFromSixFigureString(): void
