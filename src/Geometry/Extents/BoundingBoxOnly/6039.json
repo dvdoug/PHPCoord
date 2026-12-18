@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6039",
+    "title": "North America/USA - Alaska - Anaktuvuk",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-160.96, 67.14], [-149.8, 67.14], [-149.8, 68.89999999999999], [-160.96, 68.89999999999999], [-160.96, 67.14]
+        ]
+    ]
+}

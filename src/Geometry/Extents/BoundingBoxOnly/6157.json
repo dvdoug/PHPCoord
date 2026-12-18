@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6157",
+    "title": "North America/USA - Colorado - Glade Park",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-109.16, 38.65], [-108.39, 38.65], [-108.39, 39.230000000000004], [-109.16, 39.230000000000004], [-109.16, 38.65]
+        ]
+    ]
+}

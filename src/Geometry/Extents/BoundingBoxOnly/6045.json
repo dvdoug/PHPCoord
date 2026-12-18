@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6045",
+    "title": "North America/USA - Alaska - Chisana",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-143.15, 61.15], [-140.9, 61.15], [-140.9, 63.050000000000004], [-143.15, 63.050000000000004], [-143.15, 61.15]
+        ]
+    ]
+}

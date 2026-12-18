@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6047",
+    "title": "North America/USA - Alaska - Dalton Highway North",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-150.01, 67.94000000000001], [-147.5, 67.94000000000001], [-147.5, 69.35], [-150.01, 69.35], [-150.01, 67.94000000000001]
+        ]
+    ]
+}

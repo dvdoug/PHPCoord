@@ -9346,6 +9346,18 @@ GDA94 / ALB94
 
 Replaced by GDA2020 / ALB2020 (CRS code 8013).
 
+GDA94 / Australia Telstra LCC
+-----------------------------
+| Extent: Australia - Australian Capital Territory; New South Wales; Northern Territory; Queensland; South Australia; Tasmania; Western Australia; Victoria
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_GDA94_AUSTRALIA_TELSTRA_LCC)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::26019')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_GDA94_AUSTRALIA_TELSTRA_LCC)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::26019')
+
+
 GDA94 / Australian Albers
 -------------------------
 | Extent: Australia - Australian Capital Territory; New South Wales; Northern Territory; Queensland; South Australia; Tasmania; Western Australia; Victoria
@@ -46883,6 +46895,1540 @@ NATRF2022e2020 / Alaska (ft)
 
 See code 21641 for equivalent CRS in meters.
 
+NATRF2022e2020 / Alaska Aleutians East
+--------------------------------------
+| Extent: USA - Alaska - Aleutian Islands: Aleutians East borough
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ALEUTIANS_EAST)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21655')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ALEUTIANS_EAST)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21655')
+
+See code 21656 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Aleutians East (ft)
+-------------------------------------------
+| Extent: USA - Alaska - Aleutian Islands: Aleutians East borough
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ALEUTIANS_EAST_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21656')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ALEUTIANS_EAST_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21656')
+
+See code 21655 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Ambler
+------------------------------
+| Extent: USA - Alaska - Ambler
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_AMBLER)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21687')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_AMBLER)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21687')
+
+See code 21688 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Ambler (ft)
+-----------------------------------
+| Extent: USA - Alaska - Ambler
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_AMBLER_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21688')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_AMBLER_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21688')
+
+See code 21687 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Anaktuvuk
+---------------------------------
+| Extent: USA - Alaska - Anaktuvuk
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ANAKTUVUK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21689')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ANAKTUVUK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21689')
+
+See code 21690 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Anaktuvuk (ft)
+--------------------------------------
+| Extent: USA - Alaska - Anaktuvuk
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ANAKTUVUK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21690')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ANAKTUVUK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21690')
+
+See code 21689 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Anchorage
+---------------------------------
+| Extent: USA - Alaska - Anchorage borough
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ANCHORAGE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21647')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ANCHORAGE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21647')
+
+See code 21648 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Anchorage (ft)
+--------------------------------------
+| Extent: USA - Alaska - Anchorage borough
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ANCHORAGE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21648')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ANCHORAGE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21648')
+
+See code 21647 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Anchorage-Homer
+---------------------------------------
+| Extent: USA - Alaska - Anchorage-Homer
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ANCHORAGE_HOMER)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21691')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ANCHORAGE_HOMER)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21691')
+
+See code 21692 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Anchorage-Homer (ft)
+--------------------------------------------
+| Extent: USA - Alaska - Anchorage-Homer
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ANCHORAGE_HOMER_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21692')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ANCHORAGE_HOMER_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21692')
+
+See code 21691 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Attu-Amchitka
+-------------------------------------
+| Extent: USA - Alaska - Aleutian Islands: Attu to Amchitka
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ATTU_AMCHITKA)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21659')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ATTU_AMCHITKA)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21659')
+
+See code 21660 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Attu-Amchitka (ft)
+------------------------------------------
+| Extent: USA - Alaska - Aleutian Islands: Attu to Amchitka
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ATTU_AMCHITKA_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21660')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ATTU_AMCHITKA_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21660')
+
+See code 21659 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Barrow
+------------------------------
+| Extent: USA - Alaska - Barrow
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_BARROW)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21693')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_BARROW)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21693')
+
+See code 21694 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Barrow (ft)
+-----------------------------------
+| Extent: USA - Alaska - Barrow
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_BARROW_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21694')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_BARROW_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21694')
+
+See code 21693 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Bremner
+-------------------------------
+| Extent: USA - Alaska - Bremner
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_BREMNER)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21695')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_BREMNER)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21695')
+
+See code 21696 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Bremner (ft)
+------------------------------------
+| Extent: USA - Alaska - Bremner
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_BREMNER_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21696')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_BREMNER_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21696')
+
+See code 21695 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Chandalar-Arctic Village
+------------------------------------------------
+| Extent: USA - Alaska - Chandalar-Arctic Village
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHANDALAR_ARCTIC_VILLAGE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21697')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHANDALAR_ARCTIC_VILLAGE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21697')
+
+See code 21698 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Chandalar-Arctic Village (ft)
+-----------------------------------------------------
+| Extent: USA - Alaska - Chandalar-Arctic Village
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHANDALAR_ARCTIC_VILLAGE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21698')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHANDALAR_ARCTIC_VILLAGE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21698')
+
+See code 21697 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Chicken-Eagle
+-------------------------------------
+| Extent: USA - Alaska - Chicken-Eagle
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHICKEN_EAGLE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21699')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHICKEN_EAGLE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21699')
+
+See code 21700 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Chicken-Eagle (ft)
+------------------------------------------
+| Extent: USA - Alaska - Chicken-Eagle
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHICKEN_EAGLE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21700')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHICKEN_EAGLE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21700')
+
+See code 21699 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Chisana
+-------------------------------
+| Extent: USA - Alaska - Chisana
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHISANA)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21705')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHISANA)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21705')
+
+See code 21706 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Chisana (ft)
+------------------------------------
+| Extent: USA - Alaska - Chisana
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHISANA_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21706')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHISANA_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21706')
+
+See code 21705 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Chitina-McCarthy
+----------------------------------------
+| Extent: USA - Alaska - Chitina-McCarthy
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHITINA_MCCARTHY)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21707')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHITINA_MCCARTHY)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21707')
+
+See code 21708 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Chitina-McCarthy (ft)
+---------------------------------------------
+| Extent: USA - Alaska - Chitina-McCarthy
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHITINA_MCCARTHY_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21708')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_CHITINA_MCCARTHY_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21708')
+
+See code 21707 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Dalton Highway North
+--------------------------------------------
+| Extent: USA - Alaska - Dalton Highway North
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DALTON_HIGHWAY_NORTH)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21709')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DALTON_HIGHWAY_NORTH)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21709')
+
+See code 21710 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Dalton Highway North (ft)
+-------------------------------------------------
+| Extent: USA - Alaska - Dalton Highway North
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DALTON_HIGHWAY_NORTH_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21710')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DALTON_HIGHWAY_NORTH_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21710')
+
+See code 21709 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Dalton Highway South
+--------------------------------------------
+| Extent: USA - Alaska - Dalton Highway South
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DALTON_HIGHWAY_SOUTH)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21711')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DALTON_HIGHWAY_SOUTH)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21711')
+
+See code 21712 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Dalton Highway South (ft)
+-------------------------------------------------
+| Extent: USA - Alaska - Dalton Highway South
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DALTON_HIGHWAY_SOUTH_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21712')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DALTON_HIGHWAY_SOUTH_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21712')
+
+See code 21711 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Denali
+------------------------------
+| Extent: USA - Alaska - Denali
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DENALI)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21671')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DENALI)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21671')
+
+See code 21672 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Denali (ft)
+-----------------------------------
+| Extent: USA - Alaska - Denali
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DENALI_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21672')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DENALI_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21672')
+
+See code 21671 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Denali Highway
+--------------------------------------
+| Extent: USA - Alaska - Denali Highway
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DENALI_HIGHWAY)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21713')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DENALI_HIGHWAY)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21713')
+
+See code 21714 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Denali Highway (ft)
+-------------------------------------------
+| Extent: USA - Alaska - Denali Highway
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DENALI_HIGHWAY_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21714')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_DENALI_HIGHWAY_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21714')
+
+See code 21713 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Fairbanks
+---------------------------------
+| Extent: USA - Alaska - Fairbanks
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_FAIRBANKS)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21675')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_FAIRBANKS)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21675')
+
+See code 21676 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Fairbanks (ft)
+--------------------------------------
+| Extent: USA - Alaska - Fairbanks
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_FAIRBANKS_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21676')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_FAIRBANKS_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21676')
+
+See code 21675 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Fairbanks-Ruby
+--------------------------------------
+| Extent: USA - Alaska - Fairbanks-Ruby
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_FAIRBANKS_RUBY)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21715')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_FAIRBANKS_RUBY)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21715')
+
+See code 21716 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Fairbanks-Ruby (ft)
+-------------------------------------------
+| Extent: USA - Alaska - Fairbanks-Ruby
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_FAIRBANKS_RUBY_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21716')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_FAIRBANKS_RUBY_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21716')
+
+See code 21715 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Gateway
+-------------------------------
+| Extent: USA - Alaska - Gateway
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_GATEWAY)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21673')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_GATEWAY)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21673')
+
+See code 21674 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Gateway (ft)
+------------------------------------
+| Extent: USA - Alaska - Gateway
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_GATEWAY_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21674')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_GATEWAY_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21674')
+
+See code 21673 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Glenn Highway-Richardson Highway
+--------------------------------------------------------
+| Extent: USA - Alaska - Glenn Highway-Richardson Highway
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_GLENN_HIGHWAY_RICHARDSON_HIGHWAY)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21721')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_GLENN_HIGHWAY_RICHARDSON_HIGHWAY)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21721')
+
+See code 21722 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Glenn Highway-Richardson Highway (ft)
+-------------------------------------------------------------
+| Extent: USA - Alaska - Glenn Highway-Richardson Highway
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_GLENN_HIGHWAY_RICHARDSON_HIGHWAY_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21722')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_GLENN_HIGHWAY_RICHARDSON_HIGHWAY_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21722')
+
+See code 21721 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Gulf of Alaska-Prince William Sound
+-----------------------------------------------------------
+| Extent: USA - Alaska - Yakutut borough; Chugach census area
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_GULF_OF_ALASKA_PRINCE_WILLIAM_SOUND)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21645')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_GULF_OF_ALASKA_PRINCE_WILLIAM_SOUND)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21645')
+
+See code 21646 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Gulf of Alaska-Prince William Sound (ft)
+----------------------------------------------------------------
+| Extent: USA - Alaska - Yakutut borough; Chugach census area
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_GULF_OF_ALASKA_PRINCE_WILLIAM_SOUND_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21646')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_GULF_OF_ALASKA_PRINCE_WILLIAM_SOUND_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21646')
+
+See code 21645 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Heiden
+------------------------------
+| Extent: USA - Alaska - Heiden
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_HEIDEN)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21723')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_HEIDEN)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21723')
+
+See code 21724 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Heiden (ft)
+-----------------------------------
+| Extent: USA - Alaska - Heiden
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_HEIDEN_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21724')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_HEIDEN_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21724')
+
+See code 21723 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Highway
+-------------------------------
+| Extent: USA - Alaska - Alaska Highway
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_HIGHWAY)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21685')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_HIGHWAY)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21685')
+
+See code 21686 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Highway (ft)
+------------------------------------
+| Extent: USA - Alaska - Alaska Highway
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_HIGHWAY_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21686')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_HIGHWAY_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21686')
+
+See code 21685 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Huslia-Hughes
+-------------------------------------
+| Extent: USA - Alaska - Huslia-Hughes
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_HUSLIA_HUGHES)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21725')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_HUSLIA_HUGHES)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21725')
+
+See code 21726 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Huslia-Hughes (ft)
+------------------------------------------
+| Extent: USA - Alaska - Huslia-Hughes
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_HUSLIA_HUGHES_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21726')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_HUSLIA_HUGHES_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21726')
+
+See code 21725 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Kanektok
+--------------------------------
+| Extent: USA - Alaska - Kanektok
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KANEKTOK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21727')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KANEKTOK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21727')
+
+See code 21728 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Kanektok (ft)
+-------------------------------------
+| Extent: USA - Alaska - Kanektok
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KANEKTOK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21728')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KANEKTOK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21728')
+
+See code 21727 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Kenai
+-----------------------------
+| Extent: USA - Alaska - Kenai Peninsula borough
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KENAI)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21649')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KENAI)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21649')
+
+See code 21650 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Kenai (ft)
+----------------------------------
+| Extent: USA - Alaska - Kenai Peninsula borough
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KENAI_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21650')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KENAI_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21650')
+
+See code 21649 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska King Salmon-Pedro Bay
+---------------------------------------------
+| Extent: USA - Alaska - King Salmon-Pedro Bay
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KING_SALMON_PEDRO_BAY)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21729')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KING_SALMON_PEDRO_BAY)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21729')
+
+See code 21730 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska King Salmon-Pedro Bay (ft)
+--------------------------------------------------
+| Extent: USA - Alaska - King Salmon-Pedro Bay
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KING_SALMON_PEDRO_BAY_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21730')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KING_SALMON_PEDRO_BAY_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21730')
+
+See code 21729 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Kodiak
+------------------------------
+| Extent: USA - Alaska - Kodiak Island borough
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KODIAK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21651')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KODIAK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21651')
+
+See code 21652 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Kodiak (ft)
+-----------------------------------
+| Extent: USA - Alaska - Kodiak Island borough
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KODIAK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21652')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KODIAK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21652')
+
+See code 21651 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Kotzebue-Point Hope
+-------------------------------------------
+| Extent: USA - Alaska - Kotzebue-Point Hope
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KOTZEBUE_POINT_HOPE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21735')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KOTZEBUE_POINT_HOPE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21735')
+
+See code 21736 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Kotzebue-Point Hope (ft)
+------------------------------------------------
+| Extent: USA - Alaska - Kotzebue-Point Hope
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KOTZEBUE_POINT_HOPE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21736')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KOTZEBUE_POINT_HOPE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21736')
+
+See code 21735 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Kuskokwim
+---------------------------------
+| Extent: USA - Alaska - Kuskokwim
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KUSKOKWIM)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21737')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KUSKOKWIM)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21737')
+
+See code 21738 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Kuskokwim (ft)
+--------------------------------------
+| Extent: USA - Alaska - Kuskokwim
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KUSKOKWIM_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21738')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_KUSKOKWIM_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21738')
+
+See code 21737 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Lower Yukon
+-----------------------------------
+| Extent: USA - Alaska - Lower Yukon
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_LOWER_YUKON)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21667')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_LOWER_YUKON)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21667')
+
+See code 21668 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Lower Yukon (ft)
+----------------------------------------
+| Extent: USA - Alaska - Lower Yukon
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_LOWER_YUKON_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21668')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_LOWER_YUKON_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21668')
+
+See code 21667 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Lower Yukon-Nunivak Island
+--------------------------------------------------
+| Extent: USA - Alaska - Lower Yukon and Nunivak Island
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_LOWER_YUKON_NUNIVAK_ISLAND)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21739')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_LOWER_YUKON_NUNIVAK_ISLAND)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21739')
+
+See code 21740 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Lower Yukon-Nunivak Island (ft)
+-------------------------------------------------------
+| Extent: USA - Alaska - Lower Yukon and Nunivak Island
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_LOWER_YUKON_NUNIVAK_ISLAND_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21740')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_LOWER_YUKON_NUNIVAK_ISLAND_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21740')
+
+See code 21739 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Mat-Su
+------------------------------
+| Extent: USA - Alaska - Matanuska and Susitna borough
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_MAT_SU)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21669')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_MAT_SU)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21669')
+
+See code 21670 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Mat-Su (ft)
+-----------------------------------
+| Extent: USA - Alaska - Matanuska and Susitna borough
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_MAT_SU_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21670')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_MAT_SU_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21670')
+
+See code 21669 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Nome-Kaltag
+-----------------------------------
+| Extent: USA - Alaska - Nome-Kaltag
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NOME_KALTAG)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21741')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NOME_KALTAG)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21741')
+
+See code 21742 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Nome-Kaltag (ft)
+----------------------------------------
+| Extent: USA - Alaska - Nome-Kaltag
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NOME_KALTAG_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21742')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NOME_KALTAG_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21742')
+
+See code 21741 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska North Brooks Range
+------------------------------------------
+| Extent: USA - Alaska - North Brooks Range
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTH_BROOKS_RANGE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21743')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTH_BROOKS_RANGE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21743')
+
+See code 21744 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska North Brooks Range (ft)
+-----------------------------------------------
+| Extent: USA - Alaska - North Brooks Range
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTH_BROOKS_RANGE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21744')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTH_BROOKS_RANGE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21744')
+
+See code 21743 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska North Slope
+-----------------------------------
+| Extent: USA - Alaska - North Slope borough
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTH_SLOPE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21683')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTH_SLOPE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21683')
+
+See code 21684 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska North Slope (ft)
+----------------------------------------
+| Extent: USA - Alaska - North Slope borough
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTH_SLOPE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21684')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTH_SLOPE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21684')
+
+See code 21683 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Northwest
+---------------------------------
+| Extent: USA - Alaska - Northwest
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTHWEST)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21679')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTHWEST)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21679')
+
+See code 21680 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Northwest (ft)
+--------------------------------------
+| Extent: USA - Alaska - Northwest
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTHWEST_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21680')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTHWEST_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21680')
+
+See code 21679 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Norton Sound South
+------------------------------------------
+| Extent: USA - Alaska - Norton Sound South
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTON_SOUND_SOUTH)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21745')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTON_SOUND_SOUTH)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21745')
+
+See code 21746 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Norton Sound South (ft)
+-----------------------------------------------
+| Extent: USA - Alaska - Norton Sound South
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTON_SOUND_SOUTH_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21746')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NORTON_SOUND_SOUTH_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21746')
+
+See code 21745 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Nushagak
+--------------------------------
+| Extent: USA - Alaska - Nushagak
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NUSHAGAK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21747')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NUSHAGAK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21747')
+
+See code 21748 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Nushagak (ft)
+-------------------------------------
+| Extent: USA - Alaska - Nushagak
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NUSHAGAK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21748')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_NUSHAGAK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21748')
+
+See code 21747 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Parks
+-----------------------------
+| Extent: USA - Alaska - Parks
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_PARKS)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21749')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_PARKS)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21749')
+
+See code 21750 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Parks (ft)
+----------------------------------
+| Extent: USA - Alaska - Parks
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_PARKS_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21750')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_PARKS_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21750')
+
+See code 21749 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Peninsula
+---------------------------------
+| Extent: USA - Alaska - boroughs of Bristol Bay; Lake and Peninsula
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_PENINSULA)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21653')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_PENINSULA)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21653')
+
+See code 21654 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Peninsula (ft)
+--------------------------------------
+| Extent: USA - Alaska - boroughs of Bristol Bay; Lake and Peninsula
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_PENINSULA_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21654')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_PENINSULA_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21654')
+
+See code 21653 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Point Lay-Kaktovik
+------------------------------------------
+| Extent: USA - Alaska - Point Lay-Kaktovik
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_POINT_LAY_KAKTOVIK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21751')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_POINT_LAY_KAKTOVIK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21751')
+
+See code 21752 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Point Lay-Kaktovik (ft)
+-----------------------------------------------
+| Extent: USA - Alaska - Point Lay-Kaktovik
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_POINT_LAY_KAKTOVIK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21752')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_POINT_LAY_KAKTOVIK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21752')
+
+See code 21751 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Ruby
+----------------------------
+| Extent: USA - Alaska - Ruby
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_RUBY)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21677')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_RUBY)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21677')
+
+See code 21678 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Ruby (ft)
+---------------------------------
+| Extent: USA - Alaska - Ruby
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_RUBY_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21678')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_RUBY_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21678')
+
+See code 21677 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Seward-Whittier
+---------------------------------------
+| Extent: USA - Alaska - Seward-Whittier
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SEWARD_WHITTIER)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21753')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SEWARD_WHITTIER)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21753')
+
+See code 21754 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Seward-Whittier (ft)
+--------------------------------------------
+| Extent: USA - Alaska - Seward-Whittier
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SEWARD_WHITTIER_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21754')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SEWARD_WHITTIER_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21754')
+
+See code 21753 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Shishmaref-Deering
+------------------------------------------
+| Extent: USA - Alaska - Shishmaref-Deering
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SHISHMAREF_DEERING)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21755')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SHISHMAREF_DEERING)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21755')
+
+See code 21756 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Shishmaref-Deering (ft)
+-----------------------------------------------
+| Extent: USA - Alaska - Shishmaref-Deering
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SHISHMAREF_DEERING_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21756')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SHISHMAREF_DEERING_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21756')
+
+See code 21755 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Southeast
+---------------------------------
+| Extent: USA - Alaska - boroughs of Haines; Ketchikan Gateway; Juneau; Petersburg; Sitka; Skagway; Wrangell. Census areas of Hoonah-Angoon; Prince of Wales-Hyder
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SOUTHEAST)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21643')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SOUTHEAST)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21643')
+
+See code 21644 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Southeast (ft)
+--------------------------------------
+| Extent: USA - Alaska - boroughs of Haines; Ketchikan Gateway; Juneau; Petersburg; Sitka; Skagway; Wrangell. Census areas of Hoonah-Angoon; Prince of Wales-Hyder
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SOUTHEAST_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21644')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SOUTHEAST_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21644')
+
+See code 21643 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Southwest
+---------------------------------
+| Extent: USA - Alaska - Southwest
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SOUTHWEST)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21665')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SOUTHWEST)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21665')
+
+See code 21666 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Southwest (ft)
+--------------------------------------
+| Extent: USA - Alaska - Southwest
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SOUTHWEST_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21666')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_SOUTHWEST_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21666')
+
+See code 21665 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska St Lawrence
+-----------------------------------
+| Extent: USA - Alaska - St Lawrence Island
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ST_LAWRENCE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21663')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ST_LAWRENCE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21663')
+
+See code 21664 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska St Lawrence (ft)
+----------------------------------------
+| Extent: USA - Alaska - St Lawrence Island
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ST_LAWRENCE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21664')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_ST_LAWRENCE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21664')
+
+See code 21663 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Stevens Village-Ft Yukon
+------------------------------------------------
+| Extent: USA - Alaska - Stevens Village-Ft Yukon
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_STEVENS_VILLAGE_FT_YUKON)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21757')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_STEVENS_VILLAGE_FT_YUKON)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21757')
+
+See code 21758 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Stevens Village-Ft Yukon (ft)
+-----------------------------------------------------
+| Extent: USA - Alaska - Stevens Village-Ft Yukon
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_STEVENS_VILLAGE_FT_YUKON_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21758')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_STEVENS_VILLAGE_FT_YUKON_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21758')
+
+See code 21757 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Tanana-Circle
+-------------------------------------
+| Extent: USA - Alaska - Tanana-Circle
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_TANANA_CIRCLE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21759')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_TANANA_CIRCLE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21759')
+
+See code 21760 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Tanana-Circle (ft)
+------------------------------------------
+| Extent: USA - Alaska - Tanana-Circle
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_TANANA_CIRCLE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21760')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_TANANA_CIRCLE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21760')
+
+See code 21759 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska The Saints
+----------------------------------
+| Extent: USA - Alaska - St Matthew Island; Pribilof Islands - St George Island; St Paul Island
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_THE_SAINTS)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21661')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_THE_SAINTS)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21661')
+
+See code 21662 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska The Saints (ft)
+---------------------------------------
+| Extent: USA - Alaska - St Matthew Island; Pribilof Islands - St George Island; St Paul Island
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_THE_SAINTS_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21662')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_THE_SAINTS_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21662')
+
+See code 21661 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Tok Cutoff
+----------------------------------
+| Extent: USA - Alaska - Tok Cutoff
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_TOK_CUTOFF)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21761')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_TOK_CUTOFF)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21761')
+
+See code 21762 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Tok Cutoff (ft)
+---------------------------------------
+| Extent: USA - Alaska - Tok Cutoff
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_TOK_CUTOFF_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21762')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_TOK_CUTOFF_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21762')
+
+See code 21761 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Tupikchak
+---------------------------------
+| Extent: USA - Alaska - Tupikchak
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_TUPIKCHAK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21763')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_TUPIKCHAK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21763')
+
+See code 21764 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Tupikchak (ft)
+--------------------------------------
+| Extent: USA - Alaska - Tupikchak
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_TUPIKCHAK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21764')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_TUPIKCHAK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21764')
+
+See code 21763 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Unalaska-Adak
+-------------------------------------
+| Extent: USA - Alaska - Aleutian Islands: Unalaska to Adak
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_UNALASKA_ADAK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21657')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_UNALASKA_ADAK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21657')
+
+See code 21658 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Unalaska-Adak (ft)
+------------------------------------------
+| Extent: USA - Alaska - Aleutian Islands: Unalaska to Adak
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_UNALASKA_ADAK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21658')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_UNALASKA_ADAK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21658')
+
+See code 21657 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Upper Kuskokwim
+---------------------------------------
+| Extent: USA - Alaska - Upper Kuskokwim
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_UPPER_KUSKOKWIM)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21765')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_UPPER_KUSKOKWIM)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21765')
+
+See code 21766 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Upper Kuskokwim (ft)
+--------------------------------------------
+| Extent: USA - Alaska - Upper Kuskokwim
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_UPPER_KUSKOKWIM_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21766')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_UPPER_KUSKOKWIM_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21766')
+
+See code 21765 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Valdez-Cordova
+--------------------------------------
+| Extent: USA - Alaska - Valdez-Cordova
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_VALDEZ_CORDOVA)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21767')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_VALDEZ_CORDOVA)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21767')
+
+See code 21768 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Valdez-Cordova (ft)
+-------------------------------------------
+| Extent: USA - Alaska - Valdez-Cordova
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_VALDEZ_CORDOVA_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21768')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_VALDEZ_CORDOVA_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21768')
+
+See code 21767 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Wevok
+-----------------------------
+| Extent: USA - Alaska - Wevok
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_WEVOK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21769')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_WEVOK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21769')
+
+See code 21770 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Wevok (ft)
+----------------------------------
+| Extent: USA - Alaska - Wevok
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_WEVOK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21770')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_WEVOK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21770')
+
+See code 21769 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Yakutat
+-------------------------------
+| Extent: USA - Alaska - Yakutat
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_YAKUTAT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21771')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_YAKUTAT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21771')
+
+See code 21772 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Yakutat (ft)
+------------------------------------
+| Extent: USA - Alaska - Yakutat
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_YAKUTAT_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21772')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_YAKUTAT_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21772')
+
+See code 21771 for equivalent CRS in meters.
+
+NATRF2022e2020 / Alaska Yukon Flats
+-----------------------------------
+| Extent: USA - Alaska - Yukon Flats
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_YUKON_FLATS)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21681')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_YUKON_FLATS)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21681')
+
+See code 21682 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Alaska Yukon Flats (ft)
+----------------------------------------
+| Extent: USA - Alaska - Yukon Flats
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_YUKON_FLATS_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21682')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ALASKA_YUKON_FLATS_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21682')
+
+See code 21681 for equivalent CRS in meters.
+
 NATRF2022e2020 / Arizona
 ------------------------
 | Extent: USA - Arizona
@@ -47611,6 +49157,916 @@ NATRF2022e2020 / Colorado (ft)
 
 See code 21989 for equivalent CRS in meters.
 
+NATRF2022e2020 / Colorado Baca
+------------------------------
+| Extent: USA - Colorado - Baca county; Las Animas county east of approximately 103°24'W
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_BACA)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22067')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_BACA)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22067')
+
+See code 22068 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Baca (ft)
+-----------------------------------
+| Extent: USA - Colorado - Baca county; Las Animas county east of approximately 103°24'W
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_BACA_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22068')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_BACA_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22068')
+
+See code 22067 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Cheesman
+----------------------------------
+| Extent: USA - Colorado - Cheesman
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_CHEESMAN)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22035')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_CHEESMAN)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22035')
+
+See code 22036 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Cheesman (ft)
+---------------------------------------
+| Extent: USA - Colorado - Cheesman
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_CHEESMAN_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22036')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_CHEESMAN_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22036')
+
+See code 22035 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Dillon
+--------------------------------
+| Extent: USA - Colorado - Summit county
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_DILLON)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22019')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_DILLON)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22019')
+
+See code 22020 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Dillon (ft)
+-------------------------------------
+| Extent: USA - Colorado - Summit county
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_DILLON_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22020')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_DILLON_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22020')
+
+See code 22019 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Douglas
+---------------------------------
+| Extent: USA - Colorado - Douglas
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_DOUGLAS)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22045')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_DOUGLAS)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22045')
+
+See code 22046 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Douglas (ft)
+--------------------------------------
+| Extent: USA - Colorado - Douglas
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_DOUGLAS_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22046')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_DOUGLAS_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22046')
+
+See code 22045 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Eagle
+-------------------------------
+| Extent: USA - Colorado - Eagle
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_EAGLE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22021')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_EAGLE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22021')
+
+See code 22022 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Eagle (ft)
+------------------------------------
+| Extent: USA - Colorado - Eagle
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_EAGLE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22022')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_EAGLE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22022')
+
+See code 22021 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Elbert
+--------------------------------
+| Extent: USA - Colorado - Elbert
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_ELBERT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22047')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_ELBERT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22047')
+
+See code 22048 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Elbert (ft)
+-------------------------------------
+| Extent: USA - Colorado - Elbert
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_ELBERT_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22048')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_ELBERT_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22048')
+
+See code 22047 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Evergreen
+-----------------------------------
+| Extent: USA - Colorado - Evergreen
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_EVERGREEN)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22029')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_EVERGREEN)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22029')
+
+See code 22030 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Evergreen (ft)
+----------------------------------------
+| Extent: USA - Colorado - Evergreen
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_EVERGREEN_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22030')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_EVERGREEN_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22030')
+
+See code 22029 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Fort Morgan
+-------------------------------------
+| Extent: USA - Colorado - Fort Morgan
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_FORT_MORGAN)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22051')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_FORT_MORGAN)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22051')
+
+See code 22052 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Fort Morgan (ft)
+------------------------------------------
+| Extent: USA - Colorado - Fort Morgan
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_FORT_MORGAN_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22052')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_FORT_MORGAN_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22052')
+
+See code 22051 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Four Corners
+--------------------------------------
+| Extent: USA - Colorado - Four Corners
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_FOUR_CORNERS)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22005')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_FOUR_CORNERS)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22005')
+
+See code 22006 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Four Corners (ft)
+-------------------------------------------
+| Extent: USA - Colorado - Four Corners
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_FOUR_CORNERS_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22006')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_FOUR_CORNERS_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22006')
+
+See code 22005 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Front Range North
+-------------------------------------------
+| Extent: USA - Colorado - Front Range North
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_FRONT_RANGE_NORTH)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22053')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_FRONT_RANGE_NORTH)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22053')
+
+See code 22054 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Front Range North (ft)
+------------------------------------------------
+| Extent: USA - Colorado - Front Range North
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_FRONT_RANGE_NORTH_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22054')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_FRONT_RANGE_NORTH_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22054')
+
+See code 22053 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Glade Park
+------------------------------------
+| Extent: USA - Colorado - Glade Park
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_GLADE_PARK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21995')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_GLADE_PARK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21995')
+
+See code 21996 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Glade Park (ft)
+-----------------------------------------
+| Extent: USA - Colorado - Glade Park
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_GLADE_PARK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21996')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_GLADE_PARK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21996')
+
+See code 21995 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Grand Valley
+--------------------------------------
+| Extent: USA - Colorado - Grand Valley
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_GRAND_VALLEY)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21993')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_GRAND_VALLEY)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21993')
+
+See code 21994 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Grand Valley (ft)
+-------------------------------------------
+| Extent: USA - Colorado - Grand Valley
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_GRAND_VALLEY_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21994')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_GRAND_VALLEY_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21994')
+
+See code 21993 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Gunnison
+----------------------------------
+| Extent: USA - Colorado - Gunnison
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_GUNNISON)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22011')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_GUNNISON)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22011')
+
+See code 22012 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Gunnison (ft)
+---------------------------------------
+| Extent: USA - Colorado - Gunnison
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_GUNNISON_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22012')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_GUNNISON_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22012')
+
+See code 22011 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Kit Carson
+------------------------------------
+| Extent: USA - Colorado - counties of Cheyenne; Kit Carson
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_KIT_CARSON)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22063')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_KIT_CARSON)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22063')
+
+See code 22064 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Kit Carson (ft)
+-----------------------------------------
+| Extent: USA - Colorado - counties of Cheyenne; Kit Carson
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_KIT_CARSON_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22064')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_KIT_CARSON_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22064')
+
+See code 22063 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Lamar
+-------------------------------
+| Extent: USA - Colorado - counties of Bent; Crowley; Kiowa; Otero; Prowers
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_LAMAR)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22065')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_LAMAR)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22065')
+
+See code 22066 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Lamar (ft)
+------------------------------------
+| Extent: USA - Colorado - counties of Bent; Crowley; Kiowa; Otero; Prowers
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_LAMAR_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22066')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_LAMAR_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22066')
+
+See code 22065 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Lincoln
+---------------------------------
+| Extent: USA - Colorado - Lincoln county
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_LINCOLN)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22061')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_LINCOLN)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22061')
+
+See code 22062 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Lincoln (ft)
+--------------------------------------
+| Extent: USA - Colorado - Lincoln county
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_LINCOLN_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22062')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_LINCOLN_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22062')
+
+See code 22061 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Metro Denver
+--------------------------------------
+| Extent: USA - Colorado - metropolitan Denver
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_METRO_DENVER)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22049')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_METRO_DENVER)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22049')
+
+See code 22050 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Metro Denver (ft)
+-------------------------------------------
+| Extent: USA - Colorado - metropolitan Denver
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_METRO_DENVER_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22050')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_METRO_DENVER_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22050')
+
+See code 22049 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Montrose
+----------------------------------
+| Extent: USA - Colorado - Montrose
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_MONTROSE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22013')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_MONTROSE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22013')
+
+See code 22014 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Montrose (ft)
+---------------------------------------
+| Extent: USA - Colorado - Montrose
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_MONTROSE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22014')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_MONTROSE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22014')
+
+See code 22013 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado North Park
+------------------------------------
+| Extent: USA - Colorado - North Park
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_NORTH_PARK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22025')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_NORTH_PARK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22025')
+
+See code 22026 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado North Park (ft)
+-----------------------------------------
+| Extent: USA - Colorado - North Park
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_NORTH_PARK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22026')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_NORTH_PARK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22026')
+
+See code 22025 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Paradox
+---------------------------------
+| Extent: USA - Colorado - Paradox
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_PARADOX)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22003')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_PARADOX)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22003')
+
+See code 22004 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Paradox (ft)
+--------------------------------------
+| Extent: USA - Colorado - Paradox
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_PARADOX_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22004')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_PARADOX_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22004')
+
+See code 22003 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Pikes Peak
+------------------------------------
+| Extent: USA - Colorado - Pikes Peak
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_PIKES_PEAK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22043')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_PIKES_PEAK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22043')
+
+See code 22044 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Pikes Peak (ft)
+-----------------------------------------
+| Extent: USA - Colorado - Pikes Peak
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_PIKES_PEAK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22044')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_PIKES_PEAK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22044')
+
+See code 22043 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Roaring Fork
+--------------------------------------
+| Extent: USA - Colorado - Roaring Fork
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_ROARING_FORK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22017')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_ROARING_FORK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22017')
+
+See code 22018 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Roaring Fork (ft)
+-------------------------------------------
+| Extent: USA - Colorado - Roaring Fork
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_ROARING_FORK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22018')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_ROARING_FORK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22018')
+
+See code 22017 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Rocky Mountain
+----------------------------------------
+| Extent: USA - Colorado - Rocky Mountain
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_ROCKY_MOUNTAIN)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22027')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_ROCKY_MOUNTAIN)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22027')
+
+See code 22028 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Rocky Mountain (ft)
+---------------------------------------------
+| Extent: USA - Colorado - Rocky Mountain
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_ROCKY_MOUNTAIN_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22028')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_ROCKY_MOUNTAIN_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22028')
+
+See code 22027 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado San Juan
+----------------------------------
+| Extent: USA - Colorado - counties of Archuleta; La Plata
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SAN_JUAN)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22007')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SAN_JUAN)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22007')
+
+See code 22008 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado San Juan (ft)
+---------------------------------------
+| Extent: USA - Colorado - counties of Archuleta; La Plata
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SAN_JUAN_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22008')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SAN_JUAN_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22008')
+
+See code 22007 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado San Luis Valley
+-----------------------------------------
+| Extent: USA - Colorado - San Luis Valley
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SAN_LUIS_VALLEY)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22009')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SAN_LUIS_VALLEY)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22009')
+
+See code 22010 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado San Luis Valley (ft)
+----------------------------------------------
+| Extent: USA - Colorado - San Luis Valley
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SAN_LUIS_VALLEY_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22010')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SAN_LUIS_VALLEY_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22010')
+
+See code 22009 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Sangre De Cristo
+------------------------------------------
+| Extent: USA - Colorado - Huerfano county; Las Animas county west of approximately 103°24'W
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SANGRE_DE_CRISTO)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22041')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SANGRE_DE_CRISTO)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22041')
+
+See code 22042 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Sangre De Cristo (ft)
+-----------------------------------------------
+| Extent: USA - Colorado - Huerfano county; Las Animas county west of approximately 103°24'W
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SANGRE_DE_CRISTO_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22042')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SANGRE_DE_CRISTO_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22042')
+
+See code 22041 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado South Park
+------------------------------------
+| Extent: USA - Colorado - South Park
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SOUTH_PARK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22037')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SOUTH_PARK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22037')
+
+See code 22038 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado South Park (ft)
+-----------------------------------------
+| Extent: USA - Colorado - South Park
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SOUTH_PARK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22038')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_SOUTH_PARK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22038')
+
+See code 22037 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Steamboat
+-----------------------------------
+| Extent: USA - Colorado - Steamboat
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_STEAMBOAT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22023')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_STEAMBOAT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22023')
+
+See code 22024 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Steamboat (ft)
+----------------------------------------
+| Extent: USA - Colorado - Steamboat
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_STEAMBOAT_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22024')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_STEAMBOAT_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22024')
+
+See code 22023 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Sterling
+----------------------------------
+| Extent: USA - Colorado - counties of Logan; Phillips; Sedgwick. Weld county east of approximately 103°54'W
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_STERLING)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22055')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_STERLING)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22055')
+
+See code 22056 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Sterling (ft)
+---------------------------------------
+| Extent: USA - Colorado - counties of Logan; Phillips; Sedgwick. Weld county east of approximately 103°54'W
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_STERLING_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22056')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_STERLING_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22056')
+
+See code 22055 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Uncompahgre
+-------------------------------------
+| Extent: USA - Colorado - Uncompahgre
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_UNCOMPAHGRE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21997')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_UNCOMPAHGRE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21997')
+
+See code 21998 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Uncompahgre (ft)
+------------------------------------------
+| Extent: USA - Colorado - Uncompahgre
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_UNCOMPAHGRE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21998')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_UNCOMPAHGRE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21998')
+
+See code 21997 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Washington
+------------------------------------
+| Extent: USA - Colorado - Washington county
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_WASHINGTON)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22057')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_WASHINGTON)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22057')
+
+See code 22058 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Washington (ft)
+-----------------------------------------
+| Extent: USA - Colorado - Washington county
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_WASHINGTON_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22058')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_WASHINGTON_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22058')
+
+See code 22057 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado West Elk
+----------------------------------
+| Extent: USA - Colorado - West Elk
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_WEST_ELK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22015')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_WEST_ELK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22015')
+
+See code 22016 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado West Elk (ft)
+---------------------------------------
+| Extent: USA - Colorado - West Elk
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_WEST_ELK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22016')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_WEST_ELK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22016')
+
+See code 22015 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Wet Mountain Valley
+---------------------------------------------
+| Extent: USA - Colorado - Wet Mountain Valley
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_WET_MOUNTAIN_VALLEY)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22039')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_WET_MOUNTAIN_VALLEY)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22039')
+
+See code 22040 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Wet Mountain Valley (ft)
+--------------------------------------------------
+| Extent: USA - Colorado - Wet Mountain Valley
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_WET_MOUNTAIN_VALLEY_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22040')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_WET_MOUNTAIN_VALLEY_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22040')
+
+See code 22039 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Yampa
+-------------------------------
+| Extent: USA - Colorado - Yampa
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_YAMPA)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21991')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_YAMPA)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21991')
+
+See code 21992 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Yampa (ft)
+------------------------------------
+| Extent: USA - Colorado - Yampa
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_YAMPA_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21992')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_YAMPA_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21992')
+
+See code 21991 for equivalent CRS in meters.
+
+NATRF2022e2020 / Colorado Yuma
+------------------------------
+| Extent: USA - Colorado - Yuma county
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_YUMA)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22059')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_YUMA)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22059')
+
+See code 22060 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Colorado Yuma (ft)
+-----------------------------------
+| Extent: USA - Colorado - Yuma county
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_YUMA_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22060')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_COLORADO_YUMA_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22060')
+
+See code 22059 for equivalent CRS in meters.
+
 NATRF2022e2020 / Connecticut
 ----------------------------
 | Extent: USA - Connecticut
@@ -47662,6 +50118,32 @@ NATRF2022e2020 / Delaware (ft)
     CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22072')
 
 See code 22071 for equivalent CRS in meters.
+
+NATRF2022e2020 / District of Columbia
+-------------------------------------
+| Extent: USA - Washington DC metropolitan area between 38°24'N and 39°25'N and between 77°50'W and 76°40'W: District of Columbia; Maryland - counties of Charles, Frederick (southern part), Montgomery and Prince Georges; Virginia - cities of Alexandria, Fairfax, Falls Church, Manassas and Manassas Park, counties of Arlington, Culpeper (eastern part), Fairfax, Fauquier (eastern part), Loudoun, Prince William, Stafford (northern part); West Virginia - Jefferson county (eastern part)
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_DISTRICT_OF_COLUMBIA)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22073')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_DISTRICT_OF_COLUMBIA)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22073')
+
+See code 22074 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / District of Columbia (ft)
+------------------------------------------
+| Extent: USA - Washington DC metropolitan area between 38°24'N and 39°25'N and between 77°50'W and 76°40'W: District of Columbia; Maryland - counties of Charles, Frederick (southern part), Montgomery and Prince Georges; Virginia - cities of Alexandria, Fairfax, Falls Church, Manassas and Manassas Park, counties of Arlington, Culpeper (eastern part), Fairfax, Fauquier (eastern part), Loudoun, Prince William, Stafford (northern part); West Virginia - Jefferson county (eastern part)
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_DISTRICT_OF_COLUMBIA_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::22074')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_DISTRICT_OF_COLUMBIA_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::22074')
+
+See code 22073 for equivalent CRS in meters.
 
 NATRF2022e2020 / Florida
 ------------------------

@@ -1,0 +1,19 @@
+<?php
+
+/**
+ * PHPCoord.
+ *
+ * @author Doug Wright
+ */
+declare(strict_types=1);
+use PHPCoord\UnitOfMeasure\UnitOfMeasureFactory;
+
+/** @internal */ return [
+    'latitudeOfProjectionCentre' => UnitOfMeasureFactory::makeUnit(52.21, 'urn:ogc:def:uom:EPSG::9110'),
+    'longitudeOfProjectionCentre' => UnitOfMeasureFactory::makeUnit(176.0, 'urn:ogc:def:uom:EPSG::9110'),
+    'azimuthAtProjectionCentre' => UnitOfMeasureFactory::makeUnit(-74.0, 'urn:ogc:def:uom:EPSG::9110'),
+    'angleFromRectifiedToSkewGrid' => UnitOfMeasureFactory::makeUnit(-74.0, 'urn:ogc:def:uom:EPSG::9110'),
+    'scaleFactorAtProjectionCentre' => UnitOfMeasureFactory::makeUnit(1.000005, 'urn:ogc:def:uom:EPSG::9201'),
+    'eastingAtProjectionCentre' => UnitOfMeasureFactory::makeUnit(1295400.0, 'urn:ogc:def:uom:EPSG::9001'),
+    'northingAtProjectionCentre' => UnitOfMeasureFactory::makeUnit(914400.0, 'urn:ogc:def:uom:EPSG::9001'),
+];

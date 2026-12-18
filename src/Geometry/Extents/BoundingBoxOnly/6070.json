@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6070",
+    "title": "North America/USA - Alaska - Tupikchak",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-164.04, 67.89], [-160.65, 67.89], [-160.65, 69.67999999999999], [-164.04, 69.67999999999999], [-164.04, 67.89]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6161",
+    "title": "North America/USA - Colorado - San Juan",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-108.49, 36.89], [-106.37, 36.89], [-106.37, 37.75], [-108.49, 37.75], [-108.49, 36.89]
+        ]
+    ]
+}

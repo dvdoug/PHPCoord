@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6032",
+    "title": "North America/USA - Alaska - Fairbanks",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-153.10999999999999, 64.15], [-140.9, 64.15], [-140.9, 66.1], [-153.10999999999999, 66.1], [-153.10999999999999, 64.15]
+        ]
+    ]
+}

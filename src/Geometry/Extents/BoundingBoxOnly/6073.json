@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6073",
+    "title": "North America/USA - Alaska - Wevok",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-166.47, 66.89], [-160.3, 66.89], [-160.3, 69.16999999999999], [-166.47, 69.16999999999999], [-166.47, 66.89]
+        ]
+    ]
+}

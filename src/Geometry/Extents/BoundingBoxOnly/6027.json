@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6027",
+    "title": "North America/USA - Alaska - Southwest",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-167.67, 58.23], [-155.9, 58.23], [-155.9, 61.1], [-167.67, 61.1], [-167.67, 58.23]
+        ]
+    ]
+}

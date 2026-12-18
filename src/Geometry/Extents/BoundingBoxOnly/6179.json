@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6179",
+    "title": "North America/USA - Colorado - Elbert",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-104.77, 38.76], [-103.60000000000001, 38.76], [-103.60000000000001, 39.85], [-104.77, 39.85], [-104.77, 38.76]
+        ]
+    ]
+}

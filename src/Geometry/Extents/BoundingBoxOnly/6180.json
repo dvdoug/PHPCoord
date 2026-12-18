@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6180",
+    "title": "North America/USA - Colorado - Metro Denver",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-105.39, 39.379999999999995], [-104.25, 39.379999999999995], [-104.25, 40.11], [-105.39, 40.11], [-105.39, 39.379999999999995]
+        ]
+    ]
+}

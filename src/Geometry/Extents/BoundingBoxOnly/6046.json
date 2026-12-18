@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6046",
+    "title": "North America/USA - Alaska - Chitina-McCarthy",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-145.04999999999998, 60.89], [-141.79, 60.89], [-141.79, 62], [-145.04999999999998, 62], [-145.04999999999998, 60.89]
+        ]
+    ]
+}

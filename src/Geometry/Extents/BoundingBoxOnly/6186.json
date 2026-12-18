@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6186",
+    "title": "North America/USA - Colorado - Lincoln",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-104.16, 38.41], [-103.05000000000001, 38.41], [-103.05000000000001, 39.67], [-104.16, 39.67], [-104.16, 38.41]
+        ]
+    ]
+}

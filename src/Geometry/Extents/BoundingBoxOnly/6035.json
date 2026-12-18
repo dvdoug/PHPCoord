@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6035",
+    "title": "North America/USA - Alaska - Yukon Flats",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-153.10999999999999, 65.89], [-140.9, 65.89], [-140.9, 68.61], [-153.10999999999999, 68.61], [-153.10999999999999, 65.89]
+        ]
+    ]
+}

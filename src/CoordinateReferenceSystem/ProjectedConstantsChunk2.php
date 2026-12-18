@@ -12,374 +12,6 @@ namespace PHPCoord\CoordinateReferenceSystem;
 trait ProjectedConstantsChunk2
 {
     /**
-     * NAD27 / MTQ Lambert
-     * Extent: Canada - Quebec
-     * Replaced by NAD83 / MTQ Lambert (CRS code 3798).
-     */
-    public const EPSG_NAD27_MTQ_LAMBERT = 'urn:ogc:def:crs:EPSG::3797';
-
-    /**
-     * NAD27 / Nebraska North
-     * Extent: USA - Nebraska - counties of Antelope; Blaine; Box Butte; Boyd; Brown; Burt; Cedar; Cherry; Cuming;
-     * Dakota; Dawes; Dixon; Garfield; Grant; Holt; Hooker; Keya Paha; Knox; Loup; Madison; Pierce; Rock; Sheridan;
-     * Sioux; Stanton; Thomas; Thurston; Wayne; Wheeler.
-     */
-    public const EPSG_NAD27_NEBRASKA_NORTH = 'urn:ogc:def:crs:EPSG::32005';
-
-    /**
-     * NAD27 / Nebraska South
-     * Extent: USA - Nebraska - counties of Adams; Arthur; Banner; Boone; Buffalo; Butler; Cass; Chase; Cheyenne; Clay;
-     * Colfax; Custer; Dawson; Deuel; Dodge; Douglas; Dundy; Fillmore; Franklin; Frontier; Furnas; Gage; Garden;
-     * Gosper; Greeley; Hall; Hamilton; Harlan; Hayes; Hitchcock; Howard; Jefferson; Johnson; Kearney; Keith; Kimball;
-     * Lancaster; Lincoln; Logan; McPherson; Merrick; Morrill; Nance; Nemaha; Nuckolls; Otoe; Pawnee; Perkins; Phelps;
-     * Platte; Polk; Red Willow; Richardson; Saline; Sarpy; Saunders; Scotts Bluff; Seward; Sherman; Thayer; Valley;
-     * Washington; Webster; York.
-     */
-    public const EPSG_NAD27_NEBRASKA_SOUTH = 'urn:ogc:def:crs:EPSG::32006';
-
-    /**
-     * NAD27 / Nevada Central
-     * Extent: USA - Nevada - counties of Lander; Nye.
-     */
-    public const EPSG_NAD27_NEVADA_CENTRAL = 'urn:ogc:def:crs:EPSG::32008';
-
-    /**
-     * NAD27 / Nevada East
-     * Extent: USA - Nevada - counties of Clark; Elko; Eureka; Lincoln; White Pine.
-     */
-    public const EPSG_NAD27_NEVADA_EAST = 'urn:ogc:def:crs:EPSG::32007';
-
-    /**
-     * NAD27 / Nevada West
-     * Extent: USA - Nevada - counties of Churchill; Douglas; Esmeralda; Humboldt; Lyon; Mineral; Pershing; Storey;
-     * Washoe.
-     */
-    public const EPSG_NAD27_NEVADA_WEST = 'urn:ogc:def:crs:EPSG::32009';
-
-    /**
-     * NAD27 / New Brunswick Stereographic (NAD27)
-     * Extent: Canada - New Brunswick
-     * In use until 1979 when replaced by ATS77 / NB Stereographic (CRS code 2200).
-     */
-    public const EPSG_NAD27_NEW_BRUNSWICK_STEREOGRAPHIC_NAD27 = 'urn:ogc:def:crs:EPSG::5588';
-
-    /**
-     * NAD27 / New Hampshire
-     * Extent: USA - New Hampshire.
-     */
-    public const EPSG_NAD27_NEW_HAMPSHIRE = 'urn:ogc:def:crs:EPSG::32010';
-
-    /**
-     * NAD27 / New Jersey
-     * Extent: USA - New Jersey.
-     */
-    public const EPSG_NAD27_NEW_JERSEY = 'urn:ogc:def:crs:EPSG::32011';
-
-    /**
-     * NAD27 / New Mexico Central
-     * Extent: USA - New Mexico - counties of Bernalillo; Dona Ana; Lincoln; Los Alamos; Otero; Rio Arriba; Sandoval;
-     * Santa Fe; Socorro; Taos; Torrance.
-     */
-    public const EPSG_NAD27_NEW_MEXICO_CENTRAL = 'urn:ogc:def:crs:EPSG::32013';
-
-    /**
-     * NAD27 / New Mexico East
-     * Extent: USA - New Mexico - counties of Chaves; Colfax; Curry; De Baca; Eddy; Guadalupe; Harding; Lea; Mora;
-     * Quay; Roosevelt; San Miguel; Union.
-     */
-    public const EPSG_NAD27_NEW_MEXICO_EAST = 'urn:ogc:def:crs:EPSG::32012';
-
-    /**
-     * NAD27 / New Mexico West
-     * Extent: USA - New Mexico - counties of Catron; Cibola; Grant; Hidalgo; Luna; McKinley; San Juan; Sierra;
-     * Valencia.
-     */
-    public const EPSG_NAD27_NEW_MEXICO_WEST = 'urn:ogc:def:crs:EPSG::32014';
-
-    /**
-     * NAD27 / New York Central
-     * Extent: USA - New York - counties of Broome; Cayuga; Chemung; Chenango; Cortland; Jefferson; Lewis; Madison;
-     * Oneida; Onondaga; Ontario; Oswego; Schuyler; Seneca; Steuben; Tioga; Tompkins; Wayne; Yates.
-     */
-    public const EPSG_NAD27_NEW_YORK_CENTRAL = 'urn:ogc:def:crs:EPSG::32016';
-
-    /**
-     * NAD27 / New York East
-     * Extent: USA - New York mainland - counties of Albany; Clinton; Columbia; Delaware; Dutchess; Essex; Franklin;
-     * Fulton; Greene; Hamilton; Herkimer; Montgomery; Orange; Otsego; Putnam; Rensselaer; Rockland; Saratoga;
-     * Schenectady; Schoharie; St Lawrence; Sullivan; Ulster; Warren; Washington; Westchester.
-     */
-    public const EPSG_NAD27_NEW_YORK_EAST = 'urn:ogc:def:crs:EPSG::32015';
-
-    /**
-     * NAD27 / New York Long Island
-     * Extent: USA - New York - counties of Bronx; Kings; Nassau; New York; Queens; Richmond; Suffolk.
-     */
-    public const EPSG_NAD27_NEW_YORK_LONG_ISLAND = 'urn:ogc:def:crs:EPSG::4456';
-
-    /**
-     * NAD27 / New York West
-     * Extent: USA - New York - counties of Allegany; Cattaraugus; Chautauqua; Erie; Genesee; Livingston; Monroe;
-     * Niagara; Orleans; Wyoming.
-     */
-    public const EPSG_NAD27_NEW_YORK_WEST = 'urn:ogc:def:crs:EPSG::32017';
-
-    /**
-     * NAD27 / North Carolina
-     * Extent: USA - North Carolina.
-     */
-    public const EPSG_NAD27_NORTH_CAROLINA = 'urn:ogc:def:crs:EPSG::32019';
-
-    /**
-     * NAD27 / North Dakota North
-     * Extent: USA - North Dakota - counties of Benson; Bottineau; Burke; Cavalier; Divide; Eddy; Foster; Grand Forks;
-     * Griggs; McHenry; McKenzie; McLean; Mountrial; Nelson; Pembina; Pierce; Ramsey; Renville; Rolette; Sheridan;
-     * Steele; Towner; Traill; Walsh; Ward; Wells; Williams.
-     */
-    public const EPSG_NAD27_NORTH_DAKOTA_NORTH = 'urn:ogc:def:crs:EPSG::32020';
-
-    /**
-     * NAD27 / North Dakota South
-     * Extent: USA - North Dakota - counties of Adams; Barnes; Billings; Bowman; Burleigh; Cass; Dickey; Dunn; Emmons;
-     * Golden Valley; Grant; Hettinger; Kidder; LaMoure; Logan; McIntosh; Mercer; Morton; Oliver; Ransom; Richland;
-     * Sargent; Sioux; Slope; Stark; Stutsman.
-     */
-    public const EPSG_NAD27_NORTH_DAKOTA_SOUTH = 'urn:ogc:def:crs:EPSG::32021';
-
-    /**
-     * NAD27 / Ohio North
-     * Extent: USA - Ohio - counties of Allen;Ashland; Ashtabula; Auglaize; Carroll; Columbiana; Coshocton; Crawford;
-     * Cuyahoga; Defiance; Delaware; Erie; Fulton; Geauga; Hancock; Hardin; Harrison; Henry; Holmes; Huron; Jefferson;
-     * Knox; Lake; Logan; Lorain; Lucas; Mahoning; Marion; Medina; Mercer; Morrow; Ottawa; Paulding; Portage; Putnam;
-     * Richland; Sandusky; Seneca; Shelby; Stark; Summit; Trumbull; Tuscarawas; Union; Van Wert; Wayne; Williams; Wood;
-     * Wyandot.
-     */
-    public const EPSG_NAD27_OHIO_NORTH = 'urn:ogc:def:crs:EPSG::32022';
-
-    /**
-     * NAD27 / Ohio South
-     * Extent: USA - Ohio - counties of Adams; Athens; Belmont; Brown; Butler; Champaign; Clark; Clermont; Clinton;
-     * Darke; Fairfield; Fayette; Franklin; Gallia; Greene; Guernsey; Hamilton; Highland; Hocking; Jackson; Lawrence;
-     * Licking; Madison; Meigs; Miami; Monroe; Montgomery; Morgan; Muskingum; Noble; Perry; Pickaway; Pike; Preble;
-     * Ross; Scioto; Vinton; Warren; Washington.
-     */
-    public const EPSG_NAD27_OHIO_SOUTH = 'urn:ogc:def:crs:EPSG::32023';
-
-    /**
-     * NAD27 / Oklahoma North
-     * Extent: USA - Oklahoma - counties of Adair; Alfalfa; Beaver; Blaine; Canadian; Cherokee; Cimarron; Craig; Creek;
-     * Custer; Delaware; Dewey; Ellis; Garfield; Grant; Harper; Kay; Kingfisher; Lincoln; Logan; Major; Mayes;
-     * Muskogee; Noble; Nowata; Okfuskee; Oklahoma; Okmulgee; Osage; Ottawa; Pawnee; Payne; Roger Mills; Rogers;
-     * Sequoyah; Texas; Tulsa; Wagoner; Washington; Woods; Woodward.
-     */
-    public const EPSG_NAD27_OKLAHOMA_NORTH = 'urn:ogc:def:crs:EPSG::32024';
-
-    /**
-     * NAD27 / Oklahoma South
-     * Extent: USA - Oklahoma - counties of Atoka; Beckham; Bryan; Caddo; Carter; Choctaw; Cleveland; Coal; Comanche;
-     * Cotton; Garvin; Grady; Greer; Harmon; Haskell; Hughes; Jackson; Jefferson; Johnston; Kiowa; Latimer; Le Flore;
-     * Love; Marshall; McClain; McCurtain; McIntosh; Murray; Pittsburg; Pontotoc; Pottawatomie; Pushmataha; Seminole;
-     * Stephens; Tillman; Washita.
-     */
-    public const EPSG_NAD27_OKLAHOMA_SOUTH = 'urn:ogc:def:crs:EPSG::32025';
-
-    /**
-     * NAD27 / Oregon North
-     * Extent: USA - Oregon - counties of Baker; Benton; Clackamas; Clatsop; Columbia; Gilliam; Grant; Hood River;
-     * Jefferson; Lincoln; Linn; Marion; Morrow; Multnomah; Polk; Sherman; Tillamook; Umatilla; Union; Wallowa; Wasco;
-     * Washington; Wheeler; Yamhill.
-     */
-    public const EPSG_NAD27_OREGON_NORTH = 'urn:ogc:def:crs:EPSG::32026';
-
-    /**
-     * NAD27 / Oregon South
-     * Extent: USA - Oregon - counties of Coos; Crook; Curry; Deschutes; Douglas; Harney; Jackson; Josephine; Klamath;
-     * Lake; Lane; Malheur.
-     */
-    public const EPSG_NAD27_OREGON_SOUTH = 'urn:ogc:def:crs:EPSG::32027';
-
-    /**
-     * NAD27 / Pennsylvania North
-     * Extent: USA - Pennsylvania - counties of Bradford; Cameron; Carbon; Centre; Clarion; Clearfield; Clinton;
-     * Columbia; Crawford; Elk; Erie; Forest; Jefferson; Lackawanna; Luzerne; Lycoming; McKean; Mercer; Monroe;
-     * Montour; Northumberland; Pike; Potter; Sullivan; Susquehanna; Tioga; Union; Venango; Warren; Wayne; Wyoming.
-     */
-    public const EPSG_NAD27_PENNSYLVANIA_NORTH = 'urn:ogc:def:crs:EPSG::32028';
-
-    /**
-     * NAD27 / Pennsylvania South
-     * Extent: USA - Pennsylvania - counties of Adams; Allegheny; Armstrong; Beaver; Bedford; Berks; Blair; Bucks;
-     * Butler; Cambria; Chester; Cumberland; Dauphin; Delaware; Fayette; Franklin; Fulton; Greene; Huntingdon; Indiana;
-     * Juniata; Lancaster; Lawrence; Lebanon; Lehigh; Mifflin; Montgomery; Northampton; Perry; Philadelphia;
-     * Schuylkill; Snyder; Somerset; Washington; Westmoreland; York.
-     */
-    public const EPSG_NAD27_PENNSYLVANIA_SOUTH = 'urn:ogc:def:crs:EPSG::4455';
-
-    /**
-     * NAD27 / Quebec Lambert
-     * Extent: Canada - Quebec
-     * Replaced by NAD27(CGQ77) / Quebec Lambert (code 2137) in 1977.
-     */
-    public const EPSG_NAD27_QUEBEC_LAMBERT = 'urn:ogc:def:crs:EPSG::32098';
-
-    /**
-     * NAD27 / Rhode Island
-     * Extent: USA - Rhode Island.
-     */
-    public const EPSG_NAD27_RHODE_ISLAND = 'urn:ogc:def:crs:EPSG::32030';
-
-    /**
-     * NAD27 / Shackleford
-     * Extent: USA - Texas
-     * Replaced by NAD83 / TSMS. Care: survey data in Texas uses the US survey foot, not the International foot used by
-     * this system.
-     */
-    public const EPSG_NAD27_SHACKLEFORD = 'urn:ogc:def:crs:EPSG::3080';
-
-    /**
-     * NAD27 / South Carolina North
-     * Extent: USA - South Carolina - counties of Abbeville; Anderson; Calhoun; Cherokee; Chester; Chesterfield;
-     * Darlington; Dillon; Edgefield; Fairfield; Florence; Greenville; Greenwood; Horry; Kershaw; Lancaster; Laurens;
-     * Lee; Lexington; Marion; Marlboro; McCormick; Newberry; Oconee; Pickens; Richland; Saluda; Spartanburg; Sumter;
-     * Union; York.
-     */
-    public const EPSG_NAD27_SOUTH_CAROLINA_NORTH = 'urn:ogc:def:crs:EPSG::32031';
-
-    /**
-     * NAD27 / South Carolina South
-     * Extent: USA - South Carolina - counties of Aiken; Allendale; Bamberg; Barnwell; Beaufort; Berkeley; Charleston;
-     * Clarendon; Colleton; Dorchester; Georgetown; Hampton; Jasper; Orangeburg; Williamsburg.
-     */
-    public const EPSG_NAD27_SOUTH_CAROLINA_SOUTH = 'urn:ogc:def:crs:EPSG::32033';
-
-    /**
-     * NAD27 / South Dakota North
-     * Extent: USA - South Dakota - counties of Beadle; Brookings; Brown; Butte; Campbell; Clark; Codington; Corson;
-     * Day; Deuel; Dewey; Edmunds; Faulk; Grant; Hamlin; Hand; Harding; Hyde; Kingsbury; Lawrence; Marshall; McPherson;
-     * Meade; Perkins; Potter; Roberts; Spink; Sully; Walworth; Ziebach.
-     */
-    public const EPSG_NAD27_SOUTH_DAKOTA_NORTH = 'urn:ogc:def:crs:EPSG::32034';
-
-    /**
-     * NAD27 / South Dakota South
-     * Extent: USA - South Dakota - counties of Aurora; Bennett; Bon Homme; Brule; Buffalo; Charles Mix; Clay; Custer;
-     * Davison; Douglas; Fall River; Gregory; Haakon; Hanson; Hughes; Hutchinson; Jackson; Jerauld; Jones; Lake;
-     * Lincoln; Lyman; McCook; Mellette; Miner; Minnehaha; Moody; Oglala Lakota; Pennington; Sanborn; Stanley; Todd;
-     * Tripp; Turner; Union; Yankton.
-     */
-    public const EPSG_NAD27_SOUTH_DAKOTA_SOUTH = 'urn:ogc:def:crs:EPSG::32035';
-
-    /**
-     * NAD27 / Tennessee
-     * Extent: USA - Tennessee.
-     */
-    public const EPSG_NAD27_TENNESSEE = 'urn:ogc:def:crs:EPSG::2204';
-
-    /**
-     * NAD27 / Texas Central
-     * Extent: USA - Texas - counties of Anderson; Angelina; Bastrop; Bell; Blanco; Bosque; Brazos; Brown; Burleson;
-     * Burnet; Cherokee; Coke; Coleman; Comanche; Concho; Coryell; Crane; Crockett; Culberson; Ector; El Paso; Falls;
-     * Freestone; Gillespie; Glasscock; Grimes; Hamilton; Hardin; Houston; Hudspeth; Irion; Jasper; Jeff Davis; Kimble;
-     * Lampasas; Lee; Leon; Liberty; Limestone; Llano; Loving; Madison; Mason; McCulloch; McLennan; Menard; Midland;
-     * Milam; Mills; Montgomery; Nacogdoches; Newton; Orange; Pecos; Polk; Reagan; Reeves; Robertson; Runnels; Sabine;
-     * San Augustine; San Jacinto; San Saba; Schleicher; Shelby; Sterling; Sutton; Tom Green; Travis; Trinity; Tyler;
-     * Upton; Walker; Ward; Washington; Williamson; Winkler.
-     */
-    public const EPSG_NAD27_TEXAS_CENTRAL = 'urn:ogc:def:crs:EPSG::32039';
-
-    /**
-     * NAD27 / Texas North
-     * Extent: USA - Texas - counties of: Armstrong; Briscoe; Carson; Castro; Childress; Collingsworth; Dallam; Deaf
-     * Smith; Donley; Gray; Hall; Hansford; Hartley; Hemphill; Hutchinson; Lipscomb; Moore; Ochiltree; Oldham; Parmer;
-     * Potter; Randall; Roberts; Sherman; Swisher; Wheeler.
-     */
-    public const EPSG_NAD27_TEXAS_NORTH = 'urn:ogc:def:crs:EPSG::32037';
-
-    /**
-     * NAD27 / Texas North Central
-     * Extent: USA - Texas - counties of: Andrews; Archer; Bailey; Baylor; Borden; Bowie; Callahan; Camp; Cass; Clay;
-     * Cochran; Collin; Cooke; Cottle; Crosby; Dallas; Dawson; Delta; Denton; Dickens; Eastland; Ellis; Erath; Fannin;
-     * Fisher; Floyd; Foard; Franklin; Gaines; Garza; Grayson; Gregg; Hale; Hardeman; Harrison; Haskell; Henderson;
-     * Hill; Hockley; Hood; Hopkins; Howard; Hunt; Jack; Johnson; Jones; Kaufman; Kent; King; Knox; Lamar; Lamb;
-     * Lubbock; Lynn; Marion; Martin; Mitchell; Montague; Morris; Motley; Navarro; Nolan; Palo Pinto; Panola; Parker;
-     * Rains; Red River; Rockwall; Rusk; Scurry; Shackelford; Smith; Somervell; Stephens; Stonewall; Tarrant; Taylor;
-     * Terry; Throckmorton; Titus; Upshur; Van Zandt; Wichita; Wilbarger; Wise; Wood; Yoakum; Young.
-     */
-    public const EPSG_NAD27_TEXAS_NORTH_CENTRAL = 'urn:ogc:def:crs:EPSG::32038';
-
-    /**
-     * NAD27 / Texas South
-     * Extent: USA - Texas - counties of Brooks; Cameron; Duval; Hidalgo; Jim Hogg; Jim Wells; Kenedy; Kleberg; Nueces;
-     * San Patricio; Starr; Webb; Willacy; Zapata. Gulf of Mexico outer continental shelf (GoM OCS) protraction areas:
-     * South Padre Island; North Padre Island; Mustang Island.
-     */
-    public const EPSG_NAD27_TEXAS_SOUTH = 'urn:ogc:def:crs:EPSG::32041';
-
-    /**
-     * NAD27 / Texas South Central
-     * Extent: USA - Texas - counties of Aransas; Atascosa; Austin; Bandera; Bee; Bexar; Brazoria; Brewster; Caldwell;
-     * Calhoun; Chambers; Colorado; Comal; De Witt; Dimmit; Edwards; Fayette; Fort Bend; Frio; Galveston; Goliad;
-     * Gonzales; Guadalupe; Harris; Hays; Jackson; Jefferson; Karnes; Kendall; Kerr; Kinney; La Salle; Lavaca; Live
-     * Oak; Matagorda; Maverick; McMullen; Medina; Presidio; Real; Refugio; Terrell; Uvalde; Val Verde; Victoria;
-     * Waller; Wharton; Wilson; Zavala. Gulf of Mexico outer continental shelf (GoM OCS) protraction areas: Matagorda
-     * Island; Brazos; Galveston; High Island, Sabine Pass (TX).
-     */
-    public const EPSG_NAD27_TEXAS_SOUTH_CENTRAL = 'urn:ogc:def:crs:EPSG::32040';
-
-    /**
-     * NAD27 / US National Atlas Equal Area
-     * Extent: USA
-     * Uses spherical projection formulas. USGS documentation describes sphere as derived from GRS80/WGS 84 ellipsoid
-     * but that actually used is Clarke 1866. For 1:1million and smaller scale maps there is no significant difference.
-     */
-    public const EPSG_NAD27_US_NATIONAL_ATLAS_EQUAL_AREA = 'urn:ogc:def:crs:EPSG::9311';
-
-    /**
-     * NAD27 / Utah Central
-     * Extent: USA - Utah - counties of Carbon; Duchesne; Emery; Grand; Juab; Millard; Salt Lake; Sanpete; Sevier;
-     * Tooele; Uintah; Utah; Wasatch.
-     */
-    public const EPSG_NAD27_UTAH_CENTRAL = 'urn:ogc:def:crs:EPSG::32043';
-
-    /**
-     * NAD27 / Utah North
-     * Extent: USA - Utah - counties of Box Elder; Cache; Daggett; Davis; Morgan; Rich; Summit; Weber.
-     */
-    public const EPSG_NAD27_UTAH_NORTH = 'urn:ogc:def:crs:EPSG::32042';
-
-    /**
-     * NAD27 / Utah South
-     * Extent: USA - Utah - counties of Beaver; Garfield; Iron; Kane; Piute; San Juan; Washington; Wayne.
-     */
-    public const EPSG_NAD27_UTAH_SOUTH = 'urn:ogc:def:crs:EPSG::32044';
-
-    /**
-     * NAD27 / UTM zone 10N
-     * Extent: North America - between 126°W and 120°W - onshore. Canada - British Columbia; Northwest Territories;
-     * Nunavut; Yukon. USA - California; Oregon; Washington.
-     */
-    public const EPSG_NAD27_UTM_ZONE_10N = 'urn:ogc:def:crs:EPSG::26710';
-
-    /**
-     * NAD27 / UTM zone 11N
-     * Extent: North America - between 120°W and 114°W - onshore. Canada - Alberta; British Columbia; Northwest
-     * Territories; Nunavut. Mexico. USA - California; Idaho; Nevada; Oregon; Washington
-     * In Mexico, replaced by Mexican Datum of 1993 / UTM zone 11N (code 4484). In Canada and USA, replaced by NAD83 /
-     * UTM zone 11N (code 26911).
-     */
-    public const EPSG_NAD27_UTM_ZONE_11N = 'urn:ogc:def:crs:EPSG::26711';
-
-    /**
-     * NAD27 / UTM zone 12N
-     * Extent: North America - between 114°W and 108°W. Canada - Alberta; Northwest Territories; Nunavut;
-     * Saskatchewan. Mexico. USA - Arizona; Colorado; Idaho; Montana; New Mexico; Utah; Wyoming. Onshore for Mexican
-     * Pacific and Canadian Arctic coasts
-     * In Mexico, replaced by Mexican Datum of 1993 / UTM zone 12N (code 4485). In Canada and USA, replaced by NAD83 /
-     * UTM zone 12N (code 26912).
-     */
-    public const EPSG_NAD27_UTM_ZONE_12N = 'urn:ogc:def:crs:EPSG::26712';
-
-    /**
      * NAD27 / UTM zone 13N
      * Extent: North America - between 108°W and 102°W. Canada - Northwest Territories; Nunavut; Saskatchewan.
      * Mexico. USA - Colorado; Montana; Nebraska; New Mexico; North Dakota; Oklahoma; South Dakota; Texas; Wyoming.
@@ -15172,4 +14804,862 @@ trait ProjectedConstantsChunk2
      * NAD83(HARN) / SPCS.
      */
     public const EPSG_NAD83_NSRS2007_NEW_HAMPSHIRE = 'urn:ogc:def:crs:EPSG::3613';
+
+    /**
+     * NAD83(NSRS2007) / New Hampshire (ftUS)
+     * Extent: USA - New Hampshire
+     * State law defines use of US survey feet. Federal definition is metric - see code 3613. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NEW_HAMPSHIRE_FTUS = 'urn:ogc:def:crs:EPSG::3614';
+
+    /**
+     * NAD83(NSRS2007) / New Jersey
+     * Extent: USA - New Jersey
+     * State law defines use of US survey feet. See code 3616 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NEW_JERSEY = 'urn:ogc:def:crs:EPSG::3615';
+
+    /**
+     * NAD83(NSRS2007) / New Jersey (ftUS)
+     * Extent: USA - New Jersey
+     * State law defines use of US survey feet. Federal definition is metric - see code 3615. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NEW_JERSEY_FTUS = 'urn:ogc:def:crs:EPSG::3616';
+
+    /**
+     * NAD83(NSRS2007) / New Mexico Central
+     * Extent: USA - New Mexico - counties of Bernalillo; Dona Ana; Lincoln; Los Alamos; Otero; Rio Arriba; Sandoval;
+     * Santa Fe; Socorro; Taos; Torrance; Valencia
+     * State law defines use of US survey feet. See code 3618 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NEW_MEXICO_CENTRAL = 'urn:ogc:def:crs:EPSG::3617';
+
+    /**
+     * NAD83(NSRS2007) / New Mexico Central (ftUS)
+     * Extent: USA - New Mexico - counties of Bernalillo; Dona Ana; Lincoln; Los Alamos; Otero; Rio Arriba; Sandoval;
+     * Santa Fe; Socorro; Taos; Torrance; Valencia
+     * State law defines use of US survey feet. Federal definition is metric - see code 3617. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NEW_MEXICO_CENTRAL_FTUS = 'urn:ogc:def:crs:EPSG::3618';
+
+    /**
+     * NAD83(NSRS2007) / New Mexico East
+     * Extent: USA - New Mexico - counties of Chaves; Colfax; Curry; De Baca; Eddy; Guadalupe; Harding; Lea; Mora;
+     * Quay; Roosevelt; San Miguel; Union
+     * State law defines use of US survey feet. See code 3620 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NEW_MEXICO_EAST = 'urn:ogc:def:crs:EPSG::3619';
+
+    /**
+     * NAD83(NSRS2007) / New Mexico East (ftUS)
+     * Extent: USA - New Mexico - counties of Chaves; Colfax; Curry; De Baca; Eddy; Guadalupe; Harding; Lea; Mora;
+     * Quay; Roosevelt; San Miguel; Union
+     * State law defines use of US survey feet. Federal definition is metric - see code 3619. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NEW_MEXICO_EAST_FTUS = 'urn:ogc:def:crs:EPSG::3620';
+
+    /**
+     * NAD83(NSRS2007) / New Mexico West
+     * Extent: USA - New Mexico - counties of Catron; Cibola; Grant; Hidalgo; Luna; McKinley; San Juan; Sierra
+     * State law defines use of US survey feet. See code 3622 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NEW_MEXICO_WEST = 'urn:ogc:def:crs:EPSG::3621';
+
+    /**
+     * NAD83(NSRS2007) / New Mexico West (ftUS)
+     * Extent: USA - New Mexico - counties of Catron; Cibola; Grant; Hidalgo; Luna; McKinley; San Juan; Sierra
+     * State law defines use of US survey feet. Federal definition is metric - see code 3621. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NEW_MEXICO_WEST_FTUS = 'urn:ogc:def:crs:EPSG::3622';
+
+    /**
+     * NAD83(NSRS2007) / New York Central
+     * Extent: USA - New York - counties of Broome; Cayuga; Chemung; Chenango; Cortland; Jefferson; Lewis; Madison;
+     * Oneida; Onondaga; Ontario; Oswego; Schuyler; Seneca; Steuben; Tioga; Tompkins; Wayne; Yates
+     * State law defines use of US survey feet. See code 3624 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NEW_YORK_CENTRAL = 'urn:ogc:def:crs:EPSG::3623';
+
+    /**
+     * NAD83(NSRS2007) / New York Central (ftUS)
+     * Extent: USA - New York - counties of Broome; Cayuga; Chemung; Chenango; Cortland; Jefferson; Lewis; Madison;
+     * Oneida; Onondaga; Ontario; Oswego; Schuyler; Seneca; Steuben; Tioga; Tompkins; Wayne; Yates
+     * State law defines use of US survey feet. Federal definition is metric - see code 3623. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NEW_YORK_CENTRAL_FTUS = 'urn:ogc:def:crs:EPSG::3624';
+
+    /**
+     * NAD83(NSRS2007) / New York East
+     * Extent: USA - New York mainland - counties of Albany; Clinton; Columbia; Delaware; Dutchess; Essex; Franklin;
+     * Fulton; Greene; Hamilton; Herkimer; Montgomery; Orange; Otsego; Putnam; Rensselaer; Rockland; Saratoga;
+     * Schenectady; Schoharie; St Lawrence; Sullivan; Ulster; Warren; Washington; Westchester
+     * State law defines use of US survey feet. See code 3626 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NEW_YORK_EAST = 'urn:ogc:def:crs:EPSG::3625';
+
+    /**
+     * NAD83(NSRS2007) / New York East (ftUS)
+     * Extent: USA - New York mainland - counties of Albany; Clinton; Columbia; Delaware; Dutchess; Essex; Franklin;
+     * Fulton; Greene; Hamilton; Herkimer; Montgomery; Orange; Otsego; Putnam; Rensselaer; Rockland; Saratoga;
+     * Schenectady; Schoharie; St Lawrence; Sullivan; Ulster; Warren; Washington; Westchester
+     * State law defines use of US survey feet. Federal definition is metric - see code 3625. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NEW_YORK_EAST_FTUS = 'urn:ogc:def:crs:EPSG::3626';
+
+    /**
+     * NAD83(NSRS2007) / New York Long Island
+     * Extent: USA - New York - counties of Bronx; Kings; Nassau; New York; Queens; Richmond; Suffolk
+     * State law defines use of US survey feet. See code 3628 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NEW_YORK_LONG_ISLAND = 'urn:ogc:def:crs:EPSG::3627';
+
+    /**
+     * NAD83(NSRS2007) / New York Long Island (ftUS)
+     * Extent: USA - New York - counties of Bronx; Kings; Nassau; New York; Queens; Richmond; Suffolk
+     * State law defines use of US survey feet. Federal definition is metric - see code 3627. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NEW_YORK_LONG_ISLAND_FTUS = 'urn:ogc:def:crs:EPSG::3628';
+
+    /**
+     * NAD83(NSRS2007) / New York West
+     * Extent: USA - New York - counties of Allegany; Cattaraugus; Chautauqua; Erie; Genesee; Livingston; Monroe;
+     * Niagara; Orleans; Wyoming
+     * State law defines use of US survey feet. See code 3630 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NEW_YORK_WEST = 'urn:ogc:def:crs:EPSG::3629';
+
+    /**
+     * NAD83(NSRS2007) / New York West (ftUS)
+     * Extent: USA - New York - counties of Allegany; Cattaraugus; Chautauqua; Erie; Genesee; Livingston; Monroe;
+     * Niagara; Orleans; Wyoming
+     * State law defines use of US survey feet. Federal definition is metric - see code 3629. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NEW_YORK_WEST_FTUS = 'urn:ogc:def:crs:EPSG::3630';
+
+    /**
+     * NAD83(NSRS2007) / North Carolina
+     * Extent: USA - North Carolina
+     * State law defines use of US survey feet. See CRS code 3632 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NORTH_CAROLINA = 'urn:ogc:def:crs:EPSG::3631';
+
+    /**
+     * NAD83(NSRS2007) / North Carolina (ftUS)
+     * Extent: USA - North Carolina
+     * State law defines use of US survey feet. Federal definition is metric - see CRS code 3631. Replaces NAD83(HARN)
+     * / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NORTH_CAROLINA_FTUS = 'urn:ogc:def:crs:EPSG::3632';
+
+    /**
+     * NAD83(NSRS2007) / North Dakota North
+     * Extent: USA - North Dakota - counties of Benson; Bottineau; Burke; Cavalier; Divide; Eddy; Foster; Grand Forks;
+     * Griggs; McHenry; McKenzie; McLean; Mountrial; Nelson; Pembina; Pierce; Ramsey; Renville; Rolette; Sheridan;
+     * Steele; Towner; Traill; Walsh; Ward; Wells; Williams
+     * State law defines use of International feet (note: not US survey feet). See code 3634 for equivalent non-metric
+     * definition. Replaces NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NORTH_DAKOTA_NORTH = 'urn:ogc:def:crs:EPSG::3633';
+
+    /**
+     * NAD83(NSRS2007) / North Dakota North (ft)
+     * Extent: USA - North Dakota - counties of Benson; Bottineau; Burke; Cavalier; Divide; Eddy; Foster; Grand Forks;
+     * Griggs; McHenry; McKenzie; McLean; Mountrial; Nelson; Pembina; Pierce; Ramsey; Renville; Rolette; Sheridan;
+     * Steele; Towner; Traill; Walsh; Ward; Wells; Williams
+     * State law defines use of International feet (note: not US survey feet). Federal definition is metric - see code
+     * 3633. Replaces NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NORTH_DAKOTA_NORTH_FT = 'urn:ogc:def:crs:EPSG::3634';
+
+    /**
+     * NAD83(NSRS2007) / North Dakota South
+     * Extent: USA - North Dakota - counties of Adams; Barnes; Billings; Bowman; Burleigh; Cass; Dickey; Dunn; Emmons;
+     * Golden Valley; Grant; Hettinger; Kidder; LaMoure; Logan; McIntosh; Mercer; Morton; Oliver; Ransom; Richland;
+     * Sargent; Sioux; Slope; Stark; Stutsman
+     * State law defines use of International feet (note: not US survey feet). See code 3636 for equivalent non-metric
+     * definition. Replaces NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NORTH_DAKOTA_SOUTH = 'urn:ogc:def:crs:EPSG::3635';
+
+    /**
+     * NAD83(NSRS2007) / North Dakota South (ft)
+     * Extent: USA - North Dakota - counties of Adams; Barnes; Billings; Bowman; Burleigh; Cass; Dickey; Dunn; Emmons;
+     * Golden Valley; Grant; Hettinger; Kidder; LaMoure; Logan; McIntosh; Mercer; Morton; Oliver; Ransom; Richland;
+     * Sargent; Sioux; Slope; Stark; Stutsman
+     * State law defines use of International feet (note: not US survey feet). Federal definition is metric - see code
+     * 3635. Replaces NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_NORTH_DAKOTA_SOUTH_FT = 'urn:ogc:def:crs:EPSG::3636';
+
+    /**
+     * NAD83(NSRS2007) / Ohio North
+     * Extent: USA - Ohio - counties of Allen;Ashland; Ashtabula; Auglaize; Carroll; Columbiana; Coshocton; Crawford;
+     * Cuyahoga; Defiance; Delaware; Erie; Fulton; Geauga; Hancock; Hardin; Harrison; Henry; Holmes; Huron; Jefferson;
+     * Knox; Lake; Logan; Lorain; Lucas; Mahoning; Marion; Medina; Mercer; Morrow; Ottawa; Paulding; Portage; Putnam;
+     * Richland; Sandusky; Seneca; Shelby; Stark; Summit; Trumbull; Tuscarawas; Union; Van Wert; Wayne; Williams; Wood;
+     * Wyandot
+     * State law defines use of US survey feet. See code 3728 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_OHIO_NORTH = 'urn:ogc:def:crs:EPSG::3637';
+
+    /**
+     * NAD83(NSRS2007) / Ohio North (ftUS)
+     * Extent: USA - Ohio - counties of Allen;Ashland; Ashtabula; Auglaize; Carroll; Columbiana; Coshocton; Crawford;
+     * Cuyahoga; Defiance; Delaware; Erie; Fulton; Geauga; Hancock; Hardin; Harrison; Henry; Holmes; Huron; Jefferson;
+     * Knox; Lake; Logan; Lorain; Lucas; Mahoning; Marion; Medina; Mercer; Morrow; Ottawa; Paulding; Portage; Putnam;
+     * Richland; Sandusky; Seneca; Shelby; Stark; Summit; Trumbull; Tuscarawas; Union; Van Wert; Wayne; Williams; Wood;
+     * Wyandot
+     * State law defines use of US survey feet. Federal definition is metric - see code 3637. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_OHIO_NORTH_FTUS = 'urn:ogc:def:crs:EPSG::3728';
+
+    /**
+     * NAD83(NSRS2007) / Ohio South
+     * Extent: USA - Ohio - counties of Adams; Athens; Belmont; Brown; Butler; Champaign; Clark; Clermont; Clinton;
+     * Darke; Fairfield; Fayette; Franklin; Gallia; Greene; Guernsey; Hamilton; Highland; Hocking; Jackson; Lawrence;
+     * Licking; Madison; Meigs; Miami; Monroe; Montgomery; Morgan; Muskingum; Noble; Perry; Pickaway; Pike; Preble;
+     * Ross; Scioto; Vinton; Warren; Washington
+     * State law defines use of US survey feet. See code 3729 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_OHIO_SOUTH = 'urn:ogc:def:crs:EPSG::3638';
+
+    /**
+     * NAD83(NSRS2007) / Ohio South (ftUS)
+     * Extent: USA - Ohio - counties of Adams; Athens; Belmont; Brown; Butler; Champaign; Clark; Clermont; Clinton;
+     * Darke; Fairfield; Fayette; Franklin; Gallia; Greene; Guernsey; Hamilton; Highland; Hocking; Jackson; Lawrence;
+     * Licking; Madison; Meigs; Miami; Monroe; Montgomery; Morgan; Muskingum; Noble; Perry; Pickaway; Pike; Preble;
+     * Ross; Scioto; Vinton; Warren; Washington
+     * State law defines use of US survey feet. Federal definition is metric - see code 3638. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_OHIO_SOUTH_FTUS = 'urn:ogc:def:crs:EPSG::3729';
+
+    /**
+     * NAD83(NSRS2007) / Oklahoma North
+     * Extent: USA - Oklahoma - counties of Adair; Alfalfa; Beaver; Blaine; Canadian; Cherokee; Cimarron; Craig; Creek;
+     * Custer; Delaware; Dewey; Ellis; Garfield; Grant; Harper; Kay; Kingfisher; Lincoln; Logan; Major; Mayes;
+     * Muskogee; Noble; Nowata; Okfuskee; Oklahoma; Okmulgee; Osage; Ottawa; Pawnee; Payne; Roger Mills; Rogers;
+     * Sequoyah; Texas; Tulsa; Wagoner; Washington; Woods; Woodward
+     * State law defines use of US survey feet. See code 3640 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_OKLAHOMA_NORTH = 'urn:ogc:def:crs:EPSG::3639';
+
+    /**
+     * NAD83(NSRS2007) / Oklahoma North (ftUS)
+     * Extent: USA - Oklahoma - counties of Adair; Alfalfa; Beaver; Blaine; Canadian; Cherokee; Cimarron; Craig; Creek;
+     * Custer; Delaware; Dewey; Ellis; Garfield; Grant; Harper; Kay; Kingfisher; Lincoln; Logan; Major; Mayes;
+     * Muskogee; Noble; Nowata; Okfuskee; Oklahoma; Okmulgee; Osage; Ottawa; Pawnee; Payne; Roger Mills; Rogers;
+     * Sequoyah; Texas; Tulsa; Wagoner; Washington; Woods; Woodward
+     * State law defines use of US survey feet. Federal definition is metric - see code 3639. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_OKLAHOMA_NORTH_FTUS = 'urn:ogc:def:crs:EPSG::3640';
+
+    /**
+     * NAD83(NSRS2007) / Oklahoma South
+     * Extent: USA - Oklahoma - counties of Atoka; Beckham; Bryan; Caddo; Carter; Choctaw; Cleveland; Coal; Comanche;
+     * Cotton; Garvin; Grady; Greer; Harmon; Haskell; Hughes; Jackson; Jefferson; Johnston; Kiowa; Latimer; Le Flore;
+     * Love; Marshall; McClain; McCurtain; McIntosh; Murray; Pittsburg; Pontotoc; Pottawatomie; Pushmataha; Seminole;
+     * Stephens; Tillman; Washita
+     * State law defines use of US survey feet. See code 3642 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_OKLAHOMA_SOUTH = 'urn:ogc:def:crs:EPSG::3641';
+
+    /**
+     * NAD83(NSRS2007) / Oklahoma South (ftUS)
+     * Extent: USA - Oklahoma - counties of Atoka; Beckham; Bryan; Caddo; Carter; Choctaw; Cleveland; Coal; Comanche;
+     * Cotton; Garvin; Grady; Greer; Harmon; Haskell; Hughes; Jackson; Jefferson; Johnston; Kiowa; Latimer; Le Flore;
+     * Love; Marshall; McClain; McCurtain; McIntosh; Murray; Pittsburg; Pontotoc; Pottawatomie; Pushmataha; Seminole;
+     * Stephens; Tillman; Washita
+     * State law defines use of US survey feet. Federal definition is metric - see code 3641. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_OKLAHOMA_SOUTH_FTUS = 'urn:ogc:def:crs:EPSG::3642';
+
+    /**
+     * NAD83(NSRS2007) / Oregon GIC Lambert (ft)
+     * Extent: USA - Oregon
+     * State law defines use of International feet (note: not US survey feet). Replaces NAD83(HARN) / Oregon GIC
+     * Lambert (ft) (CRS code 2994). Replaced by NAD83(2011) / Oregon GIC Lambert (ft) (CRS code 6557).
+     */
+    public const EPSG_NAD83_NSRS2007_OREGON_GIC_LAMBERT_FT = 'urn:ogc:def:crs:EPSG::3644';
+
+    /**
+     * NAD83(NSRS2007) / Oregon LCC (m)
+     * Extent: USA - Oregon
+     * See CRS code 3644 for non-metric definition used by state agencies. Replaces NAD83(HARN) / Oregon LCC (m) (CRS
+     * code 2993). Replaced by NAD83(2011) / Oregon LCC (m) (CRS code 6556).
+     */
+    public const EPSG_NAD83_NSRS2007_OREGON_LCC_M = 'urn:ogc:def:crs:EPSG::3643';
+
+    /**
+     * NAD83(NSRS2007) / Oregon North
+     * Extent: USA - Oregon - counties of Baker; Benton; Clackamas; Clatsop; Columbia; Gilliam; Grant; Hood River;
+     * Jefferson; Lincoln; Linn; Marion; Morrow; Multnomah; Polk; Sherman; Tillamook; Umatilla; Union; Wallowa; Wasco;
+     * Washington; Wheeler; Yamhill
+     * State law defines use of International feet (note: not US survey feet). See code 3646 for equivalent non-metric
+     * definition. Replaces NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_OREGON_NORTH = 'urn:ogc:def:crs:EPSG::3645';
+
+    /**
+     * NAD83(NSRS2007) / Oregon North (ft)
+     * Extent: USA - Oregon - counties of Baker; Benton; Clackamas; Clatsop; Columbia; Gilliam; Grant; Hood River;
+     * Jefferson; Lincoln; Linn; Marion; Morrow; Multnomah; Polk; Sherman; Tillamook; Umatilla; Union; Wallowa; Wasco;
+     * Washington; Wheeler; Yamhill
+     * State law defines use of International feet (note: not US survey feet). Federal definition is metric - see code
+     * 3645. Replaces NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_OREGON_NORTH_FT = 'urn:ogc:def:crs:EPSG::3646';
+
+    /**
+     * NAD83(NSRS2007) / Oregon South
+     * Extent: USA - Oregon - counties of Coos; Crook; Curry; Deschutes; Douglas; Harney; Jackson; Josephine; Klamath;
+     * Lake; Lane; Malheur
+     * State law defines use of International feet (note: not US survey feet). See code 3648 for equivalent non-metric
+     * definition. Replaces NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_OREGON_SOUTH = 'urn:ogc:def:crs:EPSG::3647';
+
+    /**
+     * NAD83(NSRS2007) / Oregon South (ft)
+     * Extent: USA - Oregon - counties of Coos; Crook; Curry; Deschutes; Douglas; Harney; Jackson; Josephine; Klamath;
+     * Lake; Lane; Malheur
+     * State law defines use of International feet (note: not US survey feet). Federal definition is metric - see code
+     * 3647. Replaces NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_OREGON_SOUTH_FT = 'urn:ogc:def:crs:EPSG::3648';
+
+    /**
+     * NAD83(NSRS2007) / Pennsylvania North
+     * Extent: USA - Pennsylvania - counties of Bradford; Cameron; Carbon; Centre; Clarion; Clearfield; Clinton;
+     * Columbia; Crawford; Elk; Erie; Forest; Jefferson; Lackawanna; Luzerne; Lycoming; McKean; Mercer; Monroe;
+     * Montour; Northumberland; Pike; Potter; Sullivan; Susquehanna; Tioga; Union; Venango; Warren; Wayne; Wyoming
+     * State law defines use of US survey feet. See code 3650 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_PENNSYLVANIA_NORTH = 'urn:ogc:def:crs:EPSG::3649';
+
+    /**
+     * NAD83(NSRS2007) / Pennsylvania North (ftUS)
+     * Extent: USA - Pennsylvania - counties of Bradford; Cameron; Carbon; Centre; Clarion; Clearfield; Clinton;
+     * Columbia; Crawford; Elk; Erie; Forest; Jefferson; Lackawanna; Luzerne; Lycoming; McKean; Mercer; Monroe;
+     * Montour; Northumberland; Pike; Potter; Sullivan; Susquehanna; Tioga; Union; Venango; Warren; Wayne; Wyoming
+     * State law defines use of US survey feet. Federal definition is metric - see code 3649. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_PENNSYLVANIA_NORTH_FTUS = 'urn:ogc:def:crs:EPSG::3650';
+
+    /**
+     * NAD83(NSRS2007) / Pennsylvania South
+     * Extent: USA - Pennsylvania - counties of Adams; Allegheny; Armstrong; Beaver; Bedford; Berks; Blair; Bucks;
+     * Butler; Cambria; Chester; Cumberland; Dauphin; Delaware; Fayette; Franklin; Fulton; Greene; Huntingdon; Indiana;
+     * Juniata; Lancaster; Lawrence; Lebanon; Lehigh; Mifflin; Montgomery; Northampton; Perry; Philadelphia;
+     * Schuylkill; Snyder; Somerset; Washington; Westmoreland; York
+     * State law defines use of US survey feet. See code 3652 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_PENNSYLVANIA_SOUTH = 'urn:ogc:def:crs:EPSG::3651';
+
+    /**
+     * NAD83(NSRS2007) / Pennsylvania South (ftUS)
+     * Extent: USA - Pennsylvania - counties of Adams; Allegheny; Armstrong; Beaver; Bedford; Berks; Blair; Bucks;
+     * Butler; Cambria; Chester; Cumberland; Dauphin; Delaware; Fayette; Franklin; Fulton; Greene; Huntingdon; Indiana;
+     * Juniata; Lancaster; Lawrence; Lebanon; Lehigh; Mifflin; Montgomery; Northampton; Perry; Philadelphia;
+     * Schuylkill; Snyder; Somerset; Washington; Westmoreland; York
+     * State law defines use of US survey feet. Federal definition is metric - see code 3651. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_PENNSYLVANIA_SOUTH_FTUS = 'urn:ogc:def:crs:EPSG::3652';
+
+    /**
+     * NAD83(NSRS2007) / Puerto Rico and Virgin Is.
+     * Extent: Puerto Rico and US Virgin Islands - onshore
+     * Replaces NAD83(HARN) / SPCS (CRS code 2866).
+     */
+    public const EPSG_NAD83_NSRS2007_PUERTO_RICO_AND_VIRGIN_IS = 'urn:ogc:def:crs:EPSG::4437';
+
+    /**
+     * NAD83(NSRS2007) / Rhode Island
+     * Extent: USA - Rhode Island
+     * State law defines use of US survey feet. See code 3654 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_RHODE_ISLAND = 'urn:ogc:def:crs:EPSG::3653';
+
+    /**
+     * NAD83(NSRS2007) / Rhode Island (ftUS)
+     * Extent: USA - Rhode Island
+     * State law defines use of US survey feet. Federal definition is metric - see code 3653. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_RHODE_ISLAND_FTUS = 'urn:ogc:def:crs:EPSG::3654';
+
+    /**
+     * NAD83(NSRS2007) / South Carolina
+     * Extent: USA - South Carolina
+     * State law defines use of International feet (note: not US survey feet). See code 3656 for equivalent non-metric
+     * definition. Replaces NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_SOUTH_CAROLINA = 'urn:ogc:def:crs:EPSG::3655';
+
+    /**
+     * NAD83(NSRS2007) / South Carolina (ft)
+     * Extent: USA - South Carolina
+     * State law defines use of International feet (note: not US survey feet). Federal definition is metric - see code
+     * 3655. Replaces NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_SOUTH_CAROLINA_FT = 'urn:ogc:def:crs:EPSG::3656';
+
+    /**
+     * NAD83(NSRS2007) / South Dakota North
+     * Extent: USA - South Dakota - counties of Beadle; Brookings; Brown; Butte; Campbell; Clark; Codington; Corson;
+     * Day; Deuel; Dewey; Edmunds; Faulk; Grant; Hamlin; Hand; Harding; Hyde; Kingsbury; Lawrence; Marshall; McPherson;
+     * Meade; Perkins; Potter; Roberts; Spink; Sully; Walworth; Ziebach
+     * State law defines use of US survey feet. See code 3658 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_SOUTH_DAKOTA_NORTH = 'urn:ogc:def:crs:EPSG::3657';
+
+    /**
+     * NAD83(NSRS2007) / South Dakota North (ftUS)
+     * Extent: USA - South Dakota - counties of Beadle; Brookings; Brown; Butte; Campbell; Clark; Codington; Corson;
+     * Day; Deuel; Dewey; Edmunds; Faulk; Grant; Hamlin; Hand; Harding; Hyde; Kingsbury; Lawrence; Marshall; McPherson;
+     * Meade; Perkins; Potter; Roberts; Spink; Sully; Walworth; Ziebach
+     * State law defines use of US survey feet. Federal definition is metric - see code 3657. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_SOUTH_DAKOTA_NORTH_FTUS = 'urn:ogc:def:crs:EPSG::3658';
+
+    /**
+     * NAD83(NSRS2007) / South Dakota South
+     * Extent: USA - South Dakota - counties of Aurora; Bennett; Bon Homme; Brule; Buffalo; Charles Mix; Clay; Custer;
+     * Davison; Douglas; Fall River; Gregory; Haakon; Hanson; Hughes; Hutchinson; Jackson; Jerauld; Jones; Lake;
+     * Lincoln; Lyman; McCook; Mellette; Miner; Minnehaha; Moody; Oglala Lakota; Pennington; Sanborn; Stanley; Todd;
+     * Tripp; Turner; Union; Yankton
+     * State law defines use of US survey feet. See code 3660 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_SOUTH_DAKOTA_SOUTH = 'urn:ogc:def:crs:EPSG::3659';
+
+    /**
+     * NAD83(NSRS2007) / South Dakota South (ftUS)
+     * Extent: USA - South Dakota - counties of Aurora; Bennett; Bon Homme; Brule; Buffalo; Charles Mix; Clay; Custer;
+     * Davison; Douglas; Fall River; Gregory; Haakon; Hanson; Hughes; Hutchinson; Jackson; Jerauld; Jones; Lake;
+     * Lincoln; Lyman; McCook; Mellette; Miner; Minnehaha; Moody; Oglala Lakota; Pennington; Sanborn; Stanley; Todd;
+     * Tripp; Turner; Union; Yankton
+     * State law defines use of US survey feet. Federal definition is metric - see code 3659. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_SOUTH_DAKOTA_SOUTH_FTUS = 'urn:ogc:def:crs:EPSG::3660';
+
+    /**
+     * NAD83(NSRS2007) / Tennessee
+     * Extent: USA - Tennessee
+     * State law defines use of US survey feet. See code 3662 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_TENNESSEE = 'urn:ogc:def:crs:EPSG::3661';
+
+    /**
+     * NAD83(NSRS2007) / Tennessee (ftUS)
+     * Extent: USA - Tennessee
+     * State law defines use of US survey feet. Federal definition is metric - see code 3661. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_TENNESSEE_FTUS = 'urn:ogc:def:crs:EPSG::3662';
+
+    /**
+     * NAD83(NSRS2007) / Texas Central
+     * Extent: USA - Texas - counties of Anderson; Angelina; Bastrop; Bell; Blanco; Bosque; Brazos; Brown; Burleson;
+     * Burnet; Cherokee; Coke; Coleman; Comanche; Concho; Coryell; Crane; Crockett; Culberson; Ector; El Paso; Falls;
+     * Freestone; Gillespie; Glasscock; Grimes; Hamilton; Hardin; Houston; Hudspeth; Irion; Jasper; Jeff Davis; Kimble;
+     * Lampasas; Lee; Leon; Liberty; Limestone; Llano; Loving; Madison; Mason; McCulloch; McLennan; Menard; Midland;
+     * Milam; Mills; Montgomery; Nacogdoches; Newton; Orange; Pecos; Polk; Reagan; Reeves; Robertson; Runnels; Sabine;
+     * San Augustine; San Jacinto; San Saba; Schleicher; Shelby; Sterling; Sutton; Tom Green; Travis; Trinity; Tyler;
+     * Upton; Walker; Ward; Washington; Williamson; Winkler
+     * State law defines use of US survey feet. See code 3664 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_TEXAS_CENTRAL = 'urn:ogc:def:crs:EPSG::3663';
+
+    /**
+     * NAD83(NSRS2007) / Texas Central (ftUS)
+     * Extent: USA - Texas - counties of Anderson; Angelina; Bastrop; Bell; Blanco; Bosque; Brazos; Brown; Burleson;
+     * Burnet; Cherokee; Coke; Coleman; Comanche; Concho; Coryell; Crane; Crockett; Culberson; Ector; El Paso; Falls;
+     * Freestone; Gillespie; Glasscock; Grimes; Hamilton; Hardin; Houston; Hudspeth; Irion; Jasper; Jeff Davis; Kimble;
+     * Lampasas; Lee; Leon; Liberty; Limestone; Llano; Loving; Madison; Mason; McCulloch; McLennan; Menard; Midland;
+     * Milam; Mills; Montgomery; Nacogdoches; Newton; Orange; Pecos; Polk; Reagan; Reeves; Robertson; Runnels; Sabine;
+     * San Augustine; San Jacinto; San Saba; Schleicher; Shelby; Sterling; Sutton; Tom Green; Travis; Trinity; Tyler;
+     * Upton; Walker; Ward; Washington; Williamson; Winkler
+     * State law defines use of US survey feet. Federal definition is metric - see code 3663. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_TEXAS_CENTRAL_FTUS = 'urn:ogc:def:crs:EPSG::3664';
+
+    /**
+     * NAD83(NSRS2007) / Texas Centric Albers Equal Area
+     * Extent: USA - Texas
+     * Replaces NAD83(HARN) / TX Albers (CRS code 3085). Replaced by NAD83(2011) / TX Albers (CRS code 6579). For
+     * state-wide spatial data presentation requiring shape preservation use NAD83(NSRS2007) / TX LC (CRS code 3666).
+     */
+    public const EPSG_NAD83_NSRS2007_TEXAS_CENTRIC_ALBERS_EQUAL_AREA = 'urn:ogc:def:crs:EPSG::3665';
+
+    /**
+     * NAD83(NSRS2007) / Texas Centric Lambert Conformal
+     * Extent: USA - Texas
+     * Replaces NAD83(HARN) / TX LC (CRS code 3084). Replaced by NAD83(2011) / TX  LC (CRS code 3666). For state-wide
+     * spatial data presentation requiring true area measurements use NAD83(NSRS2007) / TX Albers (CRS code 3665).
+     */
+    public const EPSG_NAD83_NSRS2007_TEXAS_CENTRIC_LAMBERT_CONFORMAL = 'urn:ogc:def:crs:EPSG::3666';
+
+    /**
+     * NAD83(NSRS2007) / Texas North
+     * Extent: USA - Texas - counties of: Armstrong; Briscoe; Carson; Castro; Childress; Collingsworth; Dallam; Deaf
+     * Smith; Donley; Gray; Hall; Hansford; Hartley; Hemphill; Hutchinson; Lipscomb; Moore; Ochiltree; Oldham; Parmer;
+     * Potter; Randall; Roberts; Sherman; Swisher; Wheeler
+     * State law defines use of US survey feet. See code 3668 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_TEXAS_NORTH = 'urn:ogc:def:crs:EPSG::3667';
+
+    /**
+     * NAD83(NSRS2007) / Texas North Central
+     * Extent: USA - Texas - counties of: Andrews; Archer; Bailey; Baylor; Borden; Bowie; Callahan; Camp; Cass; Clay;
+     * Cochran; Collin; Cooke; Cottle; Crosby; Dallas; Dawson; Delta; Denton; Dickens; Eastland; Ellis; Erath; Fannin;
+     * Fisher; Floyd; Foard; Franklin; Gaines; Garza; Grayson; Gregg; Hale; Hardeman; Harrison; Haskell; Henderson;
+     * Hill; Hockley; Hood; Hopkins; Howard; Hunt; Jack; Johnson; Jones; Kaufman; Kent; King; Knox; Lamar; Lamb;
+     * Lubbock; Lynn; Marion; Martin; Mitchell; Montague; Morris; Motley; Navarro; Nolan; Palo Pinto; Panola; Parker;
+     * Rains; Red River; Rockwall; Rusk; Scurry; Shackelford; Smith; Somervell; Stephens; Stonewall; Tarrant; Taylor;
+     * Terry; Throckmorton; Titus; Upshur; Van Zandt; Wichita; Wilbarger; Wise; Wood; Yoakum; Young
+     * State law defines use of US survey feet. See code 3670 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_TEXAS_NORTH_CENTRAL = 'urn:ogc:def:crs:EPSG::3669';
+
+    /**
+     * NAD83(NSRS2007) / Texas North Central (ftUS)
+     * Extent: USA - Texas - counties of: Andrews; Archer; Bailey; Baylor; Borden; Bowie; Callahan; Camp; Cass; Clay;
+     * Cochran; Collin; Cooke; Cottle; Crosby; Dallas; Dawson; Delta; Denton; Dickens; Eastland; Ellis; Erath; Fannin;
+     * Fisher; Floyd; Foard; Franklin; Gaines; Garza; Grayson; Gregg; Hale; Hardeman; Harrison; Haskell; Henderson;
+     * Hill; Hockley; Hood; Hopkins; Howard; Hunt; Jack; Johnson; Jones; Kaufman; Kent; King; Knox; Lamar; Lamb;
+     * Lubbock; Lynn; Marion; Martin; Mitchell; Montague; Morris; Motley; Navarro; Nolan; Palo Pinto; Panola; Parker;
+     * Rains; Red River; Rockwall; Rusk; Scurry; Shackelford; Smith; Somervell; Stephens; Stonewall; Tarrant; Taylor;
+     * Terry; Throckmorton; Titus; Upshur; Van Zandt; Wichita; Wilbarger; Wise; Wood; Yoakum; Young
+     * State law defines use of US survey feet. Federal definition is metric - see code 3669. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_TEXAS_NORTH_CENTRAL_FTUS = 'urn:ogc:def:crs:EPSG::3670';
+
+    /**
+     * NAD83(NSRS2007) / Texas North (ftUS)
+     * Extent: USA - Texas - counties of: Armstrong; Briscoe; Carson; Castro; Childress; Collingsworth; Dallam; Deaf
+     * Smith; Donley; Gray; Hall; Hansford; Hartley; Hemphill; Hutchinson; Lipscomb; Moore; Ochiltree; Oldham; Parmer;
+     * Potter; Randall; Roberts; Sherman; Swisher; Wheeler
+     * State law defines use of US survey feet. Federal definition is metric - see code 3667. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_TEXAS_NORTH_FTUS = 'urn:ogc:def:crs:EPSG::3668';
+
+    /**
+     * NAD83(NSRS2007) / Texas South
+     * Extent: USA - Texas - counties of Brooks; Cameron; Duval; Hidalgo; Jim Hogg; Jim Wells; Kenedy; Kleberg; Nueces;
+     * San Patricio; Starr; Webb; Willacy; Zapata
+     * State law defines use of US survey feet. See code 3672 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_TEXAS_SOUTH = 'urn:ogc:def:crs:EPSG::3671';
+
+    /**
+     * NAD83(NSRS2007) / Texas South Central
+     * Extent: USA - Texas - counties of Aransas; Atascosa; Austin; Bandera; Bee; Bexar; Brazoria; Brewster; Caldwell;
+     * Calhoun; Chambers; Colorado; Comal; De Witt; Dimmit; Edwards; Fayette; Fort Bend; Frio; Galveston; Goliad;
+     * Gonzales; Guadalupe; Harris; Hays; Jackson; Jefferson; Karnes; Kendall; Kerr; Kinney; La Salle; Lavaca; Live
+     * Oak; Matagorda; Maverick; McMullen; Medina; Presidio; Real; Refugio; Terrell; Uvalde; Val Verde; Victoria;
+     * Waller; Wharton; Wilson; Zavala
+     * State law defines use of US survey feet. See code 3764 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_TEXAS_SOUTH_CENTRAL = 'urn:ogc:def:crs:EPSG::3673';
+
+    /**
+     * NAD83(NSRS2007) / Texas South Central (ftUS)
+     * Extent: USA - Texas - counties of Aransas; Atascosa; Austin; Bandera; Bee; Bexar; Brazoria; Brewster; Caldwell;
+     * Calhoun; Chambers; Colorado; Comal; De Witt; Dimmit; Edwards; Fayette; Fort Bend; Frio; Galveston; Goliad;
+     * Gonzales; Guadalupe; Harris; Hays; Jackson; Jefferson; Karnes; Kendall; Kerr; Kinney; La Salle; Lavaca; Live
+     * Oak; Matagorda; Maverick; McMullen; Medina; Presidio; Real; Refugio; Terrell; Uvalde; Val Verde; Victoria;
+     * Waller; Wharton; Wilson; Zavala
+     * State law defines use of US survey feet. Federal definition is metric - see code 3673. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_TEXAS_SOUTH_CENTRAL_FTUS = 'urn:ogc:def:crs:EPSG::3674';
+
+    /**
+     * NAD83(NSRS2007) / Texas South (ftUS)
+     * Extent: USA - Texas - counties of Brooks; Cameron; Duval; Hidalgo; Jim Hogg; Jim Wells; Kenedy; Kleberg; Nueces;
+     * San Patricio; Starr; Webb; Willacy; Zapata
+     * State law defines use of US survey feet. Federal definition is metric - see code 3671. Replaces NAD83(HARN) /
+     * SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_TEXAS_SOUTH_FTUS = 'urn:ogc:def:crs:EPSG::3672';
+
+    /**
+     * NAD83(NSRS2007) / Utah Central
+     * Extent: USA - Utah - counties of Carbon; Duchesne; Emery; Grand; Juab; Millard; Salt Lake; Sanpete; Sevier;
+     * Tooele; Uintah; Utah; Wasatch
+     * State law of 2009 defines use of US survey feet: see CRS code 3677 for equivalent non-metric definition. An
+     * earlier law of 1988 defining use of International foot was withdrawn in 2001. Replaces NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_UTAH_CENTRAL = 'urn:ogc:def:crs:EPSG::3675';
+
+    /**
+     * NAD83(NSRS2007) / Utah Central (ft)
+     * Extent: USA - Utah - counties of Carbon; Duchesne; Emery; Grand; Juab; Millard; Salt Lake; Sanpete; Sevier;
+     * Tooele; Uintah; Utah; Wasatch
+     * State law of 1988 defining use of International feet was withdrawn in 2001. State law of 2009 defines use of US
+     * survey feet: see CRS code 3677. Federal definition is metric - see code 3675. Replaces NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_UTAH_CENTRAL_FT = 'urn:ogc:def:crs:EPSG::3676';
+
+    /**
+     * NAD83(NSRS2007) / Utah Central (ftUS)
+     * Extent: USA - Utah - counties of Carbon; Duchesne; Emery; Grand; Juab; Millard; Salt Lake; Sanpete; Sevier;
+     * Tooele; Uintah; Utah; Wasatch
+     * State law defining use of International feet (note: not US survey feet) has been withdrawn. Federal definition
+     * is metric - see code 3675. Replaces NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_UTAH_CENTRAL_FTUS = 'urn:ogc:def:crs:EPSG::3677';
+
+    /**
+     * NAD83(NSRS2007) / Utah North
+     * Extent: USA - Utah - counties of Box Elder; Cache; Daggett; Davis; Morgan; Rich; Summit; Weber
+     * State law of 2009 defines use of US survey feet: see CRS code 3680 for equivalent non-metric definition. An
+     * earlier law of 1988 defining use of International foot was withdrawn in 2001. Replaces NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_UTAH_NORTH = 'urn:ogc:def:crs:EPSG::3678';
+
+    /**
+     * NAD83(NSRS2007) / Utah North (ft)
+     * Extent: USA - Utah - counties of Box Elder; Cache; Daggett; Davis; Morgan; Rich; Summit; Weber
+     * State law of 1988 defining use of International feet was withdrawn in 2001. State law of 2009 defines use of US
+     * survey feet: see CRS code 3680. Federal definition is metric - see code 3678. Replaces NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_UTAH_NORTH_FT = 'urn:ogc:def:crs:EPSG::3679';
+
+    /**
+     * NAD83(NSRS2007) / Utah North (ftUS)
+     * Extent: USA - Utah - counties of Box Elder; Cache; Daggett; Davis; Morgan; Rich; Summit; Weber
+     * State law defining use of International feet (note: not US survey feet) has been withdrawn. Federal definition
+     * is metric - see code 3678. Replaces NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_UTAH_NORTH_FTUS = 'urn:ogc:def:crs:EPSG::3680';
+
+    /**
+     * NAD83(NSRS2007) / Utah South
+     * Extent: USA - Utah - counties of Beaver; Garfield; Iron; Kane; Piute; San Juan; Washington; Wayne
+     * State law of 2009 defines use of US survey feet: see CRS code 3683 for equivalent non-metric definition. An
+     * earlier law of 1988 defining use of International foot was withdrawn in 2001. Replaces NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_UTAH_SOUTH = 'urn:ogc:def:crs:EPSG::3681';
+
+    /**
+     * NAD83(NSRS2007) / Utah South (ft)
+     * Extent: USA - Utah - counties of Beaver; Garfield; Iron; Kane; Piute; San Juan; Washington; Wayne
+     * State law of 1988 defining use of International feet was withdrawn in 2001. State law of 2009 defines use of US
+     * survey feet: see CRS code 3683. Federal definition is metric - see code 3681. Replaces NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_UTAH_SOUTH_FT = 'urn:ogc:def:crs:EPSG::3682';
+
+    /**
+     * NAD83(NSRS2007) / Utah South (ftUS)
+     * Extent: USA - Utah - counties of Beaver; Garfield; Iron; Kane; Piute; San Juan; Washington; Wayne
+     * State law defining use of International feet (note: not US survey feet) has been withdrawn. Federal definition
+     * is metric - see code 3681. Replaces NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_UTAH_SOUTH_FTUS = 'urn:ogc:def:crs:EPSG::3683';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 10N
+     * Extent: USA - between 126°W and 120°W - California; Oregon; Washington
+     * Replaces NAD83(HARN) / UTM zone 10N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_10N = 'urn:ogc:def:crs:EPSG::3717';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 11N
+     * Extent: USA - between 120°W and 114°W - California, Idaho, Nevada, Oregon, Washington
+     * Replaces NAD83(HARN) / UTM zone 11N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_11N = 'urn:ogc:def:crs:EPSG::3718';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 12N
+     * Extent: USA - between 114°W and 108°W - Arizona; Colorado; Idaho; Montana; New Mexico; Utah; Wyoming
+     * Replaces NAD83(HARN) / UTM zone 12N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_12N = 'urn:ogc:def:crs:EPSG::3719';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 13N
+     * Extent: USA - between 108°W and 102°W - Colorado; Montana; Nebraska; New Mexico; North Dakota; Oklahoma; South
+     * Dakota; Texas; Wyoming
+     * Replaces NAD83(HARN) / UTM zone 13N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_13N = 'urn:ogc:def:crs:EPSG::3720';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 14N
+     * Extent: USA - between 102°W and 96°W - Iowa; Kansas; Minnesota; Nebraska; North Dakota; Oklahoma; South
+     * Dakota; Texas
+     * Replaces NAD83(HARN) / UTM zone 14N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_14N = 'urn:ogc:def:crs:EPSG::3721';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 15N
+     * Extent: USA - between 96°W and 90°W - Arkansas; Illinois; Iowa; Kansas; Louisiana; Michigan; Minnesota;
+     * Mississippi; Missouri; Nebraska; Oklahoma; Tennessee; Texas; Wisconsin
+     * Replaces NAD83(HARN) / UTM zone 15N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_15N = 'urn:ogc:def:crs:EPSG::3722';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 16N
+     * Extent: USA - between 90°W and 84°W - Alabama; Arkansas; Florida; Georgia; Indiana; Illinois; Kentucky;
+     * Louisiana; Michigan; Minnesota; Mississippi; Missouri; North Carolina; Ohio; Tennessee; Wisconsin
+     * Replaces NAD83(HARN) / UTM zone 16N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_16N = 'urn:ogc:def:crs:EPSG::3723';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 17N
+     * Extent: USA - between 84°W and 78°W - Florida; Georgia; Kentucky; Maryland; Michigan; New York; North
+     * Carolina; Ohio; Pennsylvania; South Carolina; Tennessee; Virginia; West Virginia
+     * Replaces NAD83(HARN) / UTM zone 17N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_17N = 'urn:ogc:def:crs:EPSG::3724';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 18N
+     * Extent: USA - between 78°W and 72°W - Connecticut; Delaware; District of Columbia (DC); Maryland;
+     * Massachusetts; New Hampshire; New Jersey; New York; North Carolina; Pennsylvania; Virginia; Vermont
+     * Replaces NAD83(HARN) / UTM zone 18N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_18N = 'urn:ogc:def:crs:EPSG::3725';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 19N
+     * Extent: USA - between 72°W and 66°W - Connecticut; Maine; Massachusetts; New Hampshire; New York (Long
+     * Island); Rhode Island; Vermont
+     * Replaces NAD83(HARN) / UTM zone 19N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_19N = 'urn:ogc:def:crs:EPSG::3726';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 1N
+     * Extent: USA - between 180°W and 174°W - Alaska and offshore continental shelf (OCS)
+     * For applications with an accuracy of better than 1m, replaces NAD83 / UTM zone 1N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_1N = 'urn:ogc:def:crs:EPSG::3708';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 2N
+     * Extent: USA - between 174°W and 168°W - Alaska and offshore continental shelf (OCS)
+     * For applications with an accuracy of better than 1m, replaces NAD83 / UTM zone 2N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_2N = 'urn:ogc:def:crs:EPSG::3709';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 3N
+     * Extent: USA - between 168°W and 162°W - Alaska and offshore continental shelf (OCS)
+     * For applications with an accuracy of better than 1m, replaces NAD83 / UTM zone 3N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_3N = 'urn:ogc:def:crs:EPSG::3710';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 4N
+     * Extent: USA - between 162°W and 156°W - Alaska and offshore continental shelf (OCS)
+     * For applications with an accuracy of better than 1m, replaces NAD83 / UTM zone 4N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_4N = 'urn:ogc:def:crs:EPSG::3711';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 59N
+     * Extent: USA - west of 174°E. Alaska and offshore continental shelf (OCS)
+     * For applications with an accuracy of better than 1m, replaces NAD83 / UTM zone 59N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_59N = 'urn:ogc:def:crs:EPSG::3706';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 5N
+     * Extent: USA - between 156°W and 150°W - Alaska and offshore continental shelf (OCS)
+     * For applications with an accuracy of better than 1m, replaces NAD83 / UTM zone 5N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_5N = 'urn:ogc:def:crs:EPSG::3712';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 60N
+     * Extent: USA - between 174°E and 180°E - Alaska and offshore continental shelf (OCS)
+     * For applications with an accuracy of better than 1m, replaces NAD83 / UTM zone 60N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_60N = 'urn:ogc:def:crs:EPSG::3707';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 6N
+     * Extent: USA - between 150°W and 144°W - Alaska and offshore continental shelf (OCS)
+     * For applications with an accuracy of better than 1m, replaces NAD83 / UTM zone 6N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_6N = 'urn:ogc:def:crs:EPSG::3713';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 7N
+     * Extent: USA - between 144°W and 138°W - Alaska
+     * For applications with an accuracy of better than 1m, replaces NAD83 / UTM zone 7N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_7N = 'urn:ogc:def:crs:EPSG::3714';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 8N
+     * Extent: USA - between 138°W and 132°W - Alaska
+     * For applications with an accuracy of better than 1m, replaces NAD83 / UTM zone 8N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_8N = 'urn:ogc:def:crs:EPSG::3715';
+
+    /**
+     * NAD83(NSRS2007) / UTM zone 9N
+     * Extent: USA - between 132°W and 126°W - Alaska
+     * For applications with an accuracy of better than 1m, replaces NAD83 / UTM zone 9N.
+     */
+    public const EPSG_NAD83_NSRS2007_UTM_ZONE_9N = 'urn:ogc:def:crs:EPSG::3716';
+
+    /**
+     * NAD83(NSRS2007) / Vermont
+     * Extent: USA - Vermont
+     * State law defines use of US survey feet. See code 5655 for equivalent non-metric definition. Replaces
+     * NAD83(HARN) / SPCS.
+     */
+    public const EPSG_NAD83_NSRS2007_VERMONT = 'urn:ogc:def:crs:EPSG::3684';
 }

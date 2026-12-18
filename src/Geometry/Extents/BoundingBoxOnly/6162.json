@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6162",
+    "title": "North America/USA - Colorado - San Luis Valley",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-107.64, 36.89], [-105.02000000000001, 36.89], [-105.02000000000001, 38.56], [-107.64, 38.56], [-107.64, 36.89]
+        ]
+    ]
+}

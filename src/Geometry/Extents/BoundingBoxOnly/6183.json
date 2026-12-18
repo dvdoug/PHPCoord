@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6183",
+    "title": "North America/USA - Colorado - Sterling",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-104.03999999999999, 40.33], [-101.95, 40.33], [-101.95, 41.11], [-104.03999999999999, 41.11], [-104.03999999999999, 40.33]
+        ]
+    ]
+}

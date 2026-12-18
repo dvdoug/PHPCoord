@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6063",
+    "title": "North America/USA - Alaska - Parks",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-153.65, 59.99], [-148.54, 59.99], [-148.54, 64.39999999999999], [-153.65, 64.39999999999999], [-153.65, 59.99]
+        ]
+    ]
+}

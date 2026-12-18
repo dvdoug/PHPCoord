@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6057",
+    "title": "North America/USA - Alaska - Kuskokwim",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-164.73, 59.51], [-153.64000000000001, 59.51], [-153.64000000000001, 64.25], [-164.73, 64.25], [-164.73, 59.51]
+        ]
+    ]
+}

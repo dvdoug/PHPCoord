@@ -12,6 +12,344 @@ namespace PHPCoord\CoordinateReferenceSystem;
 trait ProjectedConstantsChunk4
 {
     /**
+     * New Beijing / Gauss-Kruger CM 117E
+     * Extent: China - onshore between 114°E and 120°E
+     * Truncated form of New Beijing / [6-degree] Gauss-Kruger zone 20 (code 4575).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_CM_117E = 'urn:ogc:def:crs:EPSG::4586';
+
+    /**
+     * New Beijing / Gauss-Kruger CM 123E
+     * Extent: China - onshore between 120°E and 126°E
+     * Truncated form of New Beijing / [6-degree] Gauss-Kruger zone 21 (code 4576).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_CM_123E = 'urn:ogc:def:crs:EPSG::4587';
+
+    /**
+     * New Beijing / Gauss-Kruger CM 129E
+     * Extent: China - onshore between 126°E and 132°E
+     * Truncated form of New Beijing / [6-degree] Gauss-Kruger zone 22 (code 4577).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_CM_129E = 'urn:ogc:def:crs:EPSG::4588';
+
+    /**
+     * New Beijing / Gauss-Kruger CM 135E
+     * Extent: China - east of 132°E
+     * Truncated form of New Beijing / [6-degree] Gauss-Kruger zone 23 (code 4578).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_CM_135E = 'urn:ogc:def:crs:EPSG::4589';
+
+    /**
+     * New Beijing / Gauss-Kruger CM 75E
+     * Extent: China - west of 78°E
+     * Truncated form of New Beijing / [6-degree] Gauss-Kruger zone 13 (code 4568).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_CM_75E = 'urn:ogc:def:crs:EPSG::4579';
+
+    /**
+     * New Beijing / Gauss-Kruger CM 81E
+     * Extent: China - between 78°E and 84°E
+     * Truncated form of New Beijing / [6-degree] Gauss-Kruger zone 14 (code 4569).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_CM_81E = 'urn:ogc:def:crs:EPSG::4580';
+
+    /**
+     * New Beijing / Gauss-Kruger CM 87E
+     * Extent: China - between 84°E and 90°E
+     * Truncated form of New Beijing / [6-degree] Gauss-Kruger zone 15 (code 4570).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_CM_87E = 'urn:ogc:def:crs:EPSG::4581';
+
+    /**
+     * New Beijing / Gauss-Kruger CM 93E
+     * Extent: China - between 90°E and 96°E
+     * Truncated form of New Beijing / [6-degree] Gauss-Kruger zone 16 (code 4571).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_CM_93E = 'urn:ogc:def:crs:EPSG::4582';
+
+    /**
+     * New Beijing / Gauss-Kruger CM 99E
+     * Extent: China - between 96°E and 102°E
+     * Truncated form of New Beijing / [6-degree] Gauss-Kruger zone 17 (code 4572).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_CM_99E = 'urn:ogc:def:crs:EPSG::4583';
+
+    /**
+     * New Beijing / Gauss-Kruger zone 13
+     * Extent: China - west of 78°E
+     * Also found with truncated false easting - see New Beijing / [6-degree] Gauss-Kruger CM 75E (code 4579).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_ZONE_13 = 'urn:ogc:def:crs:EPSG::4568';
+
+    /**
+     * New Beijing / Gauss-Kruger zone 14
+     * Extent: China - between 78°E and 84°E
+     * Also found with truncated false easting - see New Beijing / [6-degree] Gauss-Kruger CM 81E (code 4580).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_ZONE_14 = 'urn:ogc:def:crs:EPSG::4569';
+
+    /**
+     * New Beijing / Gauss-Kruger zone 15
+     * Extent: China - between 84°E and 90°E
+     * Also found with truncated false easting - see New Beijing / [6-degree] Gauss-Kruger CM 87E (code 4581).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_ZONE_15 = 'urn:ogc:def:crs:EPSG::4570';
+
+    /**
+     * New Beijing / Gauss-Kruger zone 16
+     * Extent: China - between 90°E and 96°E
+     * Also found with truncated false easting - see New Beijing / [6-degree] Gauss-Kruger CM 93E (code 4582).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_ZONE_16 = 'urn:ogc:def:crs:EPSG::4571';
+
+    /**
+     * New Beijing / Gauss-Kruger zone 17
+     * Extent: China - between 96°E and 102°E
+     * Also found with truncated false easting - see New Beijing / [6-degree] Gauss-Kruger CM 99E (code 4583).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_ZONE_17 = 'urn:ogc:def:crs:EPSG::4572';
+
+    /**
+     * New Beijing / Gauss-Kruger zone 18
+     * Extent: China - onshore between 102°E and 108°E
+     * Also found with truncated false easting - see New Beijing / [6-degree] Gauss-Kruger CM 105E (code 4584).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_ZONE_18 = 'urn:ogc:def:crs:EPSG::4573';
+
+    /**
+     * New Beijing / Gauss-Kruger zone 19
+     * Extent: China - onshore between 108°E and 114°E
+     * Also found with truncated false easting - see New Beijing / G-K zone 19 / [6-degree] Gauss-Kruger CM 111E (code
+     * 4585).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_ZONE_19 = 'urn:ogc:def:crs:EPSG::4574';
+
+    /**
+     * New Beijing / Gauss-Kruger zone 20
+     * Extent: China - onshore between 114°E and 120°E
+     * Also found with truncated false easting - see New Beijing / [6-degree] Gauss-Kruger CM 117E (code 4586).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_ZONE_20 = 'urn:ogc:def:crs:EPSG::4575';
+
+    /**
+     * New Beijing / Gauss-Kruger zone 21
+     * Extent: China - onshore between 120°E and 126°E
+     * Also found with truncated false easting - see New Beijing / [6-degree] Gauss-Kruger CM 123E (code 4587).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_ZONE_21 = 'urn:ogc:def:crs:EPSG::4576';
+
+    /**
+     * New Beijing / Gauss-Kruger zone 22
+     * Extent: China - onshore between 126°E and 132°E
+     * Also found with truncated false easting - see New Beijing / [6-degree] Gauss-Kruger CM 129E (code 4588).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_ZONE_22 = 'urn:ogc:def:crs:EPSG::4577';
+
+    /**
+     * New Beijing / Gauss-Kruger zone 23
+     * Extent: China - east of 132°E
+     * Also found with truncated false easting - see New Beijing / [6-degree] Gauss-Kruger CM 135E (code 4589).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_ZONE_23 = 'urn:ogc:def:crs:EPSG::4578';
+
+    /**
+     * NGN / UTM zone 38N
+     * Extent: Kuwait - onshore west of 48°E.
+     */
+    public const EPSG_NGN_UTM_ZONE_38N = 'urn:ogc:def:crs:EPSG::31838';
+
+    /**
+     * NGN / UTM zone 39N
+     * Extent: Kuwait - onshore east of 48°E.
+     */
+    public const EPSG_NGN_UTM_ZONE_39N = 'urn:ogc:def:crs:EPSG::31839';
+
+    /**
+     * NGO 1948 (Oslo) / NGO zone I
+     * Extent: Norway - west of 3°30'W of Oslo (7°13'22.5"E of Greenwich)
+     * To be phased out and replaced by ETRF89 / UTM zone 32N.
+     */
+    public const EPSG_NGO_1948_OSLO_NGO_ZONE_I = 'urn:ogc:def:crs:EPSG::27391';
+
+    /**
+     * NGO 1948 (Oslo) / NGO zone II
+     * Extent: Norway - between 3°30'W and 1°10' W of Oslo (7°13'22.5"E and 9°33'22.5"E of Greenwich)
+     * To be phased out and replaced by ETRF89 / UTM zone 32N.
+     */
+    public const EPSG_NGO_1948_OSLO_NGO_ZONE_II = 'urn:ogc:def:crs:EPSG::27392';
+
+    /**
+     * NGO 1948 (Oslo) / NGO zone III
+     * Extent: Norway - between 1°10'W and 1°15'E of Oslo (9°33'22.5"E and 11°58'22.5"E of Greenwich)
+     * To be phased out and replaced by ETRF89 / UTM zone 32N.
+     */
+    public const EPSG_NGO_1948_OSLO_NGO_ZONE_III = 'urn:ogc:def:crs:EPSG::27393';
+
+    /**
+     * NGO 1948 (Oslo) / NGO zone IV
+     * Extent: Norway - between 1°15'E and 4°20'E of Oslo (11°58'22.5"E and 15°03'22.5"E of Greenwich)
+     * To be phased out and replaced by ETRF89 / UTM zone 32N and ETRF89 / UTM zone 33N.
+     */
+    public const EPSG_NGO_1948_OSLO_NGO_ZONE_IV = 'urn:ogc:def:crs:EPSG::27394';
+
+    /**
+     * NGO 1948 (Oslo) / NGO zone V
+     * Extent: Norway - between 4°20'E and 8°10'E of Oslo (15°03'22.5"E and 18°53'22.5"E of Greenwich)
+     * To be phased out and replaced by ETRF89 / UTM zone 33N and ETRF89 / UTM zone 34N.
+     */
+    public const EPSG_NGO_1948_OSLO_NGO_ZONE_V = 'urn:ogc:def:crs:EPSG::27395';
+
+    /**
+     * NGO 1948 (Oslo) / NGO zone VI
+     * Extent: Norway - between 8°10'E and 12°10'E of Oslo (18°53'22.5"E and 22°53'22.5"E of Greenwich)
+     * To be phased out and replaced by ETRF89 / UTM zone 34N.
+     */
+    public const EPSG_NGO_1948_OSLO_NGO_ZONE_VI = 'urn:ogc:def:crs:EPSG::27396';
+
+    /**
+     * NGO 1948 (Oslo) / NGO zone VII
+     * Extent: Norway - between 12°10'E and 16°15'E of Oslo (22°53'22.5"E and 26°58'22.5"E of Greenwich)
+     * To be phased out and replaced by ETRF89 / UTM zone 34N and ETRF89 / UTM zone 35N.
+     */
+    public const EPSG_NGO_1948_OSLO_NGO_ZONE_VII = 'urn:ogc:def:crs:EPSG::27397';
+
+    /**
+     * NGO 1948 (Oslo) / NGO zone VIII
+     * Extent: Norway - east of 16°15'E of Oslo (26°58'22.5"E of Greenwich)
+     * To be phased out and replaced by ETRF89 / UTM zone 35N.
+     */
+    public const EPSG_NGO_1948_OSLO_NGO_ZONE_VIII = 'urn:ogc:def:crs:EPSG::27398';
+
+    /**
+     * Nord Sahara 1959 / Nord Algerie
+     * Extent: Algeria - onshore north of 38.5 grads North (34°39'N)
+     * Replaces Voirol 1879 / Nord Algerie ancienne (code 30493). Grid coordinates on average across Algeria are
+     * unchanged although local differences reach 30 metres; geographic coordinate equivalents do change.
+     */
+    public const EPSG_NORD_SAHARA_1959_NORD_ALGERIE = 'urn:ogc:def:crs:EPSG::30791';
+
+    /**
+     * Nord Sahara 1959 / Sud Algerie
+     * Extent: Algeria - 35 grads to 38.5 grads North (31°30'N to 34°39'N)
+     * Replaces Voirol 1879 / Sud Algerie ancienne (code 30494). Grid coordinates on average across Algeria are
+     * unchanged although local differences reach 30 metres; geographic coordinate equivalents do change. INCT uses to
+     * south of 31°30'N; OGP recommends UTM.
+     */
+    public const EPSG_NORD_SAHARA_1959_SUD_ALGERIE = 'urn:ogc:def:crs:EPSG::30792';
+
+    /**
+     * Nord Sahara 1959 / UTM zone 29N
+     * Extent: Algeria - west of 6°W (of Greenwich).
+     */
+    public const EPSG_NORD_SAHARA_1959_UTM_ZONE_29N = 'urn:ogc:def:crs:EPSG::30729';
+
+    /**
+     * Nord Sahara 1959 / UTM zone 30N
+     * Extent: Algeria - between 6°W and 0°W (of Greenwich).
+     */
+    public const EPSG_NORD_SAHARA_1959_UTM_ZONE_30N = 'urn:ogc:def:crs:EPSG::30730';
+
+    /**
+     * Nord Sahara 1959 / UTM zone 31N
+     * Extent: Algeria - between 0°E and 6°E (of Greenwich).
+     */
+    public const EPSG_NORD_SAHARA_1959_UTM_ZONE_31N = 'urn:ogc:def:crs:EPSG::30731';
+
+    /**
+     * Nord Sahara 1959 / UTM zone 32N
+     * Extent: Algeria - east of 6°E (of Greenwich).
+     */
+    public const EPSG_NORD_SAHARA_1959_UTM_ZONE_32N = 'urn:ogc:def:crs:EPSG::30732';
+
+    /**
+     * NSIDC EASE-Grid Global
+     * Extent: World between 86°S and 86°N
+     * Used as basis for Equal-Area Scalable Earth Grid (EASE-Grid). See information source for equations to define
+     * EASE-Grid overlay. Superseded by WGS 84 / NSIDC EASE-Grid 2.0 Global (CRS code 6933), which should be preferred
+     * for new data.
+     */
+    public const EPSG_NSIDC_EASE_GRID_GLOBAL = 'urn:ogc:def:crs:EPSG::3410';
+
+    /**
+     * NSIDC EASE-Grid North
+     * Extent: Northern hemisphere
+     * Used as basis for Equal-Area Scalable Earth Grid (EASE-Grid). See information source for equations to define
+     * EASE-Grid overlay. Superseded by WGS 84 / NSIDC EASE-Grid 2.0 North (CRS code 6931), which should be preferred
+     * for new data.
+     */
+    public const EPSG_NSIDC_EASE_GRID_NORTH = 'urn:ogc:def:crs:EPSG::3408';
+
+    /**
+     * NSIDC EASE-Grid South
+     * Extent: Southern hemisphere
+     * Used as basis for Equal-Area Scalable Earth Grid (EASE-Grid). See information source for equations to define
+     * EASE-Grid overlay. Superseded by WGS 84 / NSIDC EASE-Grid 2.0 South (CRS code 6932), which should be preferred
+     * for new data.
+     */
+    public const EPSG_NSIDC_EASE_GRID_SOUTH = 'urn:ogc:def:crs:EPSG::3409';
+
+    /**
+     * NSIDC Sea Ice Polar Stereographic North
+     * Extent: Northern hemisphere - north of 60°N, including Arctic
+     * The datum is unspecified. Uncertainty in location of over 1 km may result; at the coarse resolution and very
+     * small scales for which this system should be used this uncertainty may be insignificant. See CRS 3413 for
+     * geodetically preferred alternative.
+     */
+    public const EPSG_NSIDC_SEA_ICE_POLAR_STEREOGRAPHIC_NORTH = 'urn:ogc:def:crs:EPSG::3411';
+
+    /**
+     * NSIDC Sea Ice Polar Stereographic South
+     * Extent: Southern hemisphere - south of 60°S - Antarctica
+     * The datum is unspecified. Uncertainty in location of over 1 km may result; at the coarse resolution and very
+     * small scales for which this system should be used this uncertainty may be insignificant. See CRS 3976 for
+     * geodetically preferred alternative.
+     */
+    public const EPSG_NSIDC_SEA_ICE_POLAR_STEREOGRAPHIC_SOUTH = 'urn:ogc:def:crs:EPSG::3412';
+
+    /**
+     * NTF (Paris) / Lambert Centre France
+     * Extent: France mainland onshore between 50.5 grads and 53.5 grads North (45°27'N to 48°09'N)
+     * Replaced by NTF (Paris) / France zone II (code 27572) from 1972.
+     */
+    public const EPSG_NTF_PARIS_LAMBERT_CENTRE_FRANCE = 'urn:ogc:def:crs:EPSG::27562';
+
+    /**
+     * NTF (Paris) / Lambert Corse
+     * Extent: France - Corsica onshore
+     * Replaced by NTF (Paris) / France zone IV (code 27574) from 1972.
+     */
+    public const EPSG_NTF_PARIS_LAMBERT_CORSE = 'urn:ogc:def:crs:EPSG::27564';
+
+    /**
+     * NTF (Paris) / Lambert Nord France
+     * Extent: France mainland onshore north of 53.5 grads North (48°09'N)
+     * Replaced by NTF (Paris) / France zone I (code 27571) from 1972.
+     */
+    public const EPSG_NTF_PARIS_LAMBERT_NORD_FRANCE = 'urn:ogc:def:crs:EPSG::27561';
+
+    /**
+     * NTF (Paris) / Lambert Sud France
+     * Extent: France - mainland onshore south of 50.5 grads North (45°27'N)
+     * Replaced by NTF (Paris) / France zone III (code 27573) from 1972.
+     */
+    public const EPSG_NTF_PARIS_LAMBERT_SUD_FRANCE = 'urn:ogc:def:crs:EPSG::27563';
+
+    /**
+     * NTF (Paris) / Lambert zone I
+     * Extent: France mainland onshore north of 53.5 grads North (48°09'N)
+     * Introduced 1972. Replaces NTF (Paris) / Lambert Nord France (code 27561).
+     */
+    public const EPSG_NTF_PARIS_LAMBERT_ZONE_I = 'urn:ogc:def:crs:EPSG::27571';
+
+    /**
+     * NTF (Paris) / Lambert zone II
+     * Extent: France mainland onshore between 50.5 grads and 53.5 grads North (45°27'N to 48°09'N). Also used over
+     * all onshore mainland France
+     * Introduced 1972. Replaces NTF (Paris) / Lambert Centre France (code 27562).
+     */
+    public const EPSG_NTF_PARIS_LAMBERT_ZONE_II = 'urn:ogc:def:crs:EPSG::27572';
+
+    /**
      * NTF (Paris) / Lambert zone III
      * Extent: France - mainland onshore south of 50.5 grads North (45°27'N)
      * Introduced 1972. Replaces NTF (Paris) / Lambert Sud France (code 27563).

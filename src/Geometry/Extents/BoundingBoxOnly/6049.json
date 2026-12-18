@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6049",
+    "title": "North America/USA - Alaska - Denali Highway",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-148.75, 62.69], [-143.51000000000002, 62.69], [-143.51000000000002, 64.35], [-148.75, 64.35], [-148.75, 62.69]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6164",
+    "title": "North America/USA - Colorado - Montrose",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-108.47999999999999, 38.23], [-107.4, 38.23], [-107.4, 39.04], [-108.47999999999999, 39.04], [-108.47999999999999, 38.23]
+        ]
+    ]
+}

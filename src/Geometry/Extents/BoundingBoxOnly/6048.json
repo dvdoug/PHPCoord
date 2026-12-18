@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6048",
+    "title": "North America/USA - Alaska - Dalton Highway South",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-151.21, 65.59], [-149.25, 65.59], [-149.25, 68.14999999999999], [-151.21, 68.14999999999999], [-151.21, 65.59]
+        ]
+    ]
+}

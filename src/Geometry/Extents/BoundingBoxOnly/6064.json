@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6064",
+    "title": "North America/USA - Alaska - Point Lay-Kaktovik",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-163.39, 68.44000000000001], [-140.9, 68.44000000000001], [-140.9, 70.49], [-163.39, 70.49], [-163.39, 68.44000000000001]
+        ]
+    ]
+}

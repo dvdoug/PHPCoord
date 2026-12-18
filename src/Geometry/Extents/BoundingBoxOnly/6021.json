@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6021",
+    "title": "North America/USA - Alaska - Peninsula",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-160.01, 55.53], [-153.29, 55.53], [-153.29, 61.01], [-160.01, 61.01], [-160.01, 55.53]
+        ]
+    ]
+}

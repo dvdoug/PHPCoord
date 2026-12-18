@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6031",
+    "title": "North America/USA - Alaska - Gateway",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-147.31, 60.29], [-140.9, 60.29], [-140.9, 65.14], [-147.31, 65.14], [-147.31, 60.29]
+        ]
+    ]
+}

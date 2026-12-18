@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6038",
+    "title": "North America/USA - Alaska - Ambler",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-160.65, 66.04], [-151, 66.04], [-151, 67.89999999999999], [-160.65, 67.89999999999999], [-160.65, 66.04]
+        ]
+    ]
+}

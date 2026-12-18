@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6181",
+    "title": "North America/USA - Colorado - Fort Morgan",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-104.5, 39.629999999999995], [-103.36, 39.629999999999995], [-103.36, 40.63], [-104.5, 40.63], [-104.5, 39.629999999999995]
+        ]
+    ]
+}

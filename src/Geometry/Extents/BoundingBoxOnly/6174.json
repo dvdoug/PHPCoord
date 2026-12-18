@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6174",
+    "title": "North America/USA - Colorado - South Park",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-106.32, 38.3], [-104.83000000000001, 38.3], [-104.83000000000001, 39.67], [-106.32, 39.67], [-106.32, 38.3]
+        ]
+    ]
+}

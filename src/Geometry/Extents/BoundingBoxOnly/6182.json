@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6182",
+    "title": "North America/USA - Colorado - Front Range North",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-105.44, 39.78], [-103.83000000000001, 39.78], [-103.83000000000001, 41.11], [-105.44, 41.11], [-105.44, 39.78]
+        ]
+    ]
+}

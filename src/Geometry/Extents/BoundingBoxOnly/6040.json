@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6040",
+    "title": "North America/USA - Alaska - Anchorage-Homer",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-152.57, 58.71], [-146.14000000000001, 58.71], [-146.14000000000001, 62.9], [-152.57, 62.9], [-152.57, 58.71]
+        ]
+    ]
+}

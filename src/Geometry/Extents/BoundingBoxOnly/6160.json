@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6160",
+    "title": "North America/USA - Colorado - Four Corners",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-109.14999999999999, 36.89], [-107.86, 36.89], [-107.86, 38.26], [-109.14999999999999, 38.26], [-109.14999999999999, 36.89]
+        ]
+    ]
+}

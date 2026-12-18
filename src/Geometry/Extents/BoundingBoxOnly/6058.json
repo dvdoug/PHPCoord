@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6058",
+    "title": "North America/USA - Alaska - Lower Yukon-Nunivak Island",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-167.67, 59.589999999999996], [-155.79, 59.589999999999996], [-155.79, 64.94999999999999], [-167.67, 64.94999999999999], [-167.67, 59.589999999999996]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6016",
+    "title": "North America/USA - Alaska - Southeast",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-138.13, 54.53], [-129.87, 54.53], [-129.87, 59.9], [-138.13, 59.9], [-138.13, 54.53]
+        ]
+    ]
+}

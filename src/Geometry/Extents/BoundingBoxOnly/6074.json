@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6074",
+    "title": "North America/USA - Alaska - Yakutat",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-143.63, 58.69], [-137.39000000000001, 58.69], [-137.39000000000001, 60.46], [-143.63, 60.46], [-143.63, 58.69]
+        ]
+    ]
+}
