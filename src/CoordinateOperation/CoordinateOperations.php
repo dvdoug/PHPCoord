@@ -20702,6 +20702,12 @@ class CoordinateOperations
             'extent' => ['urn:ogc:def:area:EPSG::3255'],
             'extent_name' => 'Guam - onshore',
         ],
+        'urn:ogc:def:coordinateOperation:EPSG::12622' => [
+            'name' => 'NAD83(2011) to NATRF2022e2020 (1)',
+            'method' => 'urn:ogc:def:method:EPSG::1075',
+            'extent' => ['urn:ogc:def:area:EPSG::2374'],
+            'extent_name' => 'USA - CONUS including EEZ',
+        ],
         'urn:ogc:def:coordinateOperation:EPSG::12623' => [
             'name' => 'SPCS2022 Michigan Roscommon zone (meter)',
             'method' => 'urn:ogc:def:method:EPSG::9801',
@@ -20737,6 +20743,12 @@ class CoordinateOperations
             'method' => 'urn:ogc:def:method:EPSG::9801',
             'extent' => ['urn:ogc:def:area:EPSG::6216'],
             'extent_name' => 'USA - Michigan - Kalamazoo',
+        ],
+        'urn:ogc:def:coordinateOperation:EPSG::12629' => [
+            'name' => 'NAD83(2011) to NATRF2022e2020 (2)',
+            'method' => 'urn:ogc:def:method:EPSG::1075',
+            'extent' => ['urn:ogc:def:area:EPSG::2373'],
+            'extent_name' => 'USA - Alaska including EEZ',
         ],
         'urn:ogc:def:coordinateOperation:EPSG::12630' => [
             'name' => 'SPCS83 Nebraska zone (meter)',

@@ -7066,6 +7066,30 @@ WGS 84 + MSL height
 
 Component vertical CRS is not specific to any location or epoch.
 
+WGS 84 + MSS-DTU21 depth
+------------------------
+| Extent: World
+
+.. code-block:: php
+
+    Compound::fromSRID(Compound::EPSG_WGS_84_PLUS_MSS_DTU21_DEPTH)
+    Compound::fromSRID('urn:ogc:def:crs:EPSG::31951')
+    CoordinateReferenceSystem::fromSRID(Compound::EPSG_WGS_84_PLUS_MSS_DTU21_DEPTH)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::31951')
+
+
+WGS 84 + MSS-DTU25 depth
+------------------------
+| Extent: World
+
+.. code-block:: php
+
+    Compound::fromSRID(Compound::EPSG_WGS_84_PLUS_MSS_DTU25_DEPTH)
+    Compound::fromSRID('urn:ogc:def:crs:EPSG::31953')
+    CoordinateReferenceSystem::fromSRID(Compound::EPSG_WGS_84_PLUS_MSS_DTU25_DEPTH)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::31953')
+
+
 WGS 84 / World Mercator + EGM2008 height
 ----------------------------------------
 | Extent: World between 80°S and 84°N

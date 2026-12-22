@@ -3996,6 +3996,18 @@ class Compound extends CoordinateReferenceSystem
     public const EPSG_WGS_84_PLUS_MSL_HEIGHT = 'urn:ogc:def:crs:EPSG::9705';
 
     /**
+     * WGS 84 + MSS-DTU21 depth
+     * Extent: World.
+     */
+    public const EPSG_WGS_84_PLUS_MSS_DTU21_DEPTH = 'urn:ogc:def:crs:EPSG::31951';
+
+    /**
+     * WGS 84 + MSS-DTU25 depth
+     * Extent: World.
+     */
+    public const EPSG_WGS_84_PLUS_MSS_DTU25_DEPTH = 'urn:ogc:def:crs:EPSG::31953';
+
+    /**
      * WGS 84 / World Mercator + EGM2008 height
      * Extent: World between 80°S and 84°N
      * Note: for preliminary concept visualisation only. Detailed design will require use of appropriate low-distortion

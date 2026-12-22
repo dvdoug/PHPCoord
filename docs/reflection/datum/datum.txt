@@ -7283,6 +7283,30 @@ MSL UK & Ireland VORF08 is defined by the Vertical Offshore Reference Frame v2.1
 
 OSGM05 model used.
 
+Mean Sea Surface DTU21
+----------------------
+| Type: Vertical
+| Extent: World
+
+.. code-block:: php
+
+    Datum::fromSRID(Datum::EPSG_MEAN_SEA_SURFACE_DTU21)
+    Datum::fromSRID('urn:ogc:def:datum:EPSG::1475')
+
+Defined by the DTU21 MSS model, a 1-minute resolution Mean Sea Surface computed over the 1993-2012 period from multiple satellites.
+
+Mean Sea Surface DTU25
+----------------------
+| Type: Vertical
+| Extent: World
+
+.. code-block:: php
+
+    Datum::fromSRID(Datum::EPSG_MEAN_SEA_SURFACE_DTU25)
+    Datum::fromSRID('urn:ogc:def:datum:EPSG::1477')
+
+Defined by the DTU25 MSS model, a 1-km (1/100 deg) resolution Mean Sea Surface derived using satellite data including SWOT altimetry. The MSS is referenced to the 1993-2012 period (center time 2003.01.01) in agreement with older MSS models.
+
 Melilla
 -------
 | Type: Vertical
@@ -7589,7 +7613,7 @@ Realized through the third precise levelling network. Uses normal heights. Repla
 NAD83 (Continuously Operating Reference Station 1996)
 -----------------------------------------------------
 | Type: Geodetic
-| Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS)
+| Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS). Virgin Islands (US)
 
 .. code-block:: php
 
@@ -7643,7 +7667,7 @@ In CONUS, American Samoa and Guam replaced by NAD83(FBN). In Alaska replaced by 
 NAD83 (National Spatial Reference System 2007)
 ----------------------------------------------
 | Type: Geodetic
-| Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS)
+| Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS). Virgin Islands (US)
 
 .. code-block:: php
 
@@ -7657,7 +7681,7 @@ Replaced by NAD83 (National Spatial Reference System 2011), datum code 1116.
 NAD83 (National Spatial Reference System 2011)
 ----------------------------------------------
 | Type: Geodetic
-| Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS)
+| Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS). Virgin Islands (US)
 
 .. code-block:: php
 

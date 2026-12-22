@@ -243,6 +243,26 @@ to CATRF2022e2020 (Geographic2D)
 
     "
 
+
+to NAD83(2011) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(2011) to CATRF2022e2020 (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12392``
+    | Extent: Caribbean - Puerto Rico and US Virgin Islands - onshore",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_2011),
+            latitudeDifferenceFile: NADCON5NAD832011CATRF20222020PRVILatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD832011CATRF20222020PRVILongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD832011CATRF20222020PRVIHeightProvider->provideGrid()
+        )
+
+    "
+
 CGRS93
 ------
 ``Geographic3D::fromSRID(Geographic3D::EPSG_CGRS93)``
@@ -5294,6 +5314,26 @@ to MATRF2022e2020 (Geographic2D)
 
     "
 
+
+to NAD83(MA11) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(MA11) to MATRF2022e2020 (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12393``
+    | Extent: Pacific - Guam and NMI - onshore",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_MA11),
+            latitudeDifferenceFile: NADCON5NAD83MA11MATRF20222020GuamCnMILatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD83MA11MATRF20222020GuamCnMILongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD83MA11MATRF20222020GuamCnMIHeightProvider->provideGrid()
+        )
+
+    "
+
 MGI
 ---
 ``Geographic3D::fromSRID(Geographic3D::EPSG_MGI)``
@@ -5513,6 +5553,26 @@ NAD83(2011)
 -----------
 ``Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_2011)``
 
+to CATRF2022e2020 (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(2011) to CATRF2022e2020 (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12392``
+    | Extent: Caribbean - Puerto Rico and US Virgin Islands - onshore",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_CATRF2022E2020),
+            latitudeDifferenceFile: NADCON5NAD832011CATRF20222020PRVILatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD832011CATRF20222020PRVILongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD832011CATRF20222020PRVIHeightProvider->provideGrid()
+        )
+
+    "
+
+
 to NAD83(2011) (Geographic2D)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 .. csv-table::
@@ -5593,6 +5653,82 @@ to NAD83(2011) + VIVD09 height (Compound)
             to: Compound::fromSRID(Compound::EPSG_NAD83_2011_PLUS_VIVD09_HEIGHT),
             geoidHeightCorrectionModelFile: GTXGEOID18PRVIProvider->provideGrid(),
             EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::6318'
+        )
+
+    "
+
+
+to NAD83(NSRS2007) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(NSRS2007) to NAD83(2011) (2)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8552``
+    | Extent: USA - Alaska",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_NSRS2007),
+            latitudeDifferenceFile: NADCON5NAD832007NAD832011AlaskaLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD832007NAD832011AlaskaLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD832007NAD832011AlaskaHeightProvider->provideGrid()
+        )
+
+    "
+    "| Name: NAD83(NSRS2007) to NAD83(2011) (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8559``
+    | Extent: USA - CONUS and GoM",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_NSRS2007),
+            latitudeDifferenceFile: NADCON5NAD832007NAD832011CONUSLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD832007NAD832011CONUSLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD832007NAD832011CONUSHeightProvider->provideGrid()
+        )
+
+    "
+    "| Name: NAD83(NSRS2007) to NAD83(2011) (3)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8673``
+    | Extent: Caribbean - Puerto Rico and US Virgin Islands",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_NSRS2007),
+            latitudeDifferenceFile: NADCON5NAD832007NAD832011PRVILatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD832007NAD832011PRVILongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD832007NAD832011PRVIHeightProvider->provideGrid()
+        )
+
+    "
+
+
+to NATRF2022e2020 (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(2011) to NATRF2022e2020 (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12622``
+    | Extent: USA - CONUS including EEZ",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NATRF2022E2020),
+            latitudeDifferenceFile: NADCON5NAD832011NATRF20222020CONUSLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD832011NATRF20222020CONUSLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD832011NATRF20222020CONUSHeightProvider->provideGrid()
+        )
+
+    "
+    "| Name: NAD83(2011) to NATRF2022e2020 (2)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12629``
+    | Extent: USA - Alaska including EEZ",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NATRF2022E2020),
+            latitudeDifferenceFile: NADCON5NAD832011NATRF20222020AlaskaLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD832011NATRF20222020AlaskaLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD832011NATRF20222020AlaskaHeightProvider->provideGrid()
         )
 
     "
@@ -6693,9 +6829,165 @@ to NAD83(FBN) (Geographic2D)
 
     "
 
+
+to NAD83(HARN Corrected) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(HARN Corrected) to NAD83(FBN) (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8867``
+    | Extent: Caribbean - Puerto Rico and US Virgin Islands - onshore",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_HARN_CORRECTED),
+            latitudeDifferenceFile: NADCON5NAD831997NAD832002PRVILatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD831997NAD832002PRVILongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD831997NAD832002PRVIHeightProvider->provideGrid()
+        )
+
+    "
+
+
+to NAD83(HARN) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(HARN) to NAD83(FBN) (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8861``
+    | Extent: USA - CONUS and GoM",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_HARN),
+            latitudeDifferenceFile: NADCON5NAD83HARNNAD83FBNCONUSLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD83HARNNAD83FBNCONUSLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD83HARNNAD83FBNCONUSHeightProvider->provideGrid()
+        )
+
+    "
+    "| Name: NAD83(HARN) to NAD83(FBN) (2)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8863``
+    | Extent: American Samoa - 2 main island groups and Rose Island",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_HARN),
+            latitudeDifferenceFile: NADCON5NAD831993NAD832002ASLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD831993NAD832002ASLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD831993NAD832002ASHeightProvider->provideGrid()
+        )
+
+    "
+    "| Name: NAD83(HARN) to NAD83(FBN) (3)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8865``
+    | Extent: Pacific - Guam and NMI - onshore",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_HARN),
+            latitudeDifferenceFile: NADCON5NAD831993NAD832002GuamCnMILatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD831993NAD832002GuamCnMILongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD831993NAD832002GuamCnMIHeightProvider->provideGrid()
+        )
+
+    "
+
+
+to NAD83(MA11) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(FBN) to NAD83(MA11) (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8866``
+    | Extent: Pacific - Guam and NMI - onshore",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_MA11),
+            latitudeDifferenceFile: NADCON5NAD832002NAD83MA11GuamCnMILatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD832002NAD83MA11GuamCnMILongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD832002NAD83MA11GuamCnMIHeightProvider->provideGrid()
+        )
+
+    "
+
+
+to NAD83(NSRS2007) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(FBN) to NAD83(NSRS2007) (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8862``
+    | Extent: USA - CONUS and GoM",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_NSRS2007),
+            latitudeDifferenceFile: NADCON5NAD83FBNNAD832007CONUSLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD83FBNNAD832007CONUSLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD83FBNNAD832007CONUSHeightProvider->provideGrid()
+        )
+
+    "
+    "| Name: NAD83(FBN) to NAD83(NSRS2007) (2)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8868``
+    | Extent: Caribbean - Puerto Rico and US Virgin Islands - onshore",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_NSRS2007),
+            latitudeDifferenceFile: NADCON5NAD832002NAD832007PRVILatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD832002NAD832007PRVILongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD832002NAD832007PRVIHeightProvider->provideGrid()
+        )
+
+    "
+
+
+to NAD83(PA11) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(FBN) to NAD83(PA11) (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8864``
+    | Extent: American Samoa - 2 main island groups and Rose Island",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_PA11),
+            latitudeDifferenceFile: NADCON5NAD832002NAD83PA11ASLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD832002NAD83PA11ASLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD832002NAD83PA11ASHeightProvider->provideGrid()
+        )
+
+    "
+
 NAD83(HARN Corrected)
 ---------------------
 ``Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_HARN_CORRECTED)``
+
+to NAD83(FBN) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(HARN Corrected) to NAD83(FBN) (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8867``
+    | Extent: Caribbean - Puerto Rico and US Virgin Islands - onshore",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_FBN),
+            latitudeDifferenceFile: NADCON5NAD831997NAD832002PRVILatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD831997NAD832002PRVILongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD831997NAD832002PRVIHeightProvider->provideGrid()
+        )
+
+    "
+
 
 to NAD83(HARN Corrected) (Geographic2D)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -6713,9 +7005,93 @@ to NAD83(HARN Corrected) (Geographic2D)
 
     "
 
+
+to NAD83(HARN) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(HARN) to NAD83(HARN Corrected) (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::9181``
+    | Extent: Caribbean - Puerto Rico and US Virgin Islands - onshore",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_HARN),
+            latitudeDifferenceFile: NADCON5NAD831993NAD831997PRVILatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD831993NAD831997PRVILongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD831993NAD831997PRVIHeightProvider->provideGrid()
+        )
+
+    "
+
 NAD83(HARN)
 -----------
 ``Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_HARN)``
+
+to NAD83(FBN) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(HARN) to NAD83(FBN) (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8861``
+    | Extent: USA - CONUS and GoM",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_FBN),
+            latitudeDifferenceFile: NADCON5NAD83HARNNAD83FBNCONUSLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD83HARNNAD83FBNCONUSLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD83HARNNAD83FBNCONUSHeightProvider->provideGrid()
+        )
+
+    "
+    "| Name: NAD83(HARN) to NAD83(FBN) (2)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8863``
+    | Extent: American Samoa - 2 main island groups and Rose Island",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_FBN),
+            latitudeDifferenceFile: NADCON5NAD831993NAD832002ASLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD831993NAD832002ASLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD831993NAD832002ASHeightProvider->provideGrid()
+        )
+
+    "
+    "| Name: NAD83(HARN) to NAD83(FBN) (3)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8865``
+    | Extent: Pacific - Guam and NMI - onshore",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_FBN),
+            latitudeDifferenceFile: NADCON5NAD831993NAD832002GuamCnMILatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD831993NAD832002GuamCnMILongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD831993NAD832002GuamCnMIHeightProvider->provideGrid()
+        )
+
+    "
+
+
+to NAD83(HARN Corrected) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(HARN) to NAD83(HARN Corrected) (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::9181``
+    | Extent: Caribbean - Puerto Rico and US Virgin Islands - onshore",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_HARN_CORRECTED),
+            latitudeDifferenceFile: NADCON5NAD831993NAD831997PRVILatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD831993NAD831997PRVILongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD831993NAD831997PRVIHeightProvider->provideGrid()
+        )
+
+    "
+
 
 to NAD83(HARN) (Geographic2D)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -6729,6 +7105,46 @@ to NAD83(HARN) (Geographic2D)
 
         $point->threeDToTwoD(
             to: Geographic2D::fromSRID(Geographic2D::EPSG_NAD83_HARN)
+        )
+
+    "
+
+
+to NAD83(NSRS2007) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(HARN) to NAD83(NSRS2007) (2)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8551``
+    | Extent: USA - Alaska including EEZ",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_NSRS2007),
+            latitudeDifferenceFile: NADCON5NAD831992NAD832007AlaskaLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD831992NAD832007AlaskaLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD831992NAD832007AlaskaHeightProvider->provideGrid()
+        )
+
+    "
+
+
+to NAD83(PA11) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(HARN) to NAD83(PA11) (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8661``
+    | Extent: USA - Hawaii - onshore",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_PA11),
+            latitudeDifferenceFile: NADCON5NAD831993NAD83PA11HawaiiLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD831993NAD83PA11HawaiiLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD831993NAD83PA11HawaiiHeightProvider->provideGrid()
         )
 
     "
@@ -6750,6 +7166,46 @@ to GUVD04 height (Vertical)
         $point->geographic3DToGravityHeightFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_GUVD04_HEIGHT),
             geoidHeightCorrectionModelFile: GTXGEOID12BGuamMIProvider->provideGrid()
+        )
+
+    "
+
+
+to MATRF2022e2020 (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(MA11) to MATRF2022e2020 (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12393``
+    | Extent: Pacific - Guam and NMI - onshore",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_MATRF2022E2020),
+            latitudeDifferenceFile: NADCON5NAD83MA11MATRF20222020GuamCnMILatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD83MA11MATRF20222020GuamCnMILongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD83MA11MATRF20222020GuamCnMIHeightProvider->provideGrid()
+        )
+
+    "
+
+
+to NAD83(FBN) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(FBN) to NAD83(MA11) (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8866``
+    | Extent: Pacific - Guam and NMI - onshore",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_FBN),
+            latitudeDifferenceFile: NADCON5NAD832002NAD83MA11GuamCnMILatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD832002NAD83MA11GuamCnMILongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD832002NAD83MA11GuamCnMIHeightProvider->provideGrid()
         )
 
     "
@@ -6851,6 +7307,102 @@ NAD83(NSRS2007)
 ---------------
 ``Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_NSRS2007)``
 
+to NAD83(2011) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(NSRS2007) to NAD83(2011) (2)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8552``
+    | Extent: USA - Alaska",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_2011),
+            latitudeDifferenceFile: NADCON5NAD832007NAD832011AlaskaLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD832007NAD832011AlaskaLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD832007NAD832011AlaskaHeightProvider->provideGrid()
+        )
+
+    "
+    "| Name: NAD83(NSRS2007) to NAD83(2011) (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8559``
+    | Extent: USA - CONUS and GoM",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_2011),
+            latitudeDifferenceFile: NADCON5NAD832007NAD832011CONUSLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD832007NAD832011CONUSLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD832007NAD832011CONUSHeightProvider->provideGrid()
+        )
+
+    "
+    "| Name: NAD83(NSRS2007) to NAD83(2011) (3)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8673``
+    | Extent: Caribbean - Puerto Rico and US Virgin Islands",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_2011),
+            latitudeDifferenceFile: NADCON5NAD832007NAD832011PRVILatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD832007NAD832011PRVILongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD832007NAD832011PRVIHeightProvider->provideGrid()
+        )
+
+    "
+
+
+to NAD83(FBN) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(FBN) to NAD83(NSRS2007) (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8862``
+    | Extent: USA - CONUS and GoM",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_FBN),
+            latitudeDifferenceFile: NADCON5NAD83FBNNAD832007CONUSLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD83FBNNAD832007CONUSLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD83FBNNAD832007CONUSHeightProvider->provideGrid()
+        )
+
+    "
+    "| Name: NAD83(FBN) to NAD83(NSRS2007) (2)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8868``
+    | Extent: Caribbean - Puerto Rico and US Virgin Islands - onshore",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_FBN),
+            latitudeDifferenceFile: NADCON5NAD832002NAD832007PRVILatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD832002NAD832007PRVILongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD832002NAD832007PRVIHeightProvider->provideGrid()
+        )
+
+    "
+
+
+to NAD83(HARN) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(HARN) to NAD83(NSRS2007) (2)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8551``
+    | Extent: USA - Alaska including EEZ",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_HARN),
+            latitudeDifferenceFile: NADCON5NAD831992NAD832007AlaskaLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD831992NAD832007AlaskaLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD831992NAD832007AlaskaHeightProvider->provideGrid()
+        )
+
+    "
+
+
 to NAD83(NSRS2007) (Geographic2D)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 .. csv-table::
@@ -6884,6 +7436,46 @@ to ASVD02 height (Vertical)
         $point->geographic3DToGravityHeightFromGrid(
             to: Vertical::fromSRID(Vertical::EPSG_ASVD02_HEIGHT),
             geoidHeightCorrectionModelFile: GTXGEOID12BAmericaSamoaProvider->provideGrid()
+        )
+
+    "
+
+
+to NAD83(FBN) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(FBN) to NAD83(PA11) (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8864``
+    | Extent: American Samoa - 2 main island groups and Rose Island",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_FBN),
+            latitudeDifferenceFile: NADCON5NAD832002NAD83PA11ASLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD832002NAD83PA11ASLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD832002NAD83PA11ASHeightProvider->provideGrid()
+        )
+
+    "
+
+
+to NAD83(HARN) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(HARN) to NAD83(PA11) (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::8661``
+    | Extent: USA - Hawaii - onshore",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_HARN),
+            latitudeDifferenceFile: NADCON5NAD831993NAD83PA11HawaiiLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD831993NAD83PA11HawaiiLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD831993NAD83PA11HawaiiHeightProvider->provideGrid()
         )
 
     "
@@ -6924,6 +7516,74 @@ to NAD83(PA11) + ASVD02 height (Compound)
 
     "
 
+
+to PATRF2022e2020 (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(PA11) to PATRF2022e2020 (2)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12395``
+    | Extent: USA - Hawaii - onshore",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_PATRF2022E2020),
+            latitudeDifferenceFile: NADCON5NAD83PA11PATRF20222020HawaiiLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD83PA11PATRF20222020HawaiiLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD83PA11PATRF20222020HawaiiHeightProvider->provideGrid()
+        )
+
+    "
+    "| Name: NAD83(PA11) to PATRF2022e2020 (3)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12396``
+    | Extent: USA - Hawaii NW islands onshore east of 177°15'W",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_PATRF2022E2020),
+            latitudeDifferenceFile: NADCON5NAD83PA11PATRF20222020HawaiiNWLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD83PA11PATRF20222020HawaiiNWLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD83PA11PATRF20222020HawaiiNWHeightProvider->provideGrid()
+        )
+
+    "
+    "| Name: NAD83(PA11) to PATRF2022e2020 (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12394``
+    | Extent: American Samoa - 2 main island groups and Rose Island",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_PATRF2022E2020),
+            latitudeDifferenceFile: NADCON5NAD83PA11PATRF20222020ASLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD83PA11PATRF20222020ASLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD83PA11PATRF20222020ASHeightProvider->provideGrid()
+        )
+
+    "
+    "| Name: NAD83(PA11) to PATRF2022e2020 (4)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12404``
+    | Extent: United States Minor Outlying Islands - Johnston Atoll",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_PATRF2022E2020),
+            latitudeDifferenceFile: NADCON5NAD83PA11PATRF20222020JohnstonLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD83PA11PATRF20222020JohnstonLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD83PA11PATRF20222020JohnstonHeightProvider->provideGrid()
+        )
+
+    "
+    "| Name: NAD83(PA11) to PATRF2022e2020 (5)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12407``
+    | Extent: Pacific - United States Minor Outlying Island - Midway, USA - Hawaii NW - Kure",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_PATRF2022E2020),
+            latitudeDifferenceFile: NADCON5NAD83PA11PATRF20222020MidwayKureLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD83PA11PATRF20222020MidwayKureLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD83PA11PATRF20222020MidwayKureHeightProvider->provideGrid()
+        )
+
+    "
+
 NAD83(PACP00)
 -------------
 ``Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_PACP00)``
@@ -6947,6 +7607,38 @@ to NAD83(PACP00) (Geographic2D)
 NATRF2022e2020
 --------------
 ``Geographic3D::fromSRID(Geographic3D::EPSG_NATRF2022E2020)``
+
+to NAD83(2011) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(2011) to NATRF2022e2020 (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12622``
+    | Extent: USA - CONUS including EEZ",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_2011),
+            latitudeDifferenceFile: NADCON5NAD832011NATRF20222020CONUSLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD832011NATRF20222020CONUSLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD832011NATRF20222020CONUSHeightProvider->provideGrid()
+        )
+
+    "
+    "| Name: NAD83(2011) to NATRF2022e2020 (2)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12629``
+    | Extent: USA - Alaska including EEZ",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_2011),
+            latitudeDifferenceFile: NADCON5NAD832011NATRF20222020AlaskaLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD832011NATRF20222020AlaskaLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD832011NATRF20222020AlaskaHeightProvider->provideGrid()
+        )
+
+    "
+
 
 to NATRF2022e2020 (Geographic2D)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -7121,6 +7813,74 @@ to ONGD17 (Geographic2D)
 PATRF2022e2020
 --------------
 ``Geographic3D::fromSRID(Geographic3D::EPSG_PATRF2022E2020)``
+
+to NAD83(PA11) (Geographic3D)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: NAD83(PA11) to PATRF2022e2020 (2)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12395``
+    | Extent: USA - Hawaii - onshore",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_PA11),
+            latitudeDifferenceFile: NADCON5NAD83PA11PATRF20222020HawaiiLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD83PA11PATRF20222020HawaiiLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD83PA11PATRF20222020HawaiiHeightProvider->provideGrid()
+        )
+
+    "
+    "| Name: NAD83(PA11) to PATRF2022e2020 (3)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12396``
+    | Extent: USA - Hawaii NW islands onshore east of 177°15'W",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_PA11),
+            latitudeDifferenceFile: NADCON5NAD83PA11PATRF20222020HawaiiNWLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD83PA11PATRF20222020HawaiiNWLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD83PA11PATRF20222020HawaiiNWHeightProvider->provideGrid()
+        )
+
+    "
+    "| Name: NAD83(PA11) to PATRF2022e2020 (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12394``
+    | Extent: American Samoa - 2 main island groups and Rose Island",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_PA11),
+            latitudeDifferenceFile: NADCON5NAD83PA11PATRF20222020ASLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD83PA11PATRF20222020ASLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD83PA11PATRF20222020ASHeightProvider->provideGrid()
+        )
+
+    "
+    "| Name: NAD83(PA11) to PATRF2022e2020 (4)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12404``
+    | Extent: United States Minor Outlying Islands - Johnston Atoll",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_PA11),
+            latitudeDifferenceFile: NADCON5NAD83PA11PATRF20222020JohnstonLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD83PA11PATRF20222020JohnstonLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD83PA11PATRF20222020JohnstonHeightProvider->provideGrid()
+        )
+
+    "
+    "| Name: NAD83(PA11) to PATRF2022e2020 (5)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12407``
+    | Extent: Pacific - United States Minor Outlying Island - Midway, USA - Hawaii NW - Kure",".. code-block:: php
+
+        $point->offsetsFromGridNADCON5(
+            to: Geographic3D::fromSRID(Geographic3D::EPSG_NAD83_PA11),
+            latitudeDifferenceFile: NADCON5NAD83PA11PATRF20222020MidwayKureLatitudeProvider->provideGrid(),
+            longitudeDifferenceFile: NADCON5NAD83PA11PATRF20222020MidwayKureLongitudeProvider->provideGrid(),
+            ellipsoidalHeightDifferenceFile: NADCON5NAD83PA11PATRF20222020MidwayKureHeightProvider->provideGrid()
+        )
+
+    "
+
 
 to PATRF2022e2020 (Geographic2D)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

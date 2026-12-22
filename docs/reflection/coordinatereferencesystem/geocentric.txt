@@ -1982,7 +1982,7 @@ Moznet
 
 NAD83(2011)
 -----------
-| Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS)
+| Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS). Virgin Islands (US)
 
 .. code-block:: php
 
@@ -1995,7 +1995,7 @@ Replaces NAD83(CORS96) and NAD83(NSRS2007) (CRS codes 6781 and 4892).
 
 NAD83(CORS96)
 -------------
-| Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS)
+| Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS). Virgin Islands (US)
 
 .. code-block:: php
 
@@ -2190,7 +2190,7 @@ Replaces NAD83(HARN) (GGN93) and NAD83(FBN) in Guam. Replaced by NAD83(MA11).
 
 NAD83(NSRS2007)
 ---------------
-| Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS)
+| Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS). Virgin Islands (US)
 
 .. code-block:: php
 

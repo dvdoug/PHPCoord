@@ -52006,7 +52006,7 @@ Emulates most of offshore area of NAD27 / BLM 17N (ftUS) (CRS code 32067) to bet
 
 NATRF2022e2020 / Gulf East Central (ft)
 ---------------------------------------
-| Extent: USA - Gulf outer continental shelf (GoM OCS) deep water between approxinately 90°W and 84°W - protraction areas Mobile, Viosca Knoll, Mississippi Canyon, Atwater Valley, Lund, Lund South, Pensacola, Destin Dome, De Soto Canyon, Lloyd Ridge, Henderson, Florida Plain, Campeche Escarpment, Apalachicola, Florida Middle Ground, The Elbow, Vernon Basin, Howell Hook, Rankin
+| Extent: USA - Gulf outer continental shelf (GoM OCS) deep water between approximately 90°W and 84°W - protraction areas Mobile, Viosca Knoll, Mississippi Canyon, Atwater Valley, Lund, Lund South, Pensacola, Destin Dome, De Soto Canyon, Lloyd Ridge, Henderson, Florida Plain, Campeche Escarpment, Apalachicola, Florida Middle Ground, The Elbow, Vernon Basin, Howell Hook, Rankin
 
 .. code-block:: php
 
@@ -52058,7 +52058,7 @@ Emulates offshore area of NAD27 / Texas South (CRS code 32041) to better than 6 
 
 NATRF2022e2020 / Gulf West (ft)
 -------------------------------
-| Extent: USA - Gulf outer continental shelf (GoM OCS) deep water west of approxinately 96°W - protraction areas Corpus Christi, Port Isabel
+| Extent: USA - Gulf outer continental shelf (GoM OCS) deep water west of approximately 96°W - protraction areas Corpus Christi, Port Isabel
 
 .. code-block:: php
 
@@ -52071,7 +52071,7 @@ Emulates offshore deep water area of NAD27 / BLM 14N (ftUS) (CRS code 32064) to 
 
 NATRF2022e2020 / Gulf West Central (ft)
 ---------------------------------------
-| Extent: USA - Gulf outer continental shelf (GoM OCS) deep water between approxinately 96°W and 90°W - protraction areas East Breaks, Alaminos Canyon, Garden Banks, Keathley Canyon, Sigsbee Escarpment, Ewing Bank, Green Canyon, Walker Ridge, Amery Terrace
+| Extent: USA - Gulf outer continental shelf (GoM OCS) deep water between approximately 96°W and 90°W - protraction areas East Breaks, Alaminos Canyon, Garden Banks, Keathley Canyon, Sigsbee Escarpment, Ewing Bank, Green Canyon, Walker Ridge, Amery Terrace
 
 .. code-block:: php
 
