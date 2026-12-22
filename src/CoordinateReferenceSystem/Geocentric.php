@@ -1145,14 +1145,14 @@ class Geocentric extends CoordinateReferenceSystem
 
     /**
      * NAD83(2011)
-     * Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS)
+     * Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS). Virgin Islands (US)
      * Replaces NAD83(CORS96) and NAD83(NSRS2007) (CRS codes 6781 and 4892).
      */
     public const EPSG_NAD83_2011 = 'urn:ogc:def:crs:EPSG::6317';
 
     /**
      * NAD83(CORS96)
-     * Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS)
+     * Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS). Virgin Islands (US)
      * Replaced by NAD83(2011) (CRS code 6317) from 2011-09-06.
      */
     public const EPSG_NAD83_CORS96 = 'urn:ogc:def:crs:EPSG::6781';
@@ -1284,7 +1284,7 @@ class Geocentric extends CoordinateReferenceSystem
 
     /**
      * NAD83(NSRS2007)
-     * Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS)
+     * Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS). Virgin Islands (US)
      * Replaces NAD83(HARN) and NAD83(FBN). Replaced by NAD83(2011).
      */
     public const EPSG_NAD83_NSRS2007 = 'urn:ogc:def:crs:EPSG::4892';

@@ -2471,5 +2471,21 @@ trait VerticalSRIDData
             'extent_name' => 'Indonesia',
             'help' => 'Physical height component of national vertical control network (JKVN). Orthometric heights. Replaces INAGeoid2020 v1 height (CRS code 9471).',
         ],
+        'urn:ogc:def:crs:EPSG::31941' => [
+            'name' => 'MSS-DTU21 depth',
+            'coordinate_system' => 'urn:ogc:def:cs:EPSG::6498',
+            'datum' => 'urn:ogc:def:datum:EPSG::1475',
+            'extent' => ['urn:ogc:def:area:EPSG::1262'],
+            'extent_name' => 'World',
+            'help' => '',
+        ],
+        'urn:ogc:def:crs:EPSG::31943' => [
+            'name' => 'MSS-DTU25 depth',
+            'coordinate_system' => 'urn:ogc:def:cs:EPSG::6498',
+            'datum' => 'urn:ogc:def:datum:EPSG::1477',
+            'extent' => ['urn:ogc:def:area:EPSG::1262'],
+            'extent_name' => 'World',
+            'help' => '',
+        ],
     ];
 }

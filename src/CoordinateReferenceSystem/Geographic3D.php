@@ -1155,7 +1155,7 @@ class Geographic3D extends Geographic
 
     /**
      * NAD83(2011)
-     * Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS)
+     * Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS). Virgin Islands (US)
      * Note: this CRS includes longitudes which are POSITIVE EAST. Replaces NAD83(CORS96) and NAD83(NSRS2007) (CRS
      * codes 6782 and 4893).
      */
@@ -1163,7 +1163,7 @@ class Geographic3D extends Geographic
 
     /**
      * NAD83(CORS96)
-     * Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS)
+     * Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS). Virgin Islands (US)
      * Note: this CRS includes POSITIVE EAST longitudes. Replaced by NAD83(2011) (CRS code 6319) from 2011-09-06.
      */
     public const EPSG_NAD83_CORS96 = 'urn:ogc:def:crs:EPSG::6782';
@@ -1299,7 +1299,7 @@ class Geographic3D extends Geographic
 
     /**
      * NAD83(NSRS2007)
-     * Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS)
+     * Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS). Virgin Islands (US)
      * Note: this CRS includes longitudes which are POSITIVE EAST. Replaces NAD83(HARN) and NAD83(FBN). Replaced by
      * NAD83(2011).
      */

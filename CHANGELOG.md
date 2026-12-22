@@ -4,7 +4,8 @@
 ### Added
 - Support for the VERTCONv3 vertical offset grid method
 ### Changed
-- Updates to data for USA
+- Updates to data for American Samoa, Guam, Northern Mariana Islands, Puerto Rico,
+  US Minor Outlying Islands, US Virgin Islands and USA
 
 ## [5.13.2] - 2026-12-18
 ### Changed

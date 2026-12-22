@@ -1497,6 +1497,18 @@ class Vertical extends CoordinateReferenceSystem
     public const EPSG_MSL_NLD_DEPTH = 'urn:ogc:def:crs:EPSG::9288';
 
     /**
+     * MSS-DTU21 depth
+     * Extent: World.
+     */
+    public const EPSG_MSS_DTU21_DEPTH = 'urn:ogc:def:crs:EPSG::31941';
+
+    /**
+     * MSS-DTU25 depth
+     * Extent: World.
+     */
+    public const EPSG_MSS_DTU25_DEPTH = 'urn:ogc:def:crs:EPSG::31943';
+
+    /**
      * MVGC height
      * Extent: Saudi Arabia - onshore.
      */

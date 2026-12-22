@@ -5230,6 +5230,25 @@ class Datum
     public const EPSG_MEAN_SEA_LEVEL_UK_AND_IRELAND_VORF08 = 'urn:ogc:def:datum:EPSG::1330';
 
     /**
+     * Mean Sea Surface DTU21
+     * Type: Vertical
+     * Extent: World
+     * Defined by the DTU21 MSS model, a 1-minute resolution Mean Sea Surface computed over the 1993-2012 period from
+     * multiple satellites.
+     */
+    public const EPSG_MEAN_SEA_SURFACE_DTU21 = 'urn:ogc:def:datum:EPSG::1475';
+
+    /**
+     * Mean Sea Surface DTU25
+     * Type: Vertical
+     * Extent: World
+     * Defined by the DTU25 MSS model, a 1-km (1/100 deg) resolution Mean Sea Surface derived using satellite data
+     * including SWOT altimetry. The MSS is referenced to the 1993-2012 period (center time 2003.01.01) in agreement
+     * with older MSS models.
+     */
+    public const EPSG_MEAN_SEA_SURFACE_DTU25 = 'urn:ogc:def:datum:EPSG::1477';
+
+    /**
      * Melilla
      * Type: Vertical
      * Extent: Spain - Melilla onshore
@@ -5443,7 +5462,7 @@ class Datum
     /**
      * NAD83 (Continuously Operating Reference Station 1996)
      * Type: Geodetic
-     * Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS)
+     * Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS). Virgin Islands (US)
      * Defined by time-dependent transformations from ITRF (see CT codes 6864-6866). The ITRF realization used has been
      * changed periodically; ITRF96 in years 1997 through 1999, ITRF97 in 2000 and 2001 and ITRF2000 from 2002.
      * Replaced by NAD83(2011) from 2011-09-06.
@@ -5486,7 +5505,7 @@ class Datum
     /**
      * NAD83 (National Spatial Reference System 2007)
      * Type: Geodetic
-     * Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS)
+     * Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS). Virgin Islands (US)
      * Coordinates of 486 national continually operating reference system (CORS) and 195 collaborative GPS (CGPS) sites
      * constrained to their CORS96 values, ITRF2000 at epoch 2002.0.
      * Replaced by NAD83 (National Spatial Reference System 2011), datum code 1116.
@@ -5496,7 +5515,7 @@ class Datum
     /**
      * NAD83 (National Spatial Reference System 2011)
      * Type: Geodetic
-     * Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS)
+     * Extent: Puerto Rico. USA - Alaska and conterminous (contiguous) lower 48 states (CONUS). Virgin Islands (US)
      * Coordinates of a nationwide adjustment of 79,546 NGS "passive" control stations in CONUS and Alaska, constrained
      * to 1,171 current CORS station coordinates at epoch 2010.0.
      * Replaces NAD83(NSRS2007). Transformation code 7807 from ITRF2008 is understood to underlay the CORS station
@@ -14897,6 +14916,30 @@ Static snapshot at epoch 2020.0 of dynamic CRS GDM2020. Adopted 2021-10-15. Repl
             'ensemble_accuracy' => null,
             'help' => 'Static frame fixed to the stable part of the South American tectonic plate realized by a network of 11 GLSC CORS stations nominally aligned to the dynamic SIRGAS-CON SIR17P01 reference frame (ITRF2014/IGS14) at epoch 2015.0.
 ITRF2020 coordinates of the 11 GLSC CORS stations were derived through the SIRGAS weekly solution SIR23P2268 at epoch 2023.489 and aligned to SIRGAS-CON SIR17P01 at epoch 2015 using a Helmert transformation derived at 12 SIRGAS stations external to Guyana on the stable part of the South American tectonic plate. At epoch 2015.0 the alignment of GGD2015 to SIRGAS-CON SIR17P01, IGS14 and ITRF2014 is to better than 10mm.',
+        ],
+        'urn:ogc:def:datum:EPSG::1475' => [
+            'name' => 'Mean Sea Surface DTU21',
+            'type' => 'vertical',
+            'ellipsoid' => null,
+            'prime_meridian' => null,
+            'conventional_rs' => null,
+            'frame_reference_epoch' => null,
+            'anchor_epoch' => null,
+            'extent_name' => 'World',
+            'ensemble_accuracy' => null,
+            'help' => 'Defined by the DTU21 MSS model, a 1-minute resolution Mean Sea Surface computed over the 1993-2012 period from multiple satellites.',
+        ],
+        'urn:ogc:def:datum:EPSG::1477' => [
+            'name' => 'Mean Sea Surface DTU25',
+            'type' => 'vertical',
+            'ellipsoid' => null,
+            'prime_meridian' => null,
+            'conventional_rs' => null,
+            'frame_reference_epoch' => null,
+            'anchor_epoch' => null,
+            'extent_name' => 'World',
+            'ensemble_accuracy' => null,
+            'help' => 'Defined by the DTU25 MSS model, a 1-km (1/100 deg) resolution Mean Sea Surface derived using satellite data including SWOT altimetry. The MSS is referenced to the 1993-2012 period (center time 2003.01.01) in agreement with older MSS models.',
         ],
         'urn:ogc:def:datum:EPSG::5100' => [
             'name' => 'Mean Sea Level',

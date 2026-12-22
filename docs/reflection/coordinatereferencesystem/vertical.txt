@@ -2536,6 +2536,30 @@ MSL-NLD depth
     CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::9288')
 
 
+MSS-DTU21 depth
+---------------
+| Extent: World
+
+.. code-block:: php
+
+    Vertical::fromSRID(Vertical::EPSG_MSS_DTU21_DEPTH)
+    Vertical::fromSRID('urn:ogc:def:crs:EPSG::31941')
+    CoordinateReferenceSystem::fromSRID(Vertical::EPSG_MSS_DTU21_DEPTH)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::31941')
+
+
+MSS-DTU25 depth
+---------------
+| Extent: World
+
+.. code-block:: php
+
+    Vertical::fromSRID(Vertical::EPSG_MSS_DTU25_DEPTH)
+    Vertical::fromSRID('urn:ogc:def:crs:EPSG::31943')
+    CoordinateReferenceSystem::fromSRID(Vertical::EPSG_MSS_DTU25_DEPTH)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::31943')
+
+
 MVGC height
 -----------
 | Extent: Saudi Arabia - onshore

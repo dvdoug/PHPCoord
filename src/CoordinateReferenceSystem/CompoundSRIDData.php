@@ -6957,5 +6957,29 @@ trait CompoundSRIDData
             ],
             'help' => 'Replaced by RGM23 / UTM zone 38S + IGN 2023 Mayotte height (code 12209) on 2025-03-15.',
         ],
+        'urn:ogc:def:crs:EPSG::31951' => [
+            'name' => 'WGS 84 + MSS-DTU21 depth',
+            'horizontal_crs' => 'urn:ogc:def:crs:EPSG::4326',
+            'horizontal_crs_type' => 'geographic 2D',
+            'vertical_crs' => 'urn:ogc:def:crs:EPSG::31941',
+            'extent' => ['urn:ogc:def:area:EPSG::1262'],
+            'extent_name' => 'World',
+            'scope' => [
+                1026,
+            ],
+            'help' => '',
+        ],
+        'urn:ogc:def:crs:EPSG::31953' => [
+            'name' => 'WGS 84 + MSS-DTU25 depth',
+            'horizontal_crs' => 'urn:ogc:def:crs:EPSG::4326',
+            'horizontal_crs_type' => 'geographic 2D',
+            'vertical_crs' => 'urn:ogc:def:crs:EPSG::31943',
+            'extent' => ['urn:ogc:def:area:EPSG::1262'],
+            'extent_name' => 'World',
+            'scope' => [
+                1026,
+            ],
+            'help' => '',
+        ],
     ];
 }
