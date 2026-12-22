@@ -2147,6 +2147,13 @@ class CRSTransformationsOceania
             'accuracy' => 0,
         ],
         [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::12608',
+            'name' => 'Guam 1963 height to GUVD04 height (1)',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::6639',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::6644',
+            'accuracy' => 0.08,
+        ],
+        [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::9083',
             'name' => 'ITRF2014 to ITRF96 (2)',
             'source_crs' => 'urn:ogc:def:crs:EPSG::7789',

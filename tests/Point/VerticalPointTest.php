@@ -26,6 +26,8 @@ use PHPCoord\CoordinateOperation\GURSHeightSVS2000SVS2010SloveniaProvider;
 use PHPCoord\CoordinateOperation\PatchJGDHeightJGD2011JGD2024JapanProvider;
 use PHPCoord\CoordinateOperation\GTXDunedin1958NZVD2016Provider;
 use PHPCoord\CoordinateOperation\GTXNGVD29NAVD88CONUSCentralProvider;
+use PHPCoord\CoordinateOperation\NADCON5GUVD63GUVD04GuamVerticalOffsetProvider;
+use PHPCoord\CoordinateOperation\NADCON5NGVD29NAVD88CONUSVerticalOffsetProvider;
 use PHPCoord\CoordinateOperation\NTv2VelNAD83CSRSv7CanadaProvider;
 use PHPCoord\CoordinateReferenceSystem\Geographic2D;
 use PHPCoord\CoordinateReferenceSystem\Vertical;
@@ -376,5 +378,41 @@ class VerticalPointTest extends TestCase
         }
 
         return $toTest;
+    }
+
+    public function testVerticalOffsetVERTCONv3NGVD29NAVD88(): void
+    {
+        if (!class_exists(NADCON5NGVD29NAVD88CONUSVerticalOffsetProvider::class)) {
+            self::markTestSkipped('Requires phpcoord/datapack-northamerica');
+        }
+        // Grid node at 95°30'W, 37°N stores 0.137671 m (NAVD88 - NGVD29).
+        $horizontalPoint = GeographicPoint::create(Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020), new Degree(37.0), new Degree(-95.5), null);
+        $from = VerticalPoint::create(Vertical::fromSRID(Vertical::EPSG_NGVD29_HEIGHT_M), new Metre(100));
+        $toCRS = Vertical::fromSRID(Vertical::EPSG_NAVD88_HEIGHT);
+        $to = $from->performOperation('urn:ogc:def:coordinateOperation:EPSG::12434', $toCRS, false, new Metre(0), ['horizontalPoint' => $horizontalPoint]);
+
+        self::assertEqualsWithDelta(100.137671, $to->getHeight()->getValue(), 0.000001);
+
+        $back = $to->performOperation('urn:ogc:def:coordinateOperation:EPSG::12434', Vertical::fromSRID(Vertical::EPSG_NGVD29_HEIGHT_M), true, new Metre(0), ['horizontalPoint' => $horizontalPoint]);
+
+        self::assertEqualsWithDelta(100, $back->getHeight()->getValue(), 0.000001);
+    }
+
+    public function testVerticalOffsetVERTCONv3Guam1963GUVD04(): void
+    {
+        if (!class_exists(NADCON5GUVD63GUVD04GuamVerticalOffsetProvider::class)) {
+            self::markTestSkipped('Requires phpcoord/datapack-oceania');
+        }
+        // Grid node at 144°48'E, 13°30'N stores -0.075241 m (GUVD04 - Guam 1963).
+        $horizontalPoint = GeographicPoint::create(Geographic2D::fromSRID(Geographic2D::EPSG_MATRF2022E2020), new Degree(13.5), new Degree(144.8), null);
+        $from = VerticalPoint::create(Vertical::fromSRID(Vertical::EPSG_GUAM_1963_HEIGHT), new Metre(100));
+        $toCRS = Vertical::fromSRID(Vertical::EPSG_GUVD04_HEIGHT);
+        $to = $from->performOperation('urn:ogc:def:coordinateOperation:EPSG::12608', $toCRS, false, new Metre(0), ['horizontalPoint' => $horizontalPoint]);
+
+        self::assertEqualsWithDelta(99.924759, $to->getHeight()->getValue(), 0.000001);
+
+        $back = $to->performOperation('urn:ogc:def:coordinateOperation:EPSG::12608', Vertical::fromSRID(Vertical::EPSG_GUAM_1963_HEIGHT), true, new Metre(0), ['horizontalPoint' => $horizontalPoint]);
+
+        self::assertEqualsWithDelta(100, $back->getHeight()->getValue(), 0.000001);
     }
 }

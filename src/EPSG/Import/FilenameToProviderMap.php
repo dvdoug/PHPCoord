@@ -16,6 +16,8 @@ return [
     'nad83_2011.catrf2022_2020.prvi.ehtm.trn.20260731.b' => CoordinateOperation\NADCON5NAD832011CATRF20222020PRVIHeightProvider::class,
     'nad83_2011.catrf2022_2020.prvi.lats.trn.20260731.b' => CoordinateOperation\NADCON5NAD832011CATRF20222020PRVILatitudeProvider::class,
     'nad83_2011.catrf2022_2020.prvi.lons.trn.20260731.b' => CoordinateOperation\NADCON5NAD832011CATRF20222020PRVILongitudeProvider::class,
+    'ngvd29.navd88.conus.ohtm.trn.20260805.b' => CoordinateOperation\NADCON5NGVD29NAVD88CONUSVerticalOffsetProvider::class,
+    'guvd63.guvd04.guam.ohtm.trn.20181201.b' => CoordinateOperation\NADCON5GUVD63GUVD04GuamVerticalOffsetProvider::class,
     'nad83_ma11.matrf2022_2020.guamcnmi.ehtm.trn.20260731.b' => CoordinateOperation\NADCON5NAD83MA11MATRF20222020GuamCnMIHeightProvider::class,
     'nad83_ma11.matrf2022_2020.guamcnmi.lats.trn.20260731.b' => CoordinateOperation\NADCON5NAD83MA11MATRF20222020GuamCnMILatitudeProvider::class,
     'nad83_ma11.matrf2022_2020.guamcnmi.lons.trn.20260731.b' => CoordinateOperation\NADCON5NAD83MA11MATRF20222020GuamCnMILongitudeProvider::class,

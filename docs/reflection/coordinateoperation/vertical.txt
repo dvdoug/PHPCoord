@@ -3444,6 +3444,28 @@ to GVR2016 height (Vertical)
 
     "
 
+GUVD04 height
+-------------
+``Vertical::fromSRID(Vertical::EPSG_GUVD04_HEIGHT)``
+
+to Guam 1963 height (Vertical)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: Guam 1963 height to GUVD04 height (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12608``
+    | Extent: Guam - onshore",".. code-block:: php
+
+        $point->offsetFromGridVERTCONv3(
+            to: Vertical::fromSRID(Vertical::EPSG_GUAM_1963_HEIGHT),
+            offsetsFile: NADCON5GUVD63GUVD04GuamVerticalOffsetProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10883'
+        )
+
+    "
+
 GVR2016 height
 --------------
 ``Vertical::fromSRID(Vertical::EPSG_GVR2016_HEIGHT)``
@@ -3599,6 +3621,28 @@ to NZVD2016 height (Vertical)
             to: Vertical::fromSRID(Vertical::EPSG_NZVD2016_HEIGHT),
             offsetsFile: GTXGisborne1926NZVD2016Provider->provideGrid(),
             EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::4167'
+        )
+
+    "
+
+Guam 1963 height
+----------------
+``Vertical::fromSRID(Vertical::EPSG_GUAM_1963_HEIGHT)``
+
+to GUVD04 height (Vertical)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. csv-table::
+    :header: "EPSG", "PHPCoord"
+    :widths: 40, 60
+
+    "| Name: Guam 1963 height to GUVD04 height (1)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12608``
+    | Extent: Guam - onshore",".. code-block:: php
+
+        $point->offsetFromGridVERTCONv3(
+            to: Vertical::fromSRID(Vertical::EPSG_GUVD04_HEIGHT),
+            offsetsFile: NADCON5GUVD63GUVD04GuamVerticalOffsetProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10883'
         )
 
     "
@@ -4670,6 +4714,17 @@ to NGVD29 height (m) (Vertical)
     :header: "EPSG", "PHPCoord"
     :widths: 40, 60
 
+    "| Name: NGVD29 height (m) to NAVD88 height (4)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12434``
+    | Extent: USA - CONUS - onshore",".. code-block:: php
+
+        $point->offsetFromGridVERTCONv3(
+            to: Vertical::fromSRID(Vertical::EPSG_NGVD29_HEIGHT_M),
+            offsetsFile: NADCON5NGVD29NAVD88CONUSVerticalOffsetProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10968'
+        )
+
+    "
     "| Name: NGVD29 height (m) to NAVD88 height (1)
     | Code: ``urn:ogc:def:coordinateOperation:EPSG::7969``
     | Extent: USA - CONUS west of 107°W - onshore",".. code-block:: php
@@ -4846,6 +4901,17 @@ to NAVD88 height (Vertical)
     :header: "EPSG", "PHPCoord"
     :widths: 40, 60
 
+    "| Name: NGVD29 height (m) to NAVD88 height (4)
+    | Code: ``urn:ogc:def:coordinateOperation:EPSG::12434``
+    | Extent: USA - CONUS - onshore",".. code-block:: php
+
+        $point->offsetFromGridVERTCONv3(
+            to: Vertical::fromSRID(Vertical::EPSG_NAVD88_HEIGHT),
+            offsetsFile: NADCON5NGVD29NAVD88CONUSVerticalOffsetProvider->provideGrid(),
+            EPSGCodeForInterpolationCRS: 'urn:ogc:def:crs:EPSG::10968'
+        )
+
+    "
     "| Name: NGVD29 height (m) to NAVD88 height (1)
     | Code: ``urn:ogc:def:coordinateOperation:EPSG::7969``
     | Extent: USA - CONUS west of 107°W - onshore",".. code-block:: php
