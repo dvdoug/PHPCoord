@@ -19742,6 +19742,12 @@ class CoordinateOperations
             'extent' => ['urn:ogc:def:area:EPSG::2220'],
             'extent_name' => 'USA - Missouri - SPCS - W',
         ],
+        'urn:ogc:def:coordinateOperation:EPSG::12434' => [
+            'name' => 'NGVD29 height (m) to NAVD88 height (4)',
+            'method' => 'urn:ogc:def:method:EPSG::9668',
+            'extent' => ['urn:ogc:def:area:EPSG::1323'],
+            'extent_name' => 'USA - CONUS - onshore',
+        ],
         'urn:ogc:def:coordinateOperation:EPSG::12435' => [
             'name' => 'SPCS2022 Indiana Daviess-Greene zone (meter)',
             'method' => 'urn:ogc:def:method:EPSG::9807',
@@ -20689,6 +20695,12 @@ class CoordinateOperations
             'method' => 'urn:ogc:def:method:EPSG::9603',
             'extent' => ['urn:ogc:def:area:EPSG::1114'],
             'extent_name' => 'Guyana',
+        ],
+        'urn:ogc:def:coordinateOperation:EPSG::12608' => [
+            'name' => 'Guam 1963 height to GUVD04 height (1)',
+            'method' => 'urn:ogc:def:method:EPSG::9668',
+            'extent' => ['urn:ogc:def:area:EPSG::3255'],
+            'extent_name' => 'Guam - onshore',
         ],
         'urn:ogc:def:coordinateOperation:EPSG::12623' => [
             'name' => 'SPCS2022 Michigan Roscommon zone (meter)',

@@ -28481,6 +28481,13 @@ class CRSTransformationsNorthAmerica
             'accuracy' => 0.0,
         ],
         [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::12434',
+            'name' => 'NGVD29 height (m) to NAVD88 height (4)',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::7968',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::5703',
+            'accuracy' => 0.07000000000000001,
+        ],
+        [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::7969',
             'name' => 'NGVD29 height (m) to NAVD88 height (1)',
             'source_crs' => 'urn:ogc:def:crs:EPSG::7968',

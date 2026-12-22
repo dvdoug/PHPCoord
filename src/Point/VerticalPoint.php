@@ -14,6 +14,7 @@ use DateTimeImmutable;
 use DateTimeInterface;
 use PHPCoord\CoordinateOperation\GeographicGeoidHeightGrid;
 use PHPCoord\CoordinateOperation\GeoTiffGrid;
+use PHPCoord\CoordinateOperation\NADCON5Grid;
 use PHPCoord\CoordinateOperation\NTv2VelGrid;
 use PHPCoord\CoordinateReferenceSystem\Vertical;
 use PHPCoord\Exception\InvalidCoordinateException;
@@ -208,6 +209,29 @@ class VerticalPoint extends Point
         GeographicPoint $horizontalPoint
     ): self {
         $offset = $offsetsFile->getHeightAdjustment($horizontalPoint);
+
+        if ($inReverse) {
+            $offset = $offset->multiply(-1);
+        }
+
+        return static::create($to, $this->height->add($offset));
+    }
+
+    /**
+     * Vertical Offset by Grid Interpolation (VERTCONv3).
+     * The offset grid is in the NADCON 5 binary format, so it is read by NADCON5Grid rather than a
+     * GeographicGeoidHeightGrid.
+     */
+    public function offsetFromGridVERTCONv3(
+        Vertical $to,
+        NADCON5Grid $offsetsFile,
+        bool $inReverse,
+        GeographicPoint $horizontalPoint
+    ): self {
+        $offset = new Metre($offsetsFile->getValues(
+            $horizontalPoint->getLongitude()->asDegrees()->getValue(),
+            $horizontalPoint->getLatitude()->asDegrees()->getValue()
+        )[0]);
 
         if ($inReverse) {
             $offset = $offset->multiply(-1);

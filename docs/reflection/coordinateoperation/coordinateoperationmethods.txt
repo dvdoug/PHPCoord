@@ -1374,6 +1374,14 @@ Vertical Offset by Grid Interpolation (VERTCON)
     'urn:ogc:def:method:EPSG::9658'
 
 
+Vertical Offset by Grid Interpolation (VERTCONv3)
+-------------------------------------------------
+.. code-block:: php
+
+    CoordinateOperationMethods::EPSG_VERTICAL_OFFSET_BY_GRID_INTERPOLATION_VERTCONV3
+    'urn:ogc:def:method:EPSG::9668'
+
+
 Vertical Offset by Grid Interpolation (asc)
 -------------------------------------------
 .. code-block:: php

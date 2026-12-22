@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+### Added
+- Support for the VERTCONv3 vertical offset grid method
 ### Changed
 - Updates to data for USA
 

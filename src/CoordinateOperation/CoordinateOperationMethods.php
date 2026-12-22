@@ -1012,6 +1012,11 @@ class CoordinateOperationMethods
     public const EPSG_VERTICAL_OFFSET_BY_GRID_INTERPOLATION_VERTCON = 'urn:ogc:def:method:EPSG::9658';
 
     /**
+     * Vertical Offset by Grid Interpolation (VERTCONv3).
+     */
+    public const EPSG_VERTICAL_OFFSET_BY_GRID_INTERPOLATION_VERTCONV3 = 'urn:ogc:def:method:EPSG::9668';
+
+    /**
      * Vertical Offset by Grid Interpolation (asc).
      */
     public const EPSG_VERTICAL_OFFSET_BY_GRID_INTERPOLATION_ASC = 'urn:ogc:def:method:EPSG::1085';
@@ -5002,6 +5007,19 @@ class CoordinateOperationMethods
             ],
             'help' => '',
         ],
+        'urn:ogc:def:method:EPSG::9668' => [
+            'name' => 'Vertical Offset by Grid Interpolation (VERTCONv3)',
+            'reversible' => true,
+            'paramData' => [
+                'offsetsFile' => [
+                    'reverses' => false,
+                ],
+                'EPSGCodeForInterpolationCRS' => [
+                    'reverses' => false,
+                ],
+            ],
+            'help' => '',
+        ],
         'urn:ogc:def:method:EPSG::9801' => [
             'name' => 'Lambert Conic Conformal (1SP)',
             'reversible' => true,
@@ -5931,6 +5949,7 @@ class CoordinateOperationMethods
         self::EPSG_VERTICAL_OFFSET_BY_GRID_INTERPOLATION_GGXF => 'offsetFromGrid',
         self::EPSG_VERTICAL_OFFSET_BY_GRID_INTERPOLATION_NZLVD => 'offsetFromGrid',
         self::EPSG_VERTICAL_OFFSET_BY_GRID_INTERPOLATION_VERTCON => 'offsetFromGrid',
+        self::EPSG_VERTICAL_OFFSET_BY_GRID_INTERPOLATION_VERTCONV3 => 'offsetFromGridVERTCONv3',
         self::EPSG_GEOGRAPHIC3D_TO_GRAVITYRELATEDHEIGHT_NGS_BIN => 'geographic3DToGravityHeightFromGrid',
         self::EPSG_GEOG3D_TO_GEOG2D_PLUS_GRAVITYRELATEDHEIGHT_NGS_BIN => 'geographic3DTo2DPlusGravityHeightFromGrid',
         self::EPSG_GEOG3D_TO_GEOG2D_PLUS_GRAVITYRELATEDHEIGHT_IGN2009 => 'geographic3DTo2DPlusGravityHeightFromGrid',
