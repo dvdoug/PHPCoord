@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6133",
+    "title": "North America/USA - Arizona - Oak Creek Canyon",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.88, 34.79], [-111.56, 34.79], [-111.56, 35.18], [-111.88, 35.18], [-111.88, 34.79]
+        ]
+    ]
+}

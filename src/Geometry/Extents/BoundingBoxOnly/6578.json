@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6578",
+    "title": "North America/USA - Utah - US191 Grass Hollow-Right Fork-Indian Hollow",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111, 39.83], [-110.41000000000001, 39.83], [-110.41000000000001, 40.4], [-111, 40.4], [-111, 39.83]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6117",
+    "title": "North America/USA - Arizona - Yucca",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-114.58, 34.32], [-113.65, 34.32], [-113.65, 35.08], [-114.58, 35.08], [-114.58, 34.32]
+        ]
+    ]
+}

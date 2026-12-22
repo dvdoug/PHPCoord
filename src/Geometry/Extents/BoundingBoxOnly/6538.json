@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6538",
+    "title": "North America/USA - Utah - San Rafael Swell",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.41, 38.39], [-108.95, 38.39], [-108.95, 39.92], [-111.41, 39.92], [-111.41, 38.39]
+        ]
+    ]
+}

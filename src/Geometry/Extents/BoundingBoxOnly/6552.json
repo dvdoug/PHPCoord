@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6552",
+    "title": "North America/USA - Utah - US89 Brigham City-Summit",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-112.08999999999999, 41.32], [-111.61, 41.32], [-111.61, 41.72], [-112.08999999999999, 41.72], [-112.08999999999999, 41.32]
+        ]
+    ]
+}

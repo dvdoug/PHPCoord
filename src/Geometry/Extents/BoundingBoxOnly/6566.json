@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6566",
+    "title": "North America/USA - Utah - SR150 Spring Canyon-Lost Creek Lake",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.17999999999999, 40.36], [-110.79, 40.36], [-110.79, 40.77], [-111.17999999999999, 40.77], [-111.17999999999999, 40.36]
+        ]
+    ]
+}

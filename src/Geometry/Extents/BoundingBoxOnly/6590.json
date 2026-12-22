@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6590",
+    "title": "North America/USA - Utah - Interstate 70 Floy-State Line",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-110.05, 38.58], [-108.95, 38.58], [-108.95, 39.43], [-110.05, 39.43], [-110.05, 38.58]
+        ]
+    ]
+}

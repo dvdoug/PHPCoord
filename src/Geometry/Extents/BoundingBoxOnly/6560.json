@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6560",
+    "title": "North America/USA - Utah - Tooele-Rush-Cedar-Mountain View Corridor",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-112.83, 40.01], [-111.83000000000001, 40.01], [-111.83000000000001, 40.85], [-112.83, 40.85], [-112.83, 40.01]
+        ]
+    ]
+}

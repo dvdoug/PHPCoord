@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6606",
+    "title": "North America/USA - Utah - SR18 Santa Clara-Veyo",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-113.86, 37.07], [-113.5, 37.07], [-113.5, 37.47], [-113.86, 37.47], [-113.86, 37.07]
+        ]
+    ]
+}

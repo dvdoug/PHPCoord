@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6570",
+    "title": "North America/USA - Utah - Browns Park Road",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-109.52, 40.8], [-108.94000000000001, 40.8], [-108.94000000000001, 41.11], [-109.52, 41.11], [-109.52, 40.8]
+        ]
+    ]
+}

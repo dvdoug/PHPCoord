@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6128",
+    "title": "North America/USA - Arizona - Grand Canyon Little Colorado River-Kanab Canyon",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-112.85, 35.839999999999996], [-111.51, 35.839999999999996], [-111.51, 36.75], [-112.85, 36.75], [-112.85, 35.839999999999996]
+        ]
+    ]
+}

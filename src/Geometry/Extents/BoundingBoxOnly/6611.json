@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6611",
+    "title": "North America/USA - Utah - SR12 Dry Creek-Henrieville Creek",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-112.33999999999999, 37.32], [-111.59, 37.32], [-111.59, 37.800000000000004], [-112.33999999999999, 37.800000000000004], [-112.33999999999999, 37.32]
+        ]
+    ]
+}

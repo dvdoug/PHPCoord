@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6076",
+    "title": "North America/USA - Arizona - Highway 191 South",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-110.11, 32.86], [-108.94000000000001, 32.86], [-108.94000000000001, 34.03], [-110.11, 34.03], [-110.11, 32.86]
+        ]
+    ]
+}

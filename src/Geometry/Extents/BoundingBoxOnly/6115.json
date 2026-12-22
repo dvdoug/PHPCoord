@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6115",
+    "title": "North America/USA - Arizona - Verde Valley Rim",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.82, 34.26], [-111.33000000000001, 34.26], [-111.33000000000001, 35.09], [-111.82, 35.09], [-111.82, 34.26]
+        ]
+    ]
+}

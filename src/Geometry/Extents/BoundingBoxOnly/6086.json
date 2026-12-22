@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6086",
+    "title": "North America/USA - Arizona - Congress",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-113.49, 33.89], [-112.39, 33.89], [-112.39, 34.97], [-113.49, 34.97], [-113.49, 33.89]
+        ]
+    ]
+}

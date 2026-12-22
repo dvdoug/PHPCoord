@@ -12,1428 +12,6 @@ namespace PHPCoord\CoordinateReferenceSystem;
 trait ProjectedConstantsChunk3
 {
     /**
-     * NAD83(NSRS2007) / Vermont (ftUS)
-     * Extent: USA - Vermont
-     * State law defines use of US survey feet. Federal definition is metric - see code 3684. Replaces NAD83(HARN) /
-     * SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_VERMONT_FTUS = 'urn:ogc:def:crs:EPSG::5655';
-
-    /**
-     * NAD83(NSRS2007) / Virginia Lambert
-     * Extent: USA - Virginia
-     * Replaces NAD83(HARN) / Virginia Lambert (CRS code 3969).
-     */
-    public const EPSG_NAD83_NSRS2007_VIRGINIA_LAMBERT = 'urn:ogc:def:crs:EPSG::3970';
-
-    /**
-     * NAD83(NSRS2007) / Virginia North
-     * Extent: USA - Virginia - counties of Arlington; Augusta; Bath; Caroline; Clarke; Culpeper; Fairfax; Fauquier;
-     * Frederick; Greene; Highland; King George; Loudoun; Madison; Orange; Page; Prince William; Rappahannock;
-     * Rockingham; Shenandoah; Spotsylvania; Stafford; Warren; Westmoreland
-     * State law defines use of US survey feet. See code 3686 for equivalent non-metric definition. Replaces
-     * NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_VIRGINIA_NORTH = 'urn:ogc:def:crs:EPSG::3685';
-
-    /**
-     * NAD83(NSRS2007) / Virginia North (ftUS)
-     * Extent: USA - Virginia - counties of Arlington; Augusta; Bath; Caroline; Clarke; Culpeper; Fairfax; Fauquier;
-     * Frederick; Greene; Highland; King George; Loudoun; Madison; Orange; Page; Prince William; Rappahannock;
-     * Rockingham; Shenandoah; Spotsylvania; Stafford; Warren; Westmoreland
-     * State law defines use of US survey feet. Federal definition is metric - see code 3685. Replaces NAD83(HARN) /
-     * SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_VIRGINIA_NORTH_FTUS = 'urn:ogc:def:crs:EPSG::3686';
-
-    /**
-     * NAD83(NSRS2007) / Virginia South
-     * Extent: USA - Virginia - counties of Accomack; Albemarle; Alleghany; Amelia; Amherst; Appomattox; Bedford;
-     * Bland; Botetourt; Bristol; Brunswick; Buchanan; Buckingham; Campbell; Carroll; Charles City; Charlotte;
-     * Chesapeake; Chesterfield; Colonial Heights; Craig; Cumberland; Dickenson; Dinwiddie; Essex; Floyd; Fluvanna;
-     * Franklin; Giles; Gloucester; Goochland; Grayson; Greensville; Halifax; Hampton; Hanover; Henrico; Henry; Isle of
-     * Wight; James City; King and Queen; King William; Lancaster; Lee; Louisa; Lunenburg; Lynchburg; Mathews;
-     * Mecklenburg; Middlesex; Montgomery; Nelson; New Kent; Newport News; Norfolk; Northampton; Northumberland;
-     * Norton; Nottoway; Patrick; Petersburg; Pittsylvania; Portsmouth; Powhatan; Prince Edward; Prince George;
-     * Pulaski; Richmond; Roanoke; Rockbridge; Russell; Scott; Smyth; Southampton; Suffolk; Surry; Sussex; Tazewell;
-     * Washington; Wise; Wythe; York
-     * State law defines use of US survey feet. See code 3688 for equivalent non-metric definition. Replaces
-     * NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_VIRGINIA_SOUTH = 'urn:ogc:def:crs:EPSG::3687';
-
-    /**
-     * NAD83(NSRS2007) / Virginia South (ftUS)
-     * Extent: USA - Virginia - counties of Accomack; Albemarle; Alleghany; Amelia; Amherst; Appomattox; Bedford;
-     * Bland; Botetourt; Bristol; Brunswick; Buchanan; Buckingham; Campbell; Carroll; Charles City; Charlotte;
-     * Chesapeake; Chesterfield; Colonial Heights; Craig; Cumberland; Dickenson; Dinwiddie; Essex; Floyd; Fluvanna;
-     * Franklin; Giles; Gloucester; Goochland; Grayson; Greensville; Halifax; Hampton; Hanover; Henrico; Henry; Isle of
-     * Wight; James City; King and Queen; King William; Lancaster; Lee; Louisa; Lunenburg; Lynchburg; Mathews;
-     * Mecklenburg; Middlesex; Montgomery; Nelson; New Kent; Newport News; Norfolk; Northampton; Northumberland;
-     * Norton; Nottoway; Patrick; Petersburg; Pittsylvania; Portsmouth; Powhatan; Prince Edward; Prince George;
-     * Pulaski; Richmond; Roanoke; Rockbridge; Russell; Scott; Smyth; Southampton; Suffolk; Surry; Sussex; Tazewell;
-     * Washington; Wise; Wythe; York
-     * State law defines use of US survey feet. Federal definition is metric - see code 3687. Replaces NAD83(HARN) /
-     * SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_VIRGINIA_SOUTH_FTUS = 'urn:ogc:def:crs:EPSG::3688';
-
-    /**
-     * NAD83(NSRS2007) / Washington North
-     * Extent: USA - Washington - counties of Chelan; Clallam; Douglas; Ferry; Grant north of approximately 47°30'N;
-     * Island; Jefferson; King; Kitsap; Lincoln; Okanogan; Pend Oreille; San Juan; Skagit; Snohomish; Spokane; Stevens;
-     * Whatcom
-     * State law defines use of US survey feet. See code 3690 for equivalent non-metric definition. Replaces
-     * NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WASHINGTON_NORTH = 'urn:ogc:def:crs:EPSG::3689';
-
-    /**
-     * NAD83(NSRS2007) / Washington North (ftUS)
-     * Extent: USA - Washington - counties of Chelan; Clallam; Douglas; Ferry; Grant north of approximately 47°30'N;
-     * Island; Jefferson; King; Kitsap; Lincoln; Okanogan; Pend Oreille; San Juan; Skagit; Snohomish; Spokane; Stevens;
-     * Whatcom
-     * State law defines use of US survey feet. Federal definition is metric - see code 3689. Replaces NAD83(HARN) /
-     * SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WASHINGTON_NORTH_FTUS = 'urn:ogc:def:crs:EPSG::3690';
-
-    /**
-     * NAD83(NSRS2007) / Washington South
-     * Extent: USA - Washington - counties of Adams; Asotin; Benton; Clark; Columbia; Cowlitz; Franklin; Garfield;
-     * Grant south of approximately 47°30'N; Grays Harbor; Kittitas; Klickitat; Lewis; Mason; Pacific; Pierce;
-     * Skamania; Thurston; Wahkiakum; Walla Walla; Whitman; Yakima
-     * State law defines use of US survey feet. See code 3692 for equivalent non-metric definition. Replaces
-     * NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WASHINGTON_SOUTH = 'urn:ogc:def:crs:EPSG::3691';
-
-    /**
-     * NAD83(NSRS2007) / Washington South (ftUS)
-     * Extent: USA - Washington - counties of Adams; Asotin; Benton; Clark; Columbia; Cowlitz; Franklin; Garfield;
-     * Grant south of approximately 47°30'N; Grays Harbor; Kittitas; Klickitat; Lewis; Mason; Pacific; Pierce;
-     * Skamania; Thurston; Wahkiakum; Walla Walla; Whitman; Yakima
-     * State law defines use of US survey feet. Federal definition is metric - see code 3691. Replaces NAD83(HARN) /
-     * SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WASHINGTON_SOUTH_FTUS = 'urn:ogc:def:crs:EPSG::3692';
-
-    /**
-     * NAD83(NSRS2007) / West Virginia North
-     * Extent: USA - West Virginia - counties of Barbour; Berkeley; Brooke; Doddridge; Grant; Hampshire; Hancock;
-     * Hardy; Harrison; Jefferson; Marion; Marshall; Mineral; Monongalia; Morgan; Ohio; Pleasants; Preston; Ritchie;
-     * Taylor; Tucker; Tyler; Wetzel; Wirt; Wood
-     * State law defines system in US survey feet. See CRS code 26869 for equivalent non-metric definition. Replaces
-     * NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WEST_VIRGINIA_NORTH = 'urn:ogc:def:crs:EPSG::3693';
-
-    /**
-     * NAD83(NSRS2007) / West Virginia North (ftUS)
-     * Extent: USA - West Virginia - counties of Barbour; Berkeley; Brooke; Doddridge; Grant; Hampshire; Hancock;
-     * Hardy; Harrison; Jefferson; Marion; Marshall; Mineral; Monongalia; Morgan; Ohio; Pleasants; Preston; Ritchie;
-     * Taylor; Tucker; Tyler; Wetzel; Wirt; Wood
-     * State law defines use of US survey feet. Federal definition is metric - see code 3693. Replaces NAD83(HARN) /
-     * SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WEST_VIRGINIA_NORTH_FTUS = 'urn:ogc:def:crs:EPSG::26869';
-
-    /**
-     * NAD83(NSRS2007) / West Virginia South
-     * Extent: USA - West Virginia - counties of Boone; Braxton; Cabell; Calhoun; Clay; Fayette; Gilmer; Greenbrier;
-     * Jackson; Kanawha; Lewis; Lincoln; Logan; Mason; McDowell; Mercer; Mingo; Monroe; Nicholas; Pendleton;
-     * Pocahontas; Putnam; Raleigh; Randolph; Roane; Summers; Upshur; Wayne; Webster; Wyoming
-     * State law defines system in US survey feet. See CRS code 26870 for equivalent non-metric definition. Replaces
-     * NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WEST_VIRGINIA_SOUTH = 'urn:ogc:def:crs:EPSG::3694';
-
-    /**
-     * NAD83(NSRS2007) / West Virginia South (ftUS)
-     * Extent: USA - West Virginia - counties of Boone; Braxton; Cabell; Calhoun; Clay; Fayette; Gilmer; Greenbrier;
-     * Jackson; Kanawha; Lewis; Lincoln; Logan; Mason; McDowell; Mercer; Mingo; Monroe; Nicholas; Pendleton;
-     * Pocahontas; Putnam; Raleigh; Randolph; Roane; Summers; Upshur; Wayne; Webster; Wyoming
-     * State law defines use of US survey feet. Federal definition is metric - see code 3694. Replaces NAD83(HARN) /
-     * SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WEST_VIRGINIA_SOUTH_FTUS = 'urn:ogc:def:crs:EPSG::26870';
-
-    /**
-     * NAD83(NSRS2007) / Wisconsin Central
-     * Extent: USA - Wisconsin - counties of Barron; Brown; Buffalo; Chippewa; Clark; Door; Dunn; Eau Claire; Jackson;
-     * Kewaunee; Langlade; Lincoln; Marathon; Marinette; Menominee; Oconto; Outagamie; Pepin; Pierce; Polk; Portage;
-     * Rusk; Shawano; St Croix; Taylor; Trempealeau; Waupaca; Wood
-     * State law defines use of US survey feet. See code 3696 for equivalent non-metric definition. Replaces
-     * NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WISCONSIN_CENTRAL = 'urn:ogc:def:crs:EPSG::3695';
-
-    /**
-     * NAD83(NSRS2007) / Wisconsin Central (ftUS)
-     * Extent: USA - Wisconsin - counties of Barron; Brown; Buffalo; Chippewa; Clark; Door; Dunn; Eau Claire; Jackson;
-     * Kewaunee; Langlade; Lincoln; Marathon; Marinette; Menominee; Oconto; Outagamie; Pepin; Pierce; Polk; Portage;
-     * Rusk; Shawano; St Croix; Taylor; Trempealeau; Waupaca; Wood
-     * State law defines use of US survey feet. Federal definition is metric - see code 3695. Replaces NAD83(HARN) /
-     * SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WISCONSIN_CENTRAL_FTUS = 'urn:ogc:def:crs:EPSG::3696';
-
-    /**
-     * NAD83(NSRS2007) / Wisconsin North
-     * Extent: USA - Wisconsin - counties of Ashland; Bayfield; Burnett; Douglas; Florence; Forest; Iron; Oneida;
-     * Price; Sawyer; Vilas; Washburn
-     * State law defines use of US survey feet. See code 3698 for equivalent non-metric definition. Replaces
-     * NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WISCONSIN_NORTH = 'urn:ogc:def:crs:EPSG::3697';
-
-    /**
-     * NAD83(NSRS2007) / Wisconsin North (ftUS)
-     * Extent: USA - Wisconsin - counties of Ashland; Bayfield; Burnett; Douglas; Florence; Forest; Iron; Oneida;
-     * Price; Sawyer; Vilas; Washburn
-     * State law defines use of US survey feet. Federal definition is metric - see code 3607. Replaces NAD83(HARN) /
-     * SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WISCONSIN_NORTH_FTUS = 'urn:ogc:def:crs:EPSG::3698';
-
-    /**
-     * NAD83(NSRS2007) / Wisconsin South
-     * Extent: USA - Wisconsin - counties of Adams; Calumet; Columbia; Crawford; Dane; Dodge; Fond Du Lac; Grant;
-     * Green; Green Lake; Iowa; Jefferson; Juneau; Kenosha; La Crosse; Lafayette; Manitowoc; Marquette; Milwaukee;
-     * Monroe; Ozaukee; Racine; Richland; Rock; Sauk; Sheboygan; Vernon; Walworth; Washington; Waukesha; Waushara;
-     * Winnebago
-     * State law defines use of US survey feet. See code 3700 for equivalent non-metric definition. Replaces
-     * NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WISCONSIN_SOUTH = 'urn:ogc:def:crs:EPSG::3699';
-
-    /**
-     * NAD83(NSRS2007) / Wisconsin South (ftUS)
-     * Extent: USA - Wisconsin - counties of Adams; Calumet; Columbia; Crawford; Dane; Dodge; Fond Du Lac; Grant;
-     * Green; Green Lake; Iowa; Jefferson; Juneau; Kenosha; La Crosse; Lafayette; Manitowoc; Marquette; Milwaukee;
-     * Monroe; Ozaukee; Racine; Richland; Rock; Sauk; Sheboygan; Vernon; Walworth; Washington; Waukesha; Waushara;
-     * Winnebago
-     * State law defines use of US survey feet. Federal definition is metric - see code 3699. Replaces NAD83(HARN) /
-     * SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WISCONSIN_SOUTH_FTUS = 'urn:ogc:def:crs:EPSG::3700';
-
-    /**
-     * NAD83(NSRS2007) / Wisconsin Transverse Mercator
-     * Extent: USA - Wisconsin
-     * Designed as a single zone for the whole state. Replaces NAD83(HARN) / Wisconsin Transverse Mercator.
-     */
-    public const EPSG_NAD83_NSRS2007_WISCONSIN_TRANSVERSE_MERCATOR = 'urn:ogc:def:crs:EPSG::3701';
-
-    /**
-     * NAD83(NSRS2007) / Wyoming East
-     * Extent: USA - Wyoming - counties of Albany; Campbell; Converse; Crook; Goshen; Laramie; Niobrara; Platte; Weston
-     * State law defines use of US survey feet. See code 3730 for equivalent non-metric definition. Replaces
-     * NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WYOMING_EAST = 'urn:ogc:def:crs:EPSG::3702';
-
-    /**
-     * NAD83(NSRS2007) / Wyoming East Central
-     * Extent: USA - Wyoming - counties of Big Horn; Carbon; Johnson; Natrona; Sheridan; Washakie
-     * State law defines use of US survey feet. See code 3731 for equivalent non-metric definition. Replaces
-     * NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WYOMING_EAST_CENTRAL = 'urn:ogc:def:crs:EPSG::3703';
-
-    /**
-     * NAD83(NSRS2007) / Wyoming East Central (ftUS)
-     * Extent: USA - Wyoming - counties of Big Horn; Carbon; Johnson; Natrona; Sheridan; Washakie
-     * State law defines use of US survey feet. Federal definition is metric - see code 3703. Replaces NAD83(HARN) /
-     * SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WYOMING_EAST_CENTRAL_FTUS = 'urn:ogc:def:crs:EPSG::3731';
-
-    /**
-     * NAD83(NSRS2007) / Wyoming East (ftUS)
-     * Extent: USA - Wyoming - counties of Albany; Campbell; Converse; Crook; Goshen; Laramie; Niobrara; Platte; Weston
-     * State law defines use of US survey feet. Federal definition is metric - see code 3702. Replaces NAD83(HARN) /
-     * SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WYOMING_EAST_FTUS = 'urn:ogc:def:crs:EPSG::3730';
-
-    /**
-     * NAD83(NSRS2007) / Wyoming West
-     * Extent: USA - Wyoming - counties of Lincoln; Sublette; Teton; Uinta
-     * State law defines use of US survey feet. See code 3733 for equivalent non-metric definition. Replaces
-     * NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WYOMING_WEST = 'urn:ogc:def:crs:EPSG::3705';
-
-    /**
-     * NAD83(NSRS2007) / Wyoming West Central
-     * Extent: USA - Wyoming - counties of Fremont; Hot Springs; Park; Sweetwater
-     * State law defines use of US survey feet. See code 3732 for equivalent non-metric definition. Replaces
-     * NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WYOMING_WEST_CENTRAL = 'urn:ogc:def:crs:EPSG::3704';
-
-    /**
-     * NAD83(NSRS2007) / Wyoming West Central (ftUS)
-     * Extent: USA - Wyoming - counties of Fremont; Hot Springs; Park; Sweetwater
-     * State law defines use of US survey feet. Federal definition is metric - see code 3704. Replaces NAD83(HARN) /
-     * SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WYOMING_WEST_CENTRAL_FTUS = 'urn:ogc:def:crs:EPSG::3732';
-
-    /**
-     * NAD83(NSRS2007) / Wyoming West (ftUS)
-     * Extent: USA - Wyoming - counties of Lincoln; Sublette; Teton; Uinta
-     * State law defines use of US survey feet. Federal definition is metric - see code 3705. Replaces NAD83(HARN) /
-     * SPCS.
-     */
-    public const EPSG_NAD83_NSRS2007_WYOMING_WEST_FTUS = 'urn:ogc:def:crs:EPSG::3733';
-
-    /**
-     * NAD83 / NWT Lambert
-     * Extent: Canada - Northwest Territories onshore
-     * This CRS name may sometimes be used as an alias for NAD83(CSRS) / NWT Lambert. See CRS code 3581.
-     */
-    public const EPSG_NAD83_NWT_LAMBERT = 'urn:ogc:def:crs:EPSG::3580';
-
-    /**
-     * NAD83 / Ohio North
-     * Extent: USA - Ohio - counties of Allen;Ashland; Ashtabula; Auglaize; Carroll; Columbiana; Coshocton; Crawford;
-     * Cuyahoga; Defiance; Delaware; Erie; Fulton; Geauga; Hancock; Hardin; Harrison; Henry; Holmes; Huron; Jefferson;
-     * Knox; Lake; Logan; Lorain; Lucas; Mahoning; Marion; Medina; Mercer; Morrow; Ottawa; Paulding; Portage; Putnam;
-     * Richland; Sandusky; Seneca; Shelby; Stark; Summit; Trumbull; Tuscarawas; Union; Van Wert; Wayne; Williams; Wood;
-     * Wyandot
-     * State law defines system in US survey feet. See code 3734 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_OHIO_NORTH = 'urn:ogc:def:crs:EPSG::32122';
-
-    /**
-     * NAD83 / Ohio North (ftUS)
-     * Extent: USA - Ohio - counties of Allen;Ashland; Ashtabula; Auglaize; Carroll; Columbiana; Coshocton; Crawford;
-     * Cuyahoga; Defiance; Delaware; Erie; Fulton; Geauga; Hancock; Hardin; Harrison; Henry; Holmes; Huron; Jefferson;
-     * Knox; Lake; Logan; Lorain; Lucas; Mahoning; Marion; Medina; Mercer; Morrow; Ottawa; Paulding; Portage; Putnam;
-     * Richland; Sandusky; Seneca; Shelby; Stark; Summit; Trumbull; Tuscarawas; Union; Van Wert; Wayne; Williams; Wood;
-     * Wyandot
-     * State law defines system in US survey feet. Federal definition is metric - see code 32122. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_OHIO_NORTH_FTUS = 'urn:ogc:def:crs:EPSG::3734';
-
-    /**
-     * NAD83 / Ohio South
-     * Extent: USA - Ohio - counties of Adams; Athens; Belmont; Brown; Butler; Champaign; Clark; Clermont; Clinton;
-     * Darke; Fairfield; Fayette; Franklin; Gallia; Greene; Guernsey; Hamilton; Highland; Hocking; Jackson; Lawrence;
-     * Licking; Madison; Meigs; Miami; Monroe; Montgomery; Morgan; Muskingum; Noble; Perry; Pickaway; Pike; Preble;
-     * Ross; Scioto; Vinton; Warren; Washington
-     * State law defines system in US survey feet. See code 3735 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_OHIO_SOUTH = 'urn:ogc:def:crs:EPSG::32123';
-
-    /**
-     * NAD83 / Ohio South (ftUS)
-     * Extent: USA - Ohio - counties of Adams; Athens; Belmont; Brown; Butler; Champaign; Clark; Clermont; Clinton;
-     * Darke; Fairfield; Fayette; Franklin; Gallia; Greene; Guernsey; Hamilton; Highland; Hocking; Jackson; Lawrence;
-     * Licking; Madison; Meigs; Miami; Monroe; Montgomery; Morgan; Muskingum; Noble; Perry; Pickaway; Pike; Preble;
-     * Ross; Scioto; Vinton; Warren; Washington
-     * State law defines system in US survey feet. Federal definition is metric - see code 32123. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_OHIO_SOUTH_FTUS = 'urn:ogc:def:crs:EPSG::3735';
-
-    /**
-     * NAD83 / Oklahoma North
-     * Extent: USA - Oklahoma - counties of Adair; Alfalfa; Beaver; Blaine; Canadian; Cherokee; Cimarron; Craig; Creek;
-     * Custer; Delaware; Dewey; Ellis; Garfield; Grant; Harper; Kay; Kingfisher; Lincoln; Logan; Major; Mayes;
-     * Muskogee; Noble; Nowata; Okfuskee; Oklahoma; Okmulgee; Osage; Ottawa; Pawnee; Payne; Roger Mills; Rogers;
-     * Sequoyah; Texas; Tulsa; Wagoner; Washington; Woods; Woodward
-     * State law defines system in US survey feet. See code 2267 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_OKLAHOMA_NORTH = 'urn:ogc:def:crs:EPSG::32124';
-
-    /**
-     * NAD83 / Oklahoma North (ftUS)
-     * Extent: USA - Oklahoma - counties of Adair; Alfalfa; Beaver; Blaine; Canadian; Cherokee; Cimarron; Craig; Creek;
-     * Custer; Delaware; Dewey; Ellis; Garfield; Grant; Harper; Kay; Kingfisher; Lincoln; Logan; Major; Mayes;
-     * Muskogee; Noble; Nowata; Okfuskee; Oklahoma; Okmulgee; Osage; Ottawa; Pawnee; Payne; Roger Mills; Rogers;
-     * Sequoyah; Texas; Tulsa; Wagoner; Washington; Woods; Woodward
-     * State law defines system in US survey feet. Federal definition is metric - see code 32124. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_OKLAHOMA_NORTH_FTUS = 'urn:ogc:def:crs:EPSG::2267';
-
-    /**
-     * NAD83 / Oklahoma South
-     * Extent: USA - Oklahoma - counties of Atoka; Beckham; Bryan; Caddo; Carter; Choctaw; Cleveland; Coal; Comanche;
-     * Cotton; Garvin; Grady; Greer; Harmon; Haskell; Hughes; Jackson; Jefferson; Johnston; Kiowa; Latimer; Le Flore;
-     * Love; Marshall; McClain; McCurtain; McIntosh; Murray; Pittsburg; Pontotoc; Pottawatomie; Pushmataha; Seminole;
-     * Stephens; Tillman; Washita
-     * State law defines system in US survey feet. See code 2268 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_OKLAHOMA_SOUTH = 'urn:ogc:def:crs:EPSG::32125';
-
-    /**
-     * NAD83 / Oklahoma South (ftUS)
-     * Extent: USA - Oklahoma - counties of Atoka; Beckham; Bryan; Caddo; Carter; Choctaw; Cleveland; Coal; Comanche;
-     * Cotton; Garvin; Grady; Greer; Harmon; Haskell; Hughes; Jackson; Jefferson; Johnston; Kiowa; Latimer; Le Flore;
-     * Love; Marshall; McClain; McCurtain; McIntosh; Murray; Pittsburg; Pontotoc; Pottawatomie; Pushmataha; Seminole;
-     * Stephens; Tillman; Washita
-     * State law defines system in US survey feet. Federal definition is metric - see code 32125. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_OKLAHOMA_SOUTH_FTUS = 'urn:ogc:def:crs:EPSG::2268';
-
-    /**
-     * NAD83 / Ontario MNR Lambert
-     * Extent: Canada - Ontario
-     * Replaces NAD27 / Ontario MNR Lambert. One of a number of similar projected CRSs used by Ontario MNR.
-     */
-    public const EPSG_NAD83_ONTARIO_MNR_LAMBERT = 'urn:ogc:def:crs:EPSG::3161';
-
-    /**
-     * NAD83 / Oregon GIC Lambert (ft)
-     * Extent: USA - Oregon
-     * State law defines use of International feet (note: not US survey feet). For applications with an accuracy of
-     * better than 3 feet, replaced by NAD83(HARN) / Oregon GIC Lambert (ft) (CRS code 2994).
-     */
-    public const EPSG_NAD83_OREGON_GIC_LAMBERT_FT = 'urn:ogc:def:crs:EPSG::2992';
-
-    /**
-     * NAD83 / Oregon LCC (m)
-     * Extent: USA - Oregon
-     * See CRS code 2992 for non-metric definition used by state agencies. For applications with an accuracy of better
-     * than 1m, replaced by NAD83(HARN) / Oregon LCC (m) (code 2993).
-     */
-    public const EPSG_NAD83_OREGON_LCC_M = 'urn:ogc:def:crs:EPSG::2991';
-
-    /**
-     * NAD83 / Oregon North
-     * Extent: USA - Oregon - counties of Baker; Benton; Clackamas; Clatsop; Columbia; Gilliam; Grant; Hood River;
-     * Jefferson; Lincoln; Linn; Marion; Morrow; Multnomah; Polk; Sherman; Tillamook; Umatilla; Union; Wallowa; Wasco;
-     * Washington; Wheeler; Yamhill
-     * State law defines system in International feet (note: not US survey feet). See code 2269 for equivalent
-     * non-metric definition. For applications with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_OREGON_NORTH = 'urn:ogc:def:crs:EPSG::32126';
-
-    /**
-     * NAD83 / Oregon North (ft)
-     * Extent: USA - Oregon - counties of Baker; Benton; Clackamas; Clatsop; Columbia; Gilliam; Grant; Hood River;
-     * Jefferson; Lincoln; Linn; Marion; Morrow; Multnomah; Polk; Sherman; Tillamook; Umatilla; Union; Wallowa; Wasco;
-     * Washington; Wheeler; Yamhill
-     * State law defines system in International feet (note: not US survey feet). Federal definition is metric - see
-     * code 32126. For applications with an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_OREGON_NORTH_FT = 'urn:ogc:def:crs:EPSG::2269';
-
-    /**
-     * NAD83 / Oregon South
-     * Extent: USA - Oregon - counties of Coos; Crook; Curry; Deschutes; Douglas; Harney; Jackson; Josephine; Klamath;
-     * Lake; Lane; Malheur
-     * State law defines system in International feet (note: not US survey feet). See code 2270 for equivalent
-     * non-metric definition. For applications with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_OREGON_SOUTH = 'urn:ogc:def:crs:EPSG::32127';
-
-    /**
-     * NAD83 / Oregon South (ft)
-     * Extent: USA - Oregon - counties of Coos; Crook; Curry; Deschutes; Douglas; Harney; Jackson; Josephine; Klamath;
-     * Lake; Lane; Malheur
-     * State law defines system in International feet (note: not US survey feet). Federal definition is metric - see
-     * code 32127. For applications with an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_OREGON_SOUTH_FT = 'urn:ogc:def:crs:EPSG::2270';
-
-    /**
-     * NAD83(PA11) / Hawaii zone 1
-     * Extent: USA - Hawaii - island of Hawaii - onshore
-     * Replaces NAD83(HARN) / Hawaii zone 1 (CRS code 2782).
-     */
-    public const EPSG_NAD83_PA11_HAWAII_ZONE_1 = 'urn:ogc:def:crs:EPSG::6628';
-
-    /**
-     * NAD83(PA11) / Hawaii zone 2
-     * Extent: USA - Hawaii - Maui; Kahoolawe; Lanai; Molokai - onshore
-     * Replaces NAD83(HARN) / Hawaii zone 2 (CRS code 2783).
-     */
-    public const EPSG_NAD83_PA11_HAWAII_ZONE_2 = 'urn:ogc:def:crs:EPSG::6629';
-
-    /**
-     * NAD83(PA11) / Hawaii zone 3
-     * Extent: USA - Hawaii - Oahu - onshore
-     * Replaces NAD83(HARN) / Hawaii zone 3 (CRS code 2784).
-     */
-    public const EPSG_NAD83_PA11_HAWAII_ZONE_3 = 'urn:ogc:def:crs:EPSG::6630';
-
-    /**
-     * NAD83(PA11) / Hawaii zone 3 (ftUS)
-     * Extent: USA - Hawaii - Oahu - onshore
-     * State has no law defining grid unit; system therefore not recognised by Federal authorities. Replaces
-     * NAD83(HARN) / Hawaii zone 3 (ftUS) (CRS code 3760).
-     */
-    public const EPSG_NAD83_PA11_HAWAII_ZONE_3_FTUS = 'urn:ogc:def:crs:EPSG::6633';
-
-    /**
-     * NAD83(PA11) / Hawaii zone 4
-     * Extent: USA - Hawaii - Kauai - onshore
-     * Replaces NAD83(HARN) / Hawaii zone 4 (CRS code 2785).
-     */
-    public const EPSG_NAD83_PA11_HAWAII_ZONE_4 = 'urn:ogc:def:crs:EPSG::6631';
-
-    /**
-     * NAD83(PA11) / Hawaii zone 5
-     * Extent: USA - Hawaii - Niihau - onshore
-     * Replaces NAD83(HARN) / Hawaii zone 5 (CRS code 2786).
-     */
-    public const EPSG_NAD83_PA11_HAWAII_ZONE_5 = 'urn:ogc:def:crs:EPSG::6632';
-
-    /**
-     * NAD83(PA11) / UTM zone 2S
-     * Extent: American Samoa - Tutuila, Aunu'u, Ofu, Olesega, Ta'u and Rose islands
-     * Replaces NAD83(HARN) / UTM zone 2S (CRS code 2195).
-     */
-    public const EPSG_NAD83_PA11_UTM_ZONE_2S = 'urn:ogc:def:crs:EPSG::6636';
-
-    /**
-     * NAD83(PA11) / UTM zone 4N
-     * Extent: USA - between 162°W and 156°W onshore - Hawaii
-     * Replaces NAD83(HARN) / UTM zone 4N (CRS code 3750).
-     */
-    public const EPSG_NAD83_PA11_UTM_ZONE_4N = 'urn:ogc:def:crs:EPSG::6634';
-
-    /**
-     * NAD83(PA11) / UTM zone 5N
-     * Extent: USA - between 156°W and 150°W onshore - Hawaii
-     * Replaces NAD83(HARN) / UTM zone 5N (CRS code 3751).
-     */
-    public const EPSG_NAD83_PA11_UTM_ZONE_5N = 'urn:ogc:def:crs:EPSG::6635';
-
-    /**
-     * NAD83 / Pennsylvania North
-     * Extent: USA - Pennsylvania - counties of Bradford; Cameron; Carbon; Centre; Clarion; Clearfield; Clinton;
-     * Columbia; Crawford; Elk; Erie; Forest; Jefferson; Lackawanna; Luzerne; Lycoming; McKean; Mercer; Monroe;
-     * Montour; Northumberland; Pike; Potter; Sullivan; Susquehanna; Tioga; Union; Venango; Warren; Wayne; Wyoming
-     * State law defines system in US survey feet. See code 2271 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_PENNSYLVANIA_NORTH = 'urn:ogc:def:crs:EPSG::32128';
-
-    /**
-     * NAD83 / Pennsylvania North (ftUS)
-     * Extent: USA - Pennsylvania - counties of Bradford; Cameron; Carbon; Centre; Clarion; Clearfield; Clinton;
-     * Columbia; Crawford; Elk; Erie; Forest; Jefferson; Lackawanna; Luzerne; Lycoming; McKean; Mercer; Monroe;
-     * Montour; Northumberland; Pike; Potter; Sullivan; Susquehanna; Tioga; Union; Venango; Warren; Wayne; Wyoming
-     * State law defines system in US survey feet. Federal definition is metric - see code 32128. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_PENNSYLVANIA_NORTH_FTUS = 'urn:ogc:def:crs:EPSG::2271';
-
-    /**
-     * NAD83 / Pennsylvania South
-     * Extent: USA - Pennsylvania - counties of Adams; Allegheny; Armstrong; Beaver; Bedford; Berks; Blair; Bucks;
-     * Butler; Cambria; Chester; Cumberland; Dauphin; Delaware; Fayette; Franklin; Fulton; Greene; Huntingdon; Indiana;
-     * Juniata; Lancaster; Lawrence; Lebanon; Lehigh; Mifflin; Montgomery; Northampton; Perry; Philadelphia;
-     * Schuylkill; Snyder; Somerset; Washington; Westmoreland; York
-     * State law defines system in US survey feet. See code 2272 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_PENNSYLVANIA_SOUTH = 'urn:ogc:def:crs:EPSG::32129';
-
-    /**
-     * NAD83 / Pennsylvania South (ftUS)
-     * Extent: USA - Pennsylvania - counties of Adams; Allegheny; Armstrong; Beaver; Bedford; Berks; Blair; Bucks;
-     * Butler; Cambria; Chester; Cumberland; Dauphin; Delaware; Fayette; Franklin; Fulton; Greene; Huntingdon; Indiana;
-     * Juniata; Lancaster; Lawrence; Lebanon; Lehigh; Mifflin; Montgomery; Northampton; Perry; Philadelphia;
-     * Schuylkill; Snyder; Somerset; Washington; Westmoreland; York
-     * State law defines system in US survey feet. Federal definition is metric - see code 32129. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_PENNSYLVANIA_SOUTH_FTUS = 'urn:ogc:def:crs:EPSG::2272';
-
-    /**
-     * NAD83 / Puerto Rico & Virgin Is.
-     * Extent: Puerto Rico and US Virgin Islands
-     * For applications with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_PUERTO_RICO_AND_VIRGIN_IS = 'urn:ogc:def:crs:EPSG::32161';
-
-    /**
-     * NAD83 / Quebec Albers
-     * Extent: Canada - Quebec
-     * For applications with an accuracy of better than 2 metres, replaced by NAD83(CSRS) / Quebec Albers (CRS code
-     * 6624).
-     */
-    public const EPSG_NAD83_QUEBEC_ALBERS = 'urn:ogc:def:crs:EPSG::6623';
-
-    /**
-     * NAD83 / Quebec Lambert
-     * Extent: Canada - Quebec
-     * For applications with an accuracy of better than 2 metres, replaced by NAD83(CSRS) / Quebec Lambert (CRS code
-     * 6622).
-     */
-    public const EPSG_NAD83_QUEBEC_LAMBERT = 'urn:ogc:def:crs:EPSG::32198';
-
-    /**
-     * NAD83 / Rhode Island
-     * Extent: USA - Rhode Island
-     * State law defines system in US survey feet. See code 3438 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_RHODE_ISLAND = 'urn:ogc:def:crs:EPSG::32130';
-
-    /**
-     * NAD83 / Rhode Island (ftUS)
-     * Extent: USA - Rhode Island
-     * State law defines system in US survey feet. Federal definition is metric - see code 32130. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_RHODE_ISLAND_FTUS = 'urn:ogc:def:crs:EPSG::3438';
-
-    /**
-     * NAD83 / South Carolina
-     * Extent: USA - South Carolina
-     * State law defines system in International feet (note: not US survey feet). See code 2273 for equivalent
-     * non-metric definition. For applications with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_SOUTH_CAROLINA = 'urn:ogc:def:crs:EPSG::32133';
-
-    /**
-     * NAD83 / South Carolina (ft)
-     * Extent: USA - South Carolina
-     * State law defines system in International feet (note: not US survey feet). Federal definition is metric - see
-     * CRS code 32133. For applications with an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_SOUTH_CAROLINA_FT = 'urn:ogc:def:crs:EPSG::2273';
-
-    /**
-     * NAD83 / South Dakota North
-     * Extent: USA - South Dakota - counties of Beadle; Brookings; Brown; Butte; Campbell; Clark; Codington; Corson;
-     * Day; Deuel; Dewey; Edmunds; Faulk; Grant; Hamlin; Hand; Harding; Hyde; Kingsbury; Lawrence; Marshall; McPherson;
-     * Meade; Perkins; Potter; Roberts; Spink; Sully; Walworth; Ziebach
-     * State law defines system in US survey feet. See code 4457 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_SOUTH_DAKOTA_NORTH = 'urn:ogc:def:crs:EPSG::32134';
-
-    /**
-     * NAD83 / South Dakota North (ftUS)
-     * Extent: USA - South Dakota - counties of Beadle; Brookings; Brown; Butte; Campbell; Clark; Codington; Corson;
-     * Day; Deuel; Dewey; Edmunds; Faulk; Grant; Hamlin; Hand; Harding; Hyde; Kingsbury; Lawrence; Marshall; McPherson;
-     * Meade; Perkins; Potter; Roberts; Spink; Sully; Walworth; Ziebach
-     * State law defines system in US survey feet. Federal definition is metric - see code 32134. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_SOUTH_DAKOTA_NORTH_FTUS = 'urn:ogc:def:crs:EPSG::4457';
-
-    /**
-     * NAD83 / South Dakota South
-     * Extent: USA - South Dakota - counties of Aurora; Bennett; Bon Homme; Brule; Buffalo; Charles Mix; Clay; Custer;
-     * Davison; Douglas; Fall River; Gregory; Haakon; Hanson; Hughes; Hutchinson; Jackson; Jerauld; Jones; Lake;
-     * Lincoln; Lyman; McCook; Mellette; Miner; Minnehaha; Moody; Oglala Lakota; Pennington; Sanborn; Stanley; Todd;
-     * Tripp; Turner; Union; Yankton
-     * State law defines system in US survey feet. See code 3455 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_SOUTH_DAKOTA_SOUTH = 'urn:ogc:def:crs:EPSG::32135';
-
-    /**
-     * NAD83 / South Dakota South (ftUS)
-     * Extent: USA - South Dakota - counties of Aurora; Bennett; Bon Homme; Brule; Buffalo; Charles Mix; Clay; Custer;
-     * Davison; Douglas; Fall River; Gregory; Haakon; Hanson; Hughes; Hutchinson; Jackson; Jerauld; Jones; Lake;
-     * Lincoln; Lyman; McCook; Mellette; Miner; Minnehaha; Moody; Oglala Lakota; Pennington; Sanborn; Stanley; Todd;
-     * Tripp; Turner; Union; Yankton
-     * State law defines system in US survey feet. Federal definition is metric - see code 32135. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_SOUTH_DAKOTA_SOUTH_FTUS = 'urn:ogc:def:crs:EPSG::3455';
-
-    /**
-     * NAD83 / Statistics Canada Lambert
-     * Extent: Canada - Alberta; British Columbia; Manitoba; New Brunswick; Newfoundland and Labrador; Northwest
-     * Territories; Nova Scotia; Nunavut; Ontario; Prince Edward Island; Quebec; Saskatchewan; Yukon
-     * Data may sometimes be referenced to NAD83(CSRS) / STC Lambert (see CRS code 3348) which is then called "NAD83 /
-     * STC Lambert". At the scales involved the difference of under 2 metres between the two CRSs may not be
-     * significant.
-     */
-    public const EPSG_NAD83_STATISTICS_CANADA_LAMBERT = 'urn:ogc:def:crs:EPSG::3347';
-
-    /**
-     * NAD83 / Statistics Canada Statistical Ecosystem Register Albers
-     * Extent: Canada - Alberta; British Columbia; Manitoba; New Brunswick; Newfoundland and Labrador; Northwest
-     * Territories; Nova Scotia; Nunavut; Ontario; Prince Edward Island; Quebec; Saskatchewan; Yukon
-     * Basis for the Statistical Ecosystem Register grid system. See
-     * https://www150.statcan.gc.ca/n1/pub/16-510-x/16-510-x2025004-eng.htm section 5.1.
-     */
-    public const EPSG_NAD83_STATISTICS_CANADA_STATISTICAL_ECOSYSTEM_REGISTER_ALBERS = 'urn:ogc:def:crs:EPSG::11899';
-
-    /**
-     * NAD83 / Tennessee
-     * Extent: USA - Tennessee
-     * State law defines system in US survey feet. See code 2274 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_TENNESSEE = 'urn:ogc:def:crs:EPSG::32136';
-
-    /**
-     * NAD83 / Tennessee (ftUS)
-     * Extent: USA - Tennessee
-     * State law defines system in US survey feet. Federal definition is metric - see code 32136. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_TENNESSEE_FTUS = 'urn:ogc:def:crs:EPSG::2274';
-
-    /**
-     * NAD83 / Teranet Ontario Lambert
-     * Extent: Canada - Ontario
-     * Data may sometimes be referenced to NAD83(CSRS) / Teranet Ontario Lambert (see CRS code 5321) which is then
-     * called "NAD83 / Teranet Ontario Lambert". At the scales involved the difference of under 2 metres between the
-     * two CRSs may not be significant.
-     */
-    public const EPSG_NAD83_TERANET_ONTARIO_LAMBERT = 'urn:ogc:def:crs:EPSG::5320';
-
-    /**
-     * NAD83 / Texas Central
-     * Extent: USA - Texas - counties of Anderson; Angelina; Bastrop; Bell; Blanco; Bosque; Brazos; Brown; Burleson;
-     * Burnet; Cherokee; Coke; Coleman; Comanche; Concho; Coryell; Crane; Crockett; Culberson; Ector; El Paso; Falls;
-     * Freestone; Gillespie; Glasscock; Grimes; Hamilton; Hardin; Houston; Hudspeth; Irion; Jasper; Jeff Davis; Kimble;
-     * Lampasas; Lee; Leon; Liberty; Limestone; Llano; Loving; Madison; Mason; McCulloch; McLennan; Menard; Midland;
-     * Milam; Mills; Montgomery; Nacogdoches; Newton; Orange; Pecos; Polk; Reagan; Reeves; Robertson; Runnels; Sabine;
-     * San Augustine; San Jacinto; San Saba; Schleicher; Shelby; Sterling; Sutton; Tom Green; Travis; Trinity; Tyler;
-     * Upton; Walker; Ward; Washington; Williamson; Winkler
-     * State law defines system in US survey feet. See code 2277 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_TEXAS_CENTRAL = 'urn:ogc:def:crs:EPSG::32139';
-
-    /**
-     * NAD83 / Texas Central (ftUS)
-     * Extent: USA - Texas - counties of Anderson; Angelina; Bastrop; Bell; Blanco; Bosque; Brazos; Brown; Burleson;
-     * Burnet; Cherokee; Coke; Coleman; Comanche; Concho; Coryell; Crane; Crockett; Culberson; Ector; El Paso; Falls;
-     * Freestone; Gillespie; Glasscock; Grimes; Hamilton; Hardin; Houston; Hudspeth; Irion; Jasper; Jeff Davis; Kimble;
-     * Lampasas; Lee; Leon; Liberty; Limestone; Llano; Loving; Madison; Mason; McCulloch; McLennan; Menard; Midland;
-     * Milam; Mills; Montgomery; Nacogdoches; Newton; Orange; Pecos; Polk; Reagan; Reeves; Robertson; Runnels; Sabine;
-     * San Augustine; San Jacinto; San Saba; Schleicher; Shelby; Sterling; Sutton; Tom Green; Travis; Trinity; Tyler;
-     * Upton; Walker; Ward; Washington; Williamson; Winkler
-     * State law defines system in US survey feet. Federal definition is metric - see code 32139. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_TEXAS_CENTRAL_FTUS = 'urn:ogc:def:crs:EPSG::2277';
-
-    /**
-     * NAD83 / Texas Centric Albers Equal Area
-     * Extent: USA - Texas
-     * For applications with an accuracy of better than 1m, replaced by NAD83(HARN) / TX Albers (CRS code 3085). See
-     * also NAD83 / TWDB GM (CRS code 10481). For state-wide spatial data presentation requiring shape preservation use
-     * NAD83 / TX LC (CRS code 3082).
-     */
-    public const EPSG_NAD83_TEXAS_CENTRIC_ALBERS_EQUAL_AREA = 'urn:ogc:def:crs:EPSG::3083';
-
-    /**
-     * NAD83 / Texas Centric Lambert Conformal
-     * Extent: USA - Texas
-     * For applications with an accuracy of better than 1m, replaced by NAD83(HARN) / TX LC (CRS code 3084). For
-     * state-wide spatial data presentation requiring true area measurements use NAD83 / TX Albers (CRS code 3083).
-     */
-    public const EPSG_NAD83_TEXAS_CENTRIC_LAMBERT_CONFORMAL = 'urn:ogc:def:crs:EPSG::3082';
-
-    /**
-     * NAD83 / Texas North
-     * Extent: USA - Texas - counties of: Armstrong; Briscoe; Carson; Castro; Childress; Collingsworth; Dallam; Deaf
-     * Smith; Donley; Gray; Hall; Hansford; Hartley; Hemphill; Hutchinson; Lipscomb; Moore; Ochiltree; Oldham; Parmer;
-     * Potter; Randall; Roberts; Sherman; Swisher; Wheeler
-     * State law defines system in US survey feet. See code 2275 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_TEXAS_NORTH = 'urn:ogc:def:crs:EPSG::32137';
-
-    /**
-     * NAD83 / Texas North Central
-     * Extent: USA - Texas - counties of: Andrews; Archer; Bailey; Baylor; Borden; Bowie; Callahan; Camp; Cass; Clay;
-     * Cochran; Collin; Cooke; Cottle; Crosby; Dallas; Dawson; Delta; Denton; Dickens; Eastland; Ellis; Erath; Fannin;
-     * Fisher; Floyd; Foard; Franklin; Gaines; Garza; Grayson; Gregg; Hale; Hardeman; Harrison; Haskell; Henderson;
-     * Hill; Hockley; Hood; Hopkins; Howard; Hunt; Jack; Johnson; Jones; Kaufman; Kent; King; Knox; Lamar; Lamb;
-     * Lubbock; Lynn; Marion; Martin; Mitchell; Montague; Morris; Motley; Navarro; Nolan; Palo Pinto; Panola; Parker;
-     * Rains; Red River; Rockwall; Rusk; Scurry; Shackelford; Smith; Somervell; Stephens; Stonewall; Tarrant; Taylor;
-     * Terry; Throckmorton; Titus; Upshur; Van Zandt; Wichita; Wilbarger; Wise; Wood; Yoakum; Young
-     * State law defines system in US survey feet. See code 2276 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_TEXAS_NORTH_CENTRAL = 'urn:ogc:def:crs:EPSG::32138';
-
-    /**
-     * NAD83 / Texas North Central (ftUS)
-     * Extent: USA - Texas - counties of: Andrews; Archer; Bailey; Baylor; Borden; Bowie; Callahan; Camp; Cass; Clay;
-     * Cochran; Collin; Cooke; Cottle; Crosby; Dallas; Dawson; Delta; Denton; Dickens; Eastland; Ellis; Erath; Fannin;
-     * Fisher; Floyd; Foard; Franklin; Gaines; Garza; Grayson; Gregg; Hale; Hardeman; Harrison; Haskell; Henderson;
-     * Hill; Hockley; Hood; Hopkins; Howard; Hunt; Jack; Johnson; Jones; Kaufman; Kent; King; Knox; Lamar; Lamb;
-     * Lubbock; Lynn; Marion; Martin; Mitchell; Montague; Morris; Motley; Navarro; Nolan; Palo Pinto; Panola; Parker;
-     * Rains; Red River; Rockwall; Rusk; Scurry; Shackelford; Smith; Somervell; Stephens; Stonewall; Tarrant; Taylor;
-     * Terry; Throckmorton; Titus; Upshur; Van Zandt; Wichita; Wilbarger; Wise; Wood; Yoakum; Young
-     * State law defines system in US survey feet. Federal definition is metric - see code 32138. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_TEXAS_NORTH_CENTRAL_FTUS = 'urn:ogc:def:crs:EPSG::2276';
-
-    /**
-     * NAD83 / Texas North (ftUS)
-     * Extent: USA - Texas - counties of: Armstrong; Briscoe; Carson; Castro; Childress; Collingsworth; Dallam; Deaf
-     * Smith; Donley; Gray; Hall; Hansford; Hartley; Hemphill; Hutchinson; Lipscomb; Moore; Ochiltree; Oldham; Parmer;
-     * Potter; Randall; Roberts; Sherman; Swisher; Wheeler
-     * State law defines system in US survey feet. Federal definition is metric - see code 32137. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_TEXAS_NORTH_FTUS = 'urn:ogc:def:crs:EPSG::2275';
-
-    /**
-     * NAD83 / Texas South
-     * Extent: USA - Texas - counties of Brooks; Cameron; Duval; Hidalgo; Jim Hogg; Jim Wells; Kenedy; Kleberg; Nueces;
-     * San Patricio; Starr; Webb; Willacy; Zapata
-     * State law defines system in US survey feet. See code 2279 for equivalent non-metric definition. For onshore
-     * applications with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_TEXAS_SOUTH = 'urn:ogc:def:crs:EPSG::32141';
-
-    /**
-     * NAD83 / Texas South Central
-     * Extent: USA - Texas - counties of Aransas; Atascosa; Austin; Bandera; Bee; Bexar; Brazoria; Brewster; Caldwell;
-     * Calhoun; Chambers; Colorado; Comal; De Witt; Dimmit; Edwards; Fayette; Fort Bend; Frio; Galveston; Goliad;
-     * Gonzales; Guadalupe; Harris; Hays; Jackson; Jefferson; Karnes; Kendall; Kerr; Kinney; La Salle; Lavaca; Live
-     * Oak; Matagorda; Maverick; McMullen; Medina; Presidio; Real; Refugio; Terrell; Uvalde; Val Verde; Victoria;
-     * Waller; Wharton; Wilson; Zavala
-     * State law defines system in US survey feet. See code 2278 for equivalent non-metric definition. For onshore
-     * applications with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_TEXAS_SOUTH_CENTRAL = 'urn:ogc:def:crs:EPSG::32140';
-
-    /**
-     * NAD83 / Texas South Central (ftUS)
-     * Extent: USA - Texas - counties of Aransas; Atascosa; Austin; Bandera; Bee; Bexar; Brazoria; Brewster; Caldwell;
-     * Calhoun; Chambers; Colorado; Comal; De Witt; Dimmit; Edwards; Fayette; Fort Bend; Frio; Galveston; Goliad;
-     * Gonzales; Guadalupe; Harris; Hays; Jackson; Jefferson; Karnes; Kendall; Kerr; Kinney; La Salle; Lavaca; Live
-     * Oak; Matagorda; Maverick; McMullen; Medina; Presidio; Real; Refugio; Terrell; Uvalde; Val Verde; Victoria;
-     * Waller; Wharton; Wilson; Zavala
-     * State law defines system in US survey feet. Federal definition is metric - see code 32140. For onshore
-     * applications with an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_TEXAS_SOUTH_CENTRAL_FTUS = 'urn:ogc:def:crs:EPSG::2278';
-
-    /**
-     * NAD83 / Texas South (ftUS)
-     * Extent: USA - Texas - counties of Brooks; Cameron; Duval; Hidalgo; Jim Hogg; Jim Wells; Kenedy; Kleberg; Nueces;
-     * San Patricio; Starr; Webb; Willacy; Zapata
-     * State law defines system in US survey feet. Federal definition is metric - see code 32141. For onshore
-     * applications with an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_TEXAS_SOUTH_FTUS = 'urn:ogc:def:crs:EPSG::2279';
-
-    /**
-     * NAD83 / Texas State Mapping System
-     * Extent: USA - Texas
-     * Replaces NAD27 / Shackleford. From 2001 replaced by NAD83 / Texas Centric Mapping System (TCMS/LC and TCMS/AEA).
-     */
-    public const EPSG_NAD83_TEXAS_STATE_MAPPING_SYSTEM = 'urn:ogc:def:crs:EPSG::3081';
-
-    /**
-     * NAD83 / TWDB GM
-     * Extent: USA - Texas
-     * Not to be confused with the similar but different TxGIO (TNRIS) CRS, NAD83 / Texas Centric Albers Equal Area
-     * (CRS code 3083).
-     */
-    public const EPSG_NAD83_TWDB_GM = 'urn:ogc:def:crs:EPSG::10481';
-
-    /**
-     * NAD83 / USFS R6 Albers
-     * Extent: USA - Oregon and Washington.
-     */
-    public const EPSG_NAD83_USFS_R6_ALBERS = 'urn:ogc:def:crs:EPSG::9674';
-
-    /**
-     * NAD83 / Utah Central
-     * Extent: USA - Utah - counties of Carbon; Duchesne; Emery; Grand; Juab; Millard; Salt Lake; Sanpete; Sevier;
-     * Tooele; Uintah; Utah; Wasatch
-     * State law of 2009 defines system in US survey feet: see CRS code 3566. An earlier state law of 1988 defining
-     * system in International feet was withdrawn in 2001. For onshore applications with an accuracy of better than 1m,
-     * replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_UTAH_CENTRAL = 'urn:ogc:def:crs:EPSG::32143';
-
-    /**
-     * NAD83 / Utah Central (ft)
-     * Extent: USA - Utah - counties of Carbon; Duchesne; Emery; Grand; Juab; Millard; Salt Lake; Sanpete; Sevier;
-     * Tooele; Uintah; Utah; Wasatch
-     * State law defining system in International feet withdrawn 2001. Replaced 2009 by US Survey feet - see CRS code
-     * 3566. Federal definition is metric - see code 32143. For applications with an accuracy of better than 3 feet,
-     * replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_UTAH_CENTRAL_FT = 'urn:ogc:def:crs:EPSG::2281';
-
-    /**
-     * NAD83 / Utah Central (ftUS)
-     * Extent: USA - Utah - counties of Carbon; Duchesne; Emery; Grand; Juab; Millard; Salt Lake; Sanpete; Sevier;
-     * Tooele; Uintah; Utah; Wasatch
-     * State law defining system in International feet (note: not US survey feet) has been withdrawn. Federal
-     * definition is metric - see code 32143. For applications with an accuracy of better than 3 feet, replaced by
-     * NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_UTAH_CENTRAL_FTUS = 'urn:ogc:def:crs:EPSG::3566';
-
-    /**
-     * NAD83 / Utah North
-     * Extent: USA - Utah - counties of Box Elder; Cache; Daggett; Davis; Morgan; Rich; Summit; Weber
-     * State law of 2009 defines system in US survey feet: see CRS code 3560. An earlier state law of 1988 defining
-     * system in International feet was withdrawn in 2001. For onshore applications with an accuracy of better than 1m,
-     * replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_UTAH_NORTH = 'urn:ogc:def:crs:EPSG::32142';
-
-    /**
-     * NAD83 / Utah North (ft)
-     * Extent: USA - Utah - counties of Box Elder; Cache; Daggett; Davis; Morgan; Rich; Summit; Weber
-     * State law defining system in International feet withdrawn 2001. Replaced 2009 by US Survey feet - see CRS code
-     * 3560. Federal definition is metric - see code 32142. For applications with an accuracy of better than 3 feet,
-     * replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_UTAH_NORTH_FT = 'urn:ogc:def:crs:EPSG::2280';
-
-    /**
-     * NAD83 / Utah North (ftUS)
-     * Extent: USA - Utah - counties of Box Elder; Cache; Daggett; Davis; Morgan; Rich; Summit; Weber
-     * State law defining system in International feet (note: not US survey feet) has been withdrawn. Federal
-     * definition is metric - see code 32142. For applications with an accuracy of better than 3 feet, replaced by
-     * NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_UTAH_NORTH_FTUS = 'urn:ogc:def:crs:EPSG::3560';
-
-    /**
-     * NAD83 / Utah South
-     * Extent: USA - Utah - counties of Beaver; Garfield; Iron; Kane; Piute; San Juan; Washington; Wayne
-     * State law of 2009 defines system in US survey feet: see CRS code 3567. An earlier state law of 1988 defining
-     * system in International feet was withdrawn in 2001. For onshore applications with an accuracy of better than 1m,
-     * replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_UTAH_SOUTH = 'urn:ogc:def:crs:EPSG::32144';
-
-    /**
-     * NAD83 / Utah South (ft)
-     * Extent: USA - Utah - counties of Beaver; Garfield; Iron; Kane; Piute; San Juan; Washington; Wayne
-     * State law defining system in International feet withdrawn 2001. Replaced 2009 by US Survey feet - see CRS code
-     * 3567. Federal definition is metric - see code 32144. For applications with an accuracy of better than 3 feet,
-     * replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_UTAH_SOUTH_FT = 'urn:ogc:def:crs:EPSG::2282';
-
-    /**
-     * NAD83 / Utah South (ftUS)
-     * Extent: USA - Utah - counties of Beaver; Garfield; Iron; Kane; Piute; San Juan; Washington; Wayne
-     * State law defining system in International feet (note: not US survey feet) has been withdrawn. Federal
-     * definition is metric - see code 32144. For applications with an accuracy of better than 3 feet, replaced by
-     * NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_UTAH_SOUTH_FTUS = 'urn:ogc:def:crs:EPSG::3567';
-
-    /**
-     * NAD83 / UTM zone 10N
-     * Extent: North America - between 126°W and 120°W. Canada - British Columbia; Northwest Territories; Yukon. USA
-     * - California; Oregon; Washington
-     * Replaces NAD27 / UTM zone 10N. For accuracies better than 1m replaced by NAD83(CSRS) / UTM zone 10N in Canada
-     * and NAD83(HARN) / UTM zone 10N in US.
-     */
-    public const EPSG_NAD83_UTM_ZONE_10N = 'urn:ogc:def:crs:EPSG::26910';
-
-    /**
-     * NAD83 / UTM zone 11N
-     * Extent: North America - between 120°W and 114°W. Canada - Alberta; British Columbia; Northwest Territories;
-     * Nunavut. USA - California; Idaho; Nevada, Oregon; Washington
-     * Replaces NAD27 / UTM zone 11N. For accuracies better than 1m replaced by NAD83(CSRS) / UTM zone 11N in Canada
-     * and NAD83(HARN) / UTM zone 11N in US.
-     */
-    public const EPSG_NAD83_UTM_ZONE_11N = 'urn:ogc:def:crs:EPSG::26911';
-
-    /**
-     * NAD83 / UTM zone 12N
-     * Extent: North America - between 114°W and 108°W. Canada - Alberta; Northwest Territories; Nunavut;
-     * Saskatchewan. USA - Arizona; Colorado; Idaho; Montana; New Mexico; Utah; Wyoming
-     * Replaces NAD27 / UTM zone 12N. For accuracies better than 1m replaced by NAD83(CSRS) / UTM zone 12N in Canada
-     * and NAD83(HARN) / UTM zone 12N in US.
-     */
-    public const EPSG_NAD83_UTM_ZONE_12N = 'urn:ogc:def:crs:EPSG::26912';
-
-    /**
-     * NAD83 / UTM zone 13N
-     * Extent: North America - between 108°W and 102°W. Canada - Northwest Territories; Nunavut; Saskatchewan. USA -
-     * Colorado; Montana; Nebraska; New Mexico; North Dakota; Oklahoma; South Dakota; Texas; Wyoming
-     * Replaces NAD27 / UTM zone 13N. For accuracies better than 1m replaced by NAD83(CSRS) / UTM zone 13N in Canada
-     * and NAD83(HARN) / UTM zone 13N in US.
-     */
-    public const EPSG_NAD83_UTM_ZONE_13N = 'urn:ogc:def:crs:EPSG::26913';
-
-    /**
-     * NAD83 / UTM zone 14N
-     * Extent: North America - between 102°W and 96°W. Canada - Manitoba; Nunavut; Saskatchewan. USA - Iowa; Kansas;
-     * Minnesota; Nebraska; North Dakota; Oklahoma; South Dakota; Texas
-     * Replaces NAD27 / UTM zone 14N. For accuracies better than 1m replaced by NAD83(CSRS) / UTM zone 14N in Canada
-     * and NAD83(HARN) / UTM zone 14N in US.
-     */
-    public const EPSG_NAD83_UTM_ZONE_14N = 'urn:ogc:def:crs:EPSG::26914';
-
-    /**
-     * NAD83 / UTM zone 15N
-     * Extent: North America - between 96°W and 90°W. Canada - Manitoba; Nunavut; Ontario. USA - Arkansas; Illinois;
-     * Iowa; Kansas; Louisiana; Michigan; Minnesota; Mississippi; Missouri; Nebraska; Oklahoma; Tennessee; Texas;
-     * Wisconsin
-     * Replaces NAD27 / UTM zone 15N. For accuracies better than 1m replaced by NAD83(CSRS) / UTM zone 15N in Canada
-     * and NAD83(HARN) / UTM zone 15N in US.
-     */
-    public const EPSG_NAD83_UTM_ZONE_15N = 'urn:ogc:def:crs:EPSG::26915';
-
-    /**
-     * NAD83 / UTM zone 16N
-     * Extent: North America - between 90°W and 84°W. Canada - Manitoba; Nunavut; Ontario. USA - Alabama; Arkansas;
-     * Florida; Georgia; Indiana; Illinois; Kentucky; Louisiana; Michigan; Minnesota; Mississippi; Missouri; North
-     * Carolina; Ohio; Tennessee; Wisconsin
-     * Replaces NAD27 / UTM zone 15N. For accuracies better than 1m replaced by NAD83(CSRS) / UTM zone 16N in Canada
-     * and NAD83(HARN) / UTM zone 16N in US.
-     */
-    public const EPSG_NAD83_UTM_ZONE_16N = 'urn:ogc:def:crs:EPSG::26916';
-
-    /**
-     * NAD83 / UTM zone 17N
-     * Extent: North America - between 84°W and 78°W. Canada - Nunavut; Ontario; Quebec. USA - Florida; Georgia;
-     * Kentucky; Maryland; Michigan; New York; North Carolina; Ohio; Pennsylvania; South Carolina; Tennessee; Virginia;
-     * West Virginia
-     * Replaces NAD27 / UTM zone 17N. For accuracies better than 1m replaced by NAD83(CSRS) / UTM zone 17N in Canada
-     * and NAD83(HARN) / UTM zone 17N in US.
-     */
-    public const EPSG_NAD83_UTM_ZONE_17N = 'urn:ogc:def:crs:EPSG::26917';
-
-    /**
-     * NAD83 / UTM zone 18N
-     * Extent: North America - between 78°W and 72°W. Canada - Nunavut; Ontario; Quebec. USA - Connecticut; Delaware;
-     * District of Columbia (DC); Maryland; Massachusetts; New Hampshire; New Jersey; New York; North Carolina;
-     * Pennsylvania; Virginia; Vermont
-     * Replaces NAD27 / UTM zone 18N. For accuracies better than 1m replaced by NAD83(CSRS) / UTM zone 18N in Canada
-     * and NAD83(HARN) / UTM zone 18N in US.
-     */
-    public const EPSG_NAD83_UTM_ZONE_18N = 'urn:ogc:def:crs:EPSG::26918';
-
-    /**
-     * NAD83 / UTM zone 19N
-     * Extent: North America - between 72°W and 66°W. Canada - Labrador; New Brunswick; Nova Scotia; Nunavut; Quebec.
-     * Puerto Rico. USA - Connecticut; Maine; Massachusetts; New Hampshire; New York (Long Island); Rhode Island;
-     * Vermont
-     * Replaces NAD27 / UTM zone 19N. For accuracies better than 1m replaced by NAD83(CSRS) / UTM zone 19N in Canada
-     * and NAD83(HARN) / UTM zone 19N in US.
-     */
-    public const EPSG_NAD83_UTM_ZONE_19N = 'urn:ogc:def:crs:EPSG::26919';
-
-    /**
-     * NAD83 / UTM zone 1N
-     * Extent: USA - between 180°W and 174°W - Alaska and offshore continental shelf (OCS)
-     * Replaces NAD27 / UTM zone 1N. For accuracies better than 1m replaced by NAD83(NSRS) / UTM zone 1N.
-     */
-    public const EPSG_NAD83_UTM_ZONE_1N = 'urn:ogc:def:crs:EPSG::26901';
-
-    /**
-     * NAD83 / UTM zone 20N
-     * Extent: North America - between 66°W and 60°W. British Virgin Islands. Canada - New Brunswick; Labrador;
-     * Nunavut; Prince Edward Island; Quebec. Puerto Rico. US Virgin Islands. USA offshore Atlantic
-     * In Canada, replaces NAD27 / UTM zone 20N (CRS code 26720); for accuracies better than 1m replaced by NAD83(CSRS)
-     * / UTM zone 20N(CRS code 2961). In BVI, replaces Puerto Rico / UTM zone 20N (CRS code 3920).
-     */
-    public const EPSG_NAD83_UTM_ZONE_20N = 'urn:ogc:def:crs:EPSG::26920';
-
-    /**
-     * NAD83 / UTM zone 21N
-     * Extent: Canada between 60°W and 54°W - Newfoundland and Labrador; Nunavut; Quebec
-     * Replaces NAD27 / UTM zone 21N. For accuracies better than 1m replaced by NAD83(CSRS) / UTM zone 21N.
-     */
-    public const EPSG_NAD83_UTM_ZONE_21N = 'urn:ogc:def:crs:EPSG::26921';
-
-    /**
-     * NAD83 / UTM zone 22N
-     * Extent: Canada between 54°W and 48°W - Newfoundland and Labrador
-     * Replaces NAD27 / UTM zone 22N. For accuracies better than 1m replaced by NAD83(CSRS) / UTM zone 22N.
-     */
-    public const EPSG_NAD83_UTM_ZONE_22N = 'urn:ogc:def:crs:EPSG::26922';
-
-    /**
-     * NAD83 / UTM zone 23N
-     * Extent: Canada offshore Atlantic - 48°W to 42°W.
-     */
-    public const EPSG_NAD83_UTM_ZONE_23N = 'urn:ogc:def:crs:EPSG::26923';
-
-    /**
-     * NAD83 / UTM zone 24N
-     * Extent: Canada offshore Atlantic - east of 42°W.
-     */
-    public const EPSG_NAD83_UTM_ZONE_24N = 'urn:ogc:def:crs:EPSG::9712';
-
-    /**
-     * NAD83 / UTM zone 2N
-     * Extent: USA - between 174°W and 168°W - Alaska and offshore continental shelf (OCS)
-     * Replaces NAD27 / UTM zone 2N. For accuracies better than 1m replaced by NAD83(NSRS) / UTM zone 2N.
-     */
-    public const EPSG_NAD83_UTM_ZONE_2N = 'urn:ogc:def:crs:EPSG::26902';
-
-    /**
-     * NAD83 / UTM zone 3N
-     * Extent: USA - between 168°W and 162°W - Alaska and offshore continental shelf (OCS)
-     * Replaces NAD27 / UTM zone 3N. For accuracies better than 1m replaced by NAD83(NSRS) / UTM zone 3N.
-     */
-    public const EPSG_NAD83_UTM_ZONE_3N = 'urn:ogc:def:crs:EPSG::26903';
-
-    /**
-     * NAD83 / UTM zone 4N
-     * Extent: USA - between 162°W and 156°W - Alaska, Hawaii
-     * Replaces NAD27 / UTM zone 4N in Alaska and Old Hawaii / UTM zone 4N in Hawaii. For accuracies better than 1m
-     * replaced by NAD83(NSRS) / UTM zone 4N in Alaska and NAD83(HARN) UTM zone 4N in Hawaii.
-     */
-    public const EPSG_NAD83_UTM_ZONE_4N = 'urn:ogc:def:crs:EPSG::26904';
-
-    /**
-     * NAD83 / UTM zone 59N
-     * Extent: USA - west of 174°E. Alaska and offshore continental shelf (OCS)
-     * Replaces NAD27 / UTM zone 59N. For accuracies better than 1m replaced by NAD83(NSRS) / UTM zone 59N.
-     */
-    public const EPSG_NAD83_UTM_ZONE_59N = 'urn:ogc:def:crs:EPSG::3372';
-
-    /**
-     * NAD83 / UTM zone 5N
-     * Extent: USA - between 156°W and 150°W - Alaska, Hawaii
-     * Replaces NAD27 / UTM zone 5N in Alaska and Old Hawaii / UTM zone 5N in Hawaii. For accuracies better than 1m
-     * replaced by NAD83(NSRS) / UTM zone 5N in Alaska and NAD83(HARN) UTM zone 5N in Hawaii.
-     */
-    public const EPSG_NAD83_UTM_ZONE_5N = 'urn:ogc:def:crs:EPSG::26905';
-
-    /**
-     * NAD83 / UTM zone 60N
-     * Extent: USA - between 174°E and 180°E - Alaska and offshore continental shelf (OCS)
-     * Replaces NAD27 / UTM zone 60N. For accuracies better than 1m replaced by NAD83(NSRS) / UTM zone 60N.
-     */
-    public const EPSG_NAD83_UTM_ZONE_60N = 'urn:ogc:def:crs:EPSG::3373';
-
-    /**
-     * NAD83 / UTM zone 6N
-     * Extent: USA - between 150°W and 144°W - Alaska and offshore continental shelf (OCS)
-     * Replaces NAD27 / UTM zone 6N. For accuracies better than 1m replaced by NAD83(NSRS) / UTM zone 6N.
-     */
-    public const EPSG_NAD83_UTM_ZONE_6N = 'urn:ogc:def:crs:EPSG::26906';
-
-    /**
-     * NAD83 / UTM zone 7N
-     * Extent: North America - between 144°W and 138°W. Canada - British Columbia; Yukon. USA - Alaska
-     * Replaces NAD27 / UTM zone 7N. For accuracies better than 1m replaced by NAD83(CSRS) / UTM zone 7N in Canada and
-     * NAD83(NSRS2007) / UTM zone 7N in US.
-     */
-    public const EPSG_NAD83_UTM_ZONE_7N = 'urn:ogc:def:crs:EPSG::26907';
-
-    /**
-     * NAD83 / UTM zone 8N
-     * Extent: North America - between 138°W and 132°W. Canada - British Columbia; Northwest Territories; Yukon. USA
-     * - Alaska
-     * Replaces NAD27 / UTM zone 8N. For accuracies better than 1m replaced by NAD83(CSRS) / UTM zone 8N in Canada and
-     * NAD83(NSRS2007) / UTM zone 8N in US.
-     */
-    public const EPSG_NAD83_UTM_ZONE_8N = 'urn:ogc:def:crs:EPSG::26908';
-
-    /**
-     * NAD83 / UTM zone 9N
-     * Extent: North America - between 132°W and 126°W. Canada - British Columbia; Northwest Territories; Yukon. USA
-     * - Alaska
-     * Replaces NAD27 / UTM zone 9N. For accuracies better than 1m replaced by NAD83(CSRS) / UTM zone 9N in Canada and
-     * NAD83(NSRS2007) / UTM zone 9N in US.
-     */
-    public const EPSG_NAD83_UTM_ZONE_9N = 'urn:ogc:def:crs:EPSG::26909';
-
-    /**
-     * NAD83 / Vermont
-     * Extent: USA - Vermont
-     * State law defines system in US survey feet. See code 5646 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_VERMONT = 'urn:ogc:def:crs:EPSG::32145';
-
-    /**
-     * NAD83 / Vermont (ftUS)
-     * Extent: USA - Vermont
-     * State law defines system in US survey feet. Federal definition is metric - see code 32145. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_VERMONT_FTUS = 'urn:ogc:def:crs:EPSG::5646';
-
-    /**
-     * NAD83 / Virginia Lambert
-     * Extent: USA - Virginia
-     * For applications with an accuracy of better than 1m, replaced by NAD83(HARN) / Virginia Lambert (CRS code 3969).
-     */
-    public const EPSG_NAD83_VIRGINIA_LAMBERT = 'urn:ogc:def:crs:EPSG::3968';
-
-    /**
-     * NAD83 / Virginia North
-     * Extent: USA - Virginia - counties of Arlington; Augusta; Bath; Caroline; Clarke; Culpeper; Fairfax; Fauquier;
-     * Frederick; Greene; Highland; King George; Loudoun; Madison; Orange; Page; Prince William; Rappahannock;
-     * Rockingham; Shenandoah; Spotsylvania; Stafford; Warren; Westmoreland
-     * State law defines system in US survey feet. See code 2283 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_VIRGINIA_NORTH = 'urn:ogc:def:crs:EPSG::32146';
-
-    /**
-     * NAD83 / Virginia North (ftUS)
-     * Extent: USA - Virginia - counties of Arlington; Augusta; Bath; Caroline; Clarke; Culpeper; Fairfax; Fauquier;
-     * Frederick; Greene; Highland; King George; Loudoun; Madison; Orange; Page; Prince William; Rappahannock;
-     * Rockingham; Shenandoah; Spotsylvania; Stafford; Warren; Westmoreland
-     * State law defines system in US survey feet. Federal definition is metric - see code 32146. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_VIRGINIA_NORTH_FTUS = 'urn:ogc:def:crs:EPSG::2283';
-
-    /**
-     * NAD83 / Virginia South
-     * Extent: USA - Virginia - counties of Accomack; Albemarle; Alleghany; Amelia; Amherst; Appomattox; Bedford;
-     * Bland; Botetourt; Bristol; Brunswick; Buchanan; Buckingham; Campbell; Carroll; Charles City; Charlotte;
-     * Chesapeake; Chesterfield; Colonial Heights; Craig; Cumberland; Dickenson; Dinwiddie; Essex; Floyd; Fluvanna;
-     * Franklin; Giles; Gloucester; Goochland; Grayson; Greensville; Halifax; Hampton; Hanover; Henrico; Henry; Isle of
-     * Wight; James City; King and Queen; King William; Lancaster; Lee; Louisa; Lunenburg; Lynchburg; Mathews;
-     * Mecklenburg; Middlesex; Montgomery; Nelson; New Kent; Newport News; Norfolk; Northampton; Northumberland;
-     * Norton; Nottoway; Patrick; Petersburg; Pittsylvania; Portsmouth; Powhatan; Prince Edward; Prince George;
-     * Pulaski; Richmond; Roanoke; Rockbridge; Russell; Scott; Smyth; Southampton; Suffolk; Surry; Sussex; Tazewell;
-     * Washington; Wise; Wythe; York
-     * State law defines system in US survey feet. See code 2284 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_VIRGINIA_SOUTH = 'urn:ogc:def:crs:EPSG::32147';
-
-    /**
-     * NAD83 / Virginia South (ftUS)
-     * Extent: USA - Virginia - counties of Accomack; Albemarle; Alleghany; Amelia; Amherst; Appomattox; Bedford;
-     * Bland; Botetourt; Bristol; Brunswick; Buchanan; Buckingham; Campbell; Carroll; Charles City; Charlotte;
-     * Chesapeake; Chesterfield; Colonial Heights; Craig; Cumberland; Dickenson; Dinwiddie; Essex; Floyd; Fluvanna;
-     * Franklin; Giles; Gloucester; Goochland; Grayson; Greensville; Halifax; Hampton; Hanover; Henrico; Henry; Isle of
-     * Wight; James City; King and Queen; King William; Lancaster; Lee; Louisa; Lunenburg; Lynchburg; Mathews;
-     * Mecklenburg; Middlesex; Montgomery; Nelson; New Kent; Newport News; Norfolk; Northampton; Northumberland;
-     * Norton; Nottoway; Patrick; Petersburg; Pittsylvania; Portsmouth; Powhatan; Prince Edward; Prince George;
-     * Pulaski; Richmond; Roanoke; Rockbridge; Russell; Scott; Smyth; Southampton; Suffolk; Surry; Sussex; Tazewell;
-     * Washington; Wise; Wythe; York
-     * State law defines system in US survey feet. Federal definition is metric - see code 32147. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_VIRGINIA_SOUTH_FTUS = 'urn:ogc:def:crs:EPSG::2284';
-
-    /**
-     * NAD83 / Washington North
-     * Extent: USA - Washington - counties of Chelan; Clallam; Douglas; Ferry; Grant north of approximately 47°30'N;
-     * Island; Jefferson; King; Kitsap; Lincoln; Okanogan; Pend Oreille; San Juan; Skagit; Snohomish; Spokane; Stevens;
-     * Whatcom
-     * State law defines system in US survey feet. See code 2285 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_WASHINGTON_NORTH = 'urn:ogc:def:crs:EPSG::32148';
-
-    /**
-     * NAD83 / Washington North (ftUS)
-     * Extent: USA - Washington - counties of Chelan; Clallam; Douglas; Ferry; Grant north of approximately 47°30'N;
-     * Island; Jefferson; King; Kitsap; Lincoln; Okanogan; Pend Oreille; San Juan; Skagit; Snohomish; Spokane; Stevens;
-     * Whatcom
-     * State law defines system in US survey feet. Federal definition is metric - see code 32148. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_WASHINGTON_NORTH_FTUS = 'urn:ogc:def:crs:EPSG::2285';
-
-    /**
-     * NAD83 / Washington South
-     * Extent: USA - Washington - counties of Adams; Asotin; Benton; Clark; Columbia; Cowlitz; Franklin; Garfield;
-     * Grant south of approximately 47°30'N; Grays Harbor; Kittitas; Klickitat; Lewis; Mason; Pacific; Pierce;
-     * Skamania; Thurston; Wahkiakum; Walla Walla; Whitman; Yakima
-     * State law defines system in US survey feet. See code 2286 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_WASHINGTON_SOUTH = 'urn:ogc:def:crs:EPSG::32149';
-
-    /**
-     * NAD83 / Washington South (ftUS)
-     * Extent: USA - Washington - counties of Adams; Asotin; Benton; Clark; Columbia; Cowlitz; Franklin; Garfield;
-     * Grant south of approximately 47°30'N; Grays Harbor; Kittitas; Klickitat; Lewis; Mason; Pacific; Pierce;
-     * Skamania; Thurston; Wahkiakum; Walla Walla; Whitman; Yakima
-     * State law defines system in US survey feet. Federal definition is metric - see code 32149. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_WASHINGTON_SOUTH_FTUS = 'urn:ogc:def:crs:EPSG::2286';
-
-    /**
-     * NAD83 / West Virginia North
-     * Extent: USA - West Virginia - counties of Barbour; Berkeley; Brooke; Doddridge; Grant; Hampshire; Hancock;
-     * Hardy; Harrison; Jefferson; Marion; Marshall; Mineral; Monongalia; Morgan; Ohio; Pleasants; Preston; Ritchie;
-     * Taylor; Tucker; Tyler; Wetzel; Wirt; Wood
-     * State law defines system in US survey feet. See CRS code 26853 for equivalent non-metric definition. For
-     * applications with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_WEST_VIRGINIA_NORTH = 'urn:ogc:def:crs:EPSG::32150';
-
-    /**
-     * NAD83 / West Virginia North (ftUS)
-     * Extent: USA - West Virginia - counties of Barbour; Berkeley; Brooke; Doddridge; Grant; Hampshire; Hancock;
-     * Hardy; Harrison; Jefferson; Marion; Marshall; Mineral; Monongalia; Morgan; Ohio; Pleasants; Preston; Ritchie;
-     * Taylor; Tucker; Tyler; Wetzel; Wirt; Wood
-     * State law defines use of US survey feet. Federal definition is metric - see code 32150. For applications with an
-     * accuracy of better than 3ft, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_WEST_VIRGINIA_NORTH_FTUS = 'urn:ogc:def:crs:EPSG::26853';
-
-    /**
-     * NAD83 / West Virginia South
-     * Extent: USA - West Virginia - counties of Boone; Braxton; Cabell; Calhoun; Clay; Fayette; Gilmer; Greenbrier;
-     * Jackson; Kanawha; Lewis; Lincoln; Logan; Mason; McDowell; Mercer; Mingo; Monroe; Nicholas; Pendleton;
-     * Pocahontas; Putnam; Raleigh; Randolph; Roane; Summers; Upshur; Wayne; Webster; Wyoming
-     * State law defines system in US survey feet. See CRS code 26854 for equivalent non-metric definition. For
-     * applications with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_WEST_VIRGINIA_SOUTH = 'urn:ogc:def:crs:EPSG::32151';
-
-    /**
-     * NAD83 / West Virginia South (ftUS)
-     * Extent: USA - West Virginia - counties of Boone; Braxton; Cabell; Calhoun; Clay; Fayette; Gilmer; Greenbrier;
-     * Jackson; Kanawha; Lewis; Lincoln; Logan; Mason; McDowell; Mercer; Mingo; Monroe; Nicholas; Pendleton;
-     * Pocahontas; Putnam; Raleigh; Randolph; Roane; Summers; Upshur; Wayne; Webster; Wyoming
-     * State law defines use of US survey feet. Federal definition is metric - see code 32151. For applications with an
-     * accuracy of better than 3ft, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_WEST_VIRGINIA_SOUTH_FTUS = 'urn:ogc:def:crs:EPSG::26854';
-
-    /**
-     * NAD83 / Wisconsin Central
-     * Extent: USA - Wisconsin - counties of Barron; Brown; Buffalo; Chippewa; Clark; Door; Dunn; Eau Claire; Jackson;
-     * Kewaunee; Langlade; Lincoln; Marathon; Marinette; Menominee; Oconto; Outagamie; Pepin; Pierce; Polk; Portage;
-     * Rusk; Shawano; St Croix; Taylor; Trempealeau; Waupaca; Wood
-     * State law defines system in US survey feet. See code 2288 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_WISCONSIN_CENTRAL = 'urn:ogc:def:crs:EPSG::32153';
-
-    /**
-     * NAD83 / Wisconsin Central (ftUS)
-     * Extent: USA - Wisconsin - counties of Barron; Brown; Buffalo; Chippewa; Clark; Door; Dunn; Eau Claire; Jackson;
-     * Kewaunee; Langlade; Lincoln; Marathon; Marinette; Menominee; Oconto; Outagamie; Pepin; Pierce; Polk; Portage;
-     * Rusk; Shawano; St Croix; Taylor; Trempealeau; Waupaca; Wood
-     * State law defines system in US survey feet. Federal definition is metric - see code 32153. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_WISCONSIN_CENTRAL_FTUS = 'urn:ogc:def:crs:EPSG::2288';
-
-    /**
-     * NAD83 / Wisconsin North
-     * Extent: USA - Wisconsin - counties of Ashland; Bayfield; Burnett; Douglas; Florence; Forest; Iron; Oneida;
-     * Price; Sawyer; Vilas; Washburn
-     * State law defines system in US survey feet. See code 2287 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_WISCONSIN_NORTH = 'urn:ogc:def:crs:EPSG::32152';
-
-    /**
-     * NAD83 / Wisconsin North (ftUS)
-     * Extent: USA - Wisconsin - counties of Ashland; Bayfield; Burnett; Douglas; Florence; Forest; Iron; Oneida;
-     * Price; Sawyer; Vilas; Washburn
-     * State law defines system in US survey feet. Federal definition is metric - see code 32152. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_WISCONSIN_NORTH_FTUS = 'urn:ogc:def:crs:EPSG::2287';
-
-    /**
-     * NAD83 / Wisconsin South
-     * Extent: USA - Wisconsin - counties of Adams; Calumet; Columbia; Crawford; Dane; Dodge; Fond Du Lac; Grant;
-     * Green; Green Lake; Iowa; Jefferson; Juneau; Kenosha; La Crosse; Lafayette; Manitowoc; Marquette; Milwaukee;
-     * Monroe; Ozaukee; Racine; Richland; Rock; Sauk; Sheboygan; Vernon; Walworth; Washington; Waukesha; Waushara;
-     * Winnebago
-     * State law defines system in US survey feet. See code 2289 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_WISCONSIN_SOUTH = 'urn:ogc:def:crs:EPSG::32154';
-
-    /**
-     * NAD83 / Wisconsin South (ftUS)
-     * Extent: USA - Wisconsin - counties of Adams; Calumet; Columbia; Crawford; Dane; Dodge; Fond Du Lac; Grant;
-     * Green; Green Lake; Iowa; Jefferson; Juneau; Kenosha; La Crosse; Lafayette; Manitowoc; Marquette; Milwaukee;
-     * Monroe; Ozaukee; Racine; Richland; Rock; Sauk; Sheboygan; Vernon; Walworth; Washington; Waukesha; Waushara;
-     * Winnebago
-     * State law defines system in US survey feet. Federal definition is metric - see code 32154. For applications with
-     * an accuracy of better than 3 feet, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_WISCONSIN_SOUTH_FTUS = 'urn:ogc:def:crs:EPSG::2289';
-
-    /**
-     * NAD83 / Wisconsin Transverse Mercator
-     * Extent: USA - Wisconsin
-     * Designed as a single zone for the whole state. Replaces NAD27 / Wisconsin Transverse Mercator (CRS code 3069).
-     * For applications with an accuracy of better than 1m, replaced by NAD83(HARN) / Wisconsin Transverse Mercator.
-     */
-    public const EPSG_NAD83_WISCONSIN_TRANSVERSE_MERCATOR = 'urn:ogc:def:crs:EPSG::3070';
-
-    /**
-     * NAD83 / Wyoming East
-     * Extent: USA - Wyoming - counties of Albany; Campbell; Converse; Crook; Goshen; Laramie; Niobrara; Platte; Weston
-     * State law defines system in US survey feet. See code 3736 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_WYOMING_EAST = 'urn:ogc:def:crs:EPSG::32155';
-
-    /**
-     * NAD83 / Wyoming East Central
-     * Extent: USA - Wyoming - counties of Big Horn; Carbon; Johnson; Natrona; Sheridan; Washakie
-     * State law defines system in US survey feet. See code 3737 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_WYOMING_EAST_CENTRAL = 'urn:ogc:def:crs:EPSG::32156';
-
-    /**
-     * NAD83 / Wyoming East Central (ftUS)
-     * Extent: USA - Wyoming - counties of Big Horn; Carbon; Johnson; Natrona; Sheridan; Washakie
-     * State law defines use of US survey feet. Federal definition is metric - see code 32156. Replaced by NAD83(HARN)
-     * / SPCS for applications with an accuracy of better than 3 feet.
-     */
-    public const EPSG_NAD83_WYOMING_EAST_CENTRAL_FTUS = 'urn:ogc:def:crs:EPSG::3737';
-
-    /**
-     * NAD83 / Wyoming East (ftUS)
-     * Extent: USA - Wyoming - counties of Albany; Campbell; Converse; Crook; Goshen; Laramie; Niobrara; Platte; Weston
-     * State law defines use of US survey feet. Federal definition is metric - see code 32155. Replaced by NAD83(HARN)
-     * / SPCS for applications with an accuracy of better than 3 feet.
-     */
-    public const EPSG_NAD83_WYOMING_EAST_FTUS = 'urn:ogc:def:crs:EPSG::3736';
-
-    /**
-     * NAD83 / Wyoming Lambert
-     * Extent: USA - Wyoming.
-     */
-    public const EPSG_NAD83_WYOMING_LAMBERT = 'urn:ogc:def:crs:EPSG::32159';
-
-    /**
-     * NAD83 / Wyoming West
-     * Extent: USA - Wyoming - counties of Lincoln; Sublette; Teton; Uinta
-     * State law defines system in US survey feet. See code 3739 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_WYOMING_WEST = 'urn:ogc:def:crs:EPSG::32158';
-
-    /**
-     * NAD83 / Wyoming West Central
-     * Extent: USA - Wyoming - counties of Fremont; Hot Springs; Park; Sweetwater
-     * State law defines system in US survey feet. See code 3738 for equivalent non-metric definition. For applications
-     * with an accuracy of better than 1m, replaced by NAD83(HARN) / SPCS.
-     */
-    public const EPSG_NAD83_WYOMING_WEST_CENTRAL = 'urn:ogc:def:crs:EPSG::32157';
-
-    /**
-     * NAD83 / Wyoming West Central (ftUS)
-     * Extent: USA - Wyoming - counties of Fremont; Hot Springs; Park; Sweetwater
-     * State law defines use of US survey feet. Federal definition is metric - see code 32157. Replaced by NAD83(HARN)
-     * / SPCS for applications with an accuracy of better than 3 feet.
-     */
-    public const EPSG_NAD83_WYOMING_WEST_CENTRAL_FTUS = 'urn:ogc:def:crs:EPSG::3738';
-
-    /**
      * NAD83 / Wyoming West (ftUS)
      * Extent: USA - Wyoming - counties of Lincoln; Sublette; Teton; Uinta
      * State law defines use of US survey feet. Federal definition is metric - see code 32158. Replaced by NAD83(HARN)
@@ -2579,11 +1157,879 @@ trait ProjectedConstantsChunk3
     public const EPSG_NATRF2022E2020_ARIZONA = 'urn:ogc:def:crs:EPSG::21773';
 
     /**
+     * NATRF2022e2020 / Arizona Ajo
+     * Extent: USA - Arizona - Ajo
+     * See code 21784 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_AJO = 'urn:ogc:def:crs:EPSG::21783';
+
+    /**
+     * NATRF2022e2020 / Arizona Ajo (ft)
+     * Extent: USA - Arizona - Ajo
+     * See code 21783 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_AJO_FT = 'urn:ogc:def:crs:EPSG::21784';
+
+    /**
+     * NATRF2022e2020 / Arizona Benson
+     * Extent: USA - Arizona - Benson
+     * See code 21786 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_BENSON = 'urn:ogc:def:crs:EPSG::21785';
+
+    /**
+     * NATRF2022e2020 / Arizona Benson (ft)
+     * Extent: USA - Arizona - Benson
+     * See code 21785 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_BENSON_FT = 'urn:ogc:def:crs:EPSG::21786';
+
+    /**
+     * NATRF2022e2020 / Arizona Bisbee
+     * Extent: USA - Arizona - Bisbee
+     * See code 21910 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_BISBEE = 'urn:ogc:def:crs:EPSG::21909';
+
+    /**
+     * NATRF2022e2020 / Arizona Bisbee (ft)
+     * Extent: USA - Arizona - Bisbee
+     * See code 21909 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_BISBEE_FT = 'urn:ogc:def:crs:EPSG::21910';
+
+    /**
+     * NATRF2022e2020 / Arizona Black Canyon City
+     * Extent: USA - Arizona - Black Canyon City
+     * See code 21788 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_BLACK_CANYON_CITY = 'urn:ogc:def:crs:EPSG::21787';
+
+    /**
+     * NATRF2022e2020 / Arizona Black Canyon City (ft)
+     * Extent: USA - Arizona - Black Canyon City
+     * See code 21787 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_BLACK_CANYON_CITY_FT = 'urn:ogc:def:crs:EPSG::21788';
+
+    /**
+     * NATRF2022e2020 / Arizona Bowie
+     * Extent: USA - Arizona - Bowie
+     * See code 21790 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_BOWIE = 'urn:ogc:def:crs:EPSG::21789';
+
+    /**
+     * NATRF2022e2020 / Arizona Bowie (ft)
+     * Extent: USA - Arizona - Bowie
+     * See code 21789 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_BOWIE_FT = 'urn:ogc:def:crs:EPSG::21790';
+
+    /**
+     * NATRF2022e2020 / Arizona Camp Verde-Cottonwood-Sedona
+     * Extent: USA - Arizona - Camp Verde-Cottonwood-Sedona
+     * See code 21808 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_CAMP_VERDE_COTTONWOOD_SEDONA = 'urn:ogc:def:crs:EPSG::21807';
+
+    /**
+     * NATRF2022e2020 / Arizona Camp Verde-Cottonwood-Sedona (ft)
+     * Extent: USA - Arizona - Camp Verde-Cottonwood-Sedona
+     * See code 21807 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_CAMP_VERDE_COTTONWOOD_SEDONA_FT = 'urn:ogc:def:crs:EPSG::21808';
+
+    /**
+     * NATRF2022e2020 / Arizona Casa Grande
+     * Extent: USA - Arizona - Casa Grande
+     * See code 21792 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_CASA_GRANDE = 'urn:ogc:def:crs:EPSG::21791';
+
+    /**
+     * NATRF2022e2020 / Arizona Casa Grande (ft)
+     * Extent: USA - Arizona - Casa Grande
+     * See code 21791 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_CASA_GRANDE_FT = 'urn:ogc:def:crs:EPSG::21792';
+
+    /**
+     * NATRF2022e2020 / Arizona Central Arizona Project
+     * Extent: USA - Arizona - Central Arizona project area
+     * See code 21912 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_CENTRAL_ARIZONA_PROJECT = 'urn:ogc:def:crs:EPSG::21911';
+
+    /**
+     * NATRF2022e2020 / Arizona Central Arizona Project (ft)
+     * Extent: USA - Arizona - Central Arizona project area
+     * See code 21911 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_CENTRAL_ARIZONA_PROJECT_FT = 'urn:ogc:def:crs:EPSG::21912';
+
+    /**
+     * NATRF2022e2020 / Arizona Clifton
+     * Extent: USA - Arizona - Clifton
+     * See code 21794 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_CLIFTON = 'urn:ogc:def:crs:EPSG::21793';
+
+    /**
+     * NATRF2022e2020 / Arizona Clifton (ft)
+     * Extent: USA - Arizona - Clifton
+     * See code 21793 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_CLIFTON_FT = 'urn:ogc:def:crs:EPSG::21794';
+
+    /**
+     * NATRF2022e2020 / Arizona Cochise County Center
+     * Extent: USA - Arizona - Cochise County Center
+     * See code 21796 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_COCHISE_COUNTY_CENTER = 'urn:ogc:def:crs:EPSG::21795';
+
+    /**
+     * NATRF2022e2020 / Arizona Cochise County Center (ft)
+     * Extent: USA - Arizona - Cochise County Center
+     * See code 21795 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_COCHISE_COUNTY_CENTER_FT = 'urn:ogc:def:crs:EPSG::21796';
+
+    /**
+     * NATRF2022e2020 / Arizona Coconino County Center
+     * Extent: USA - Arizona - Coconino County Center
+     * See code 21798 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_COCONINO_COUNTY_CENTER = 'urn:ogc:def:crs:EPSG::21797';
+
+    /**
+     * NATRF2022e2020 / Arizona Coconino County Center (ft)
+     * Extent: USA - Arizona - Coconino County Center
+     * See code 21797 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_COCONINO_COUNTY_CENTER_FT = 'urn:ogc:def:crs:EPSG::21798';
+
+    /**
+     * NATRF2022e2020 / Arizona Colorado River
+     * Extent: USA - Arizona - Colorado River
+     * See code 21800 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_COLORADO_RIVER = 'urn:ogc:def:crs:EPSG::21799';
+
+    /**
+     * NATRF2022e2020 / Arizona Colorado River (ft)
+     * Extent: USA - Arizona - Colorado River
+     * See code 21799 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_COLORADO_RIVER_FT = 'urn:ogc:def:crs:EPSG::21800';
+
+    /**
+     * NATRF2022e2020 / Arizona Congress
+     * Extent: USA - Arizona - Congress
+     * See code 21804 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_CONGRESS = 'urn:ogc:def:crs:EPSG::21803';
+
+    /**
+     * NATRF2022e2020 / Arizona Congress (ft)
+     * Extent: USA - Arizona - Congress
+     * See code 21803 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_CONGRESS_FT = 'urn:ogc:def:crs:EPSG::21804';
+
+    /**
+     * NATRF2022e2020 / Arizona Cordes Junction
+     * Extent: USA - Arizona - Cordes Junction
+     * See code 21806 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_CORDES_JUNCTION = 'urn:ogc:def:crs:EPSG::21805';
+
+    /**
+     * NATRF2022e2020 / Arizona Cordes Junction (ft)
+     * Extent: USA - Arizona - Cordes Junction
+     * See code 21805 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_CORDES_JUNCTION_FT = 'urn:ogc:def:crs:EPSG::21806';
+
+    /**
+     * NATRF2022e2020 / Arizona Dolan Springs
+     * Extent: USA - Arizona - Dolan Springs
+     * See code 21810 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_DOLAN_SPRINGS = 'urn:ogc:def:crs:EPSG::21809';
+
+    /**
+     * NATRF2022e2020 / Arizona Dolan Springs (ft)
+     * Extent: USA - Arizona - Dolan Springs
+     * See code 21809 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_DOLAN_SPRINGS_FT = 'urn:ogc:def:crs:EPSG::21810';
+
+    /**
+     * NATRF2022e2020 / Arizona Flagstaff
+     * Extent: USA - Arizona - Flagstaff
+     * See code 21914 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_FLAGSTAFF = 'urn:ogc:def:crs:EPSG::21913';
+
+    /**
+     * NATRF2022e2020 / Arizona Flagstaff (ft)
+     * Extent: USA - Arizona - Flagstaff
+     * See code 21913 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_FLAGSTAFF_FT = 'urn:ogc:def:crs:EPSG::21914';
+
+    /**
+     * NATRF2022e2020 / Arizona Fredonia
+     * Extent: USA - Arizona - Fredonia
+     * See code 21812 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_FREDONIA = 'urn:ogc:def:crs:EPSG::21811';
+
+    /**
+     * NATRF2022e2020 / Arizona Fredonia (ft)
+     * Extent: USA - Arizona - Fredonia
+     * See code 21811 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_FREDONIA_FT = 'urn:ogc:def:crs:EPSG::21812';
+
+    /**
      * NATRF2022e2020 / Arizona (ft)
      * Extent: USA - Arizona
      * See code 21773 for equivalent CRS in meters.
      */
     public const EPSG_NATRF2022E2020_ARIZONA_FT = 'urn:ogc:def:crs:EPSG::21774';
+
+    /**
+     * NATRF2022e2020 / Arizona Ganado
+     * Extent: USA - Arizona - Ganado
+     * See code 21824 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_GANADO = 'urn:ogc:def:crs:EPSG::21823';
+
+    /**
+     * NATRF2022e2020 / Arizona Ganado (ft)
+     * Extent: USA - Arizona - Ganado
+     * See code 21823 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_GANADO_FT = 'urn:ogc:def:crs:EPSG::21824';
+
+    /**
+     * NATRF2022e2020 / Arizona Globe
+     * Extent: USA - Arizona - Globe
+     * See code 21816 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_GLOBE = 'urn:ogc:def:crs:EPSG::21815';
+
+    /**
+     * NATRF2022e2020 / Arizona Globe (ft)
+     * Extent: USA - Arizona - Globe
+     * See code 21815 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_GLOBE_FT = 'urn:ogc:def:crs:EPSG::21816';
+
+    /**
+     * NATRF2022e2020 / Arizona Grand Canyon
+     * Extent: USA - Arizona - Grand Canyon
+     * See code 21814 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON = 'urn:ogc:def:crs:EPSG::21813';
+
+    /**
+     * NATRF2022e2020 / Arizona Grand Canyon Diamond Creek-Hoover Dam
+     * Extent: USA - Arizona - Grand Canyon between Diamond Creek and the Hoover Dam
+     * See code 21922 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_DIAMOND_CREEK_HOOVER_DAM = 'urn:ogc:def:crs:EPSG::21921';
+
+    /**
+     * NATRF2022e2020 / Arizona Grand Canyon Diamond Creek-Hoover Dam (ft)
+     * Extent: USA - Arizona - Grand Canyon between Diamond Creek and the Hoover Dam
+     * See code 21921 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_DIAMOND_CREEK_HOOVER_DAM_FT = 'urn:ogc:def:crs:EPSG::21922';
+
+    /**
+     * NATRF2022e2020 / Arizona Grand Canyon (ft)
+     * Extent: USA - Arizona - Grand Canyon
+     * See code 21813 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_FT = 'urn:ogc:def:crs:EPSG::21814';
+
+    /**
+     * NATRF2022e2020 / Arizona Grand Canyon Kanab Canyon-Diamond Creek
+     * Extent: USA - Arizona - Grand Canyon between Kanab Canyon and Diamond Creek
+     * See code 21920 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_KANAB_CANYON_DIAMOND_CREEK = 'urn:ogc:def:crs:EPSG::21919';
+
+    /**
+     * NATRF2022e2020 / Arizona Grand Canyon Kanab Canyon-Diamond Creek (ft)
+     * Extent: USA - Arizona - Grand Canyon between Kanab Canyon and Diamond Creek
+     * See code 21919 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_KANAB_CANYON_DIAMOND_CREEK_FT = 'urn:ogc:def:crs:EPSG::21920';
+
+    /**
+     * NATRF2022e2020 / Arizona Grand Canyon Little Colorado River-Kanab Canyon
+     * Extent: USA - Arizona - Grand Canyon between the Little Colorado River and Kanab Canyon
+     * See code 21918 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_LITTLE_COLORADO_RIVER_KANAB_CANYON = 'urn:ogc:def:crs:EPSG::21917';
+
+    /**
+     * NATRF2022e2020 / Arizona Grand Canyon Little Colorado River-Kanab Canyon (ft)
+     * Extent: USA - Arizona - Grand Canyon between the Little Colorado River and Kanab Canyon
+     * See code 21917 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_LITTLE_COLORADO_RIVER_KANAB_CANYON_FT = 'urn:ogc:def:crs:EPSG::21918';
+
+    /**
+     * NATRF2022e2020 / Arizona Grand Canyon Page-Little Colorado River
+     * Extent: USA - Arizona - Grand Canyon between Page and the Little Colorado River
+     * See code 21916 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_PAGE_LITTLE_COLORADO_RIVER = 'urn:ogc:def:crs:EPSG::21915';
+
+    /**
+     * NATRF2022e2020 / Arizona Grand Canyon Page-Little Colorado River (ft)
+     * Extent: USA - Arizona - Grand Canyon between Page and the Little Colorado River
+     * See code 21915 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_PAGE_LITTLE_COLORADO_RIVER_FT = 'urn:ogc:def:crs:EPSG::21916';
+
+    /**
+     * NATRF2022e2020 / Arizona Highway 191 North
+     * Extent: USA - Arizona - Highway 191 North
+     * See code 21776 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_191_NORTH = 'urn:ogc:def:crs:EPSG::21775';
+
+    /**
+     * NATRF2022e2020 / Arizona Highway 191 North (ft)
+     * Extent: USA - Arizona - Highway 191 North
+     * See code 21775 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_191_NORTH_FT = 'urn:ogc:def:crs:EPSG::21776';
+
+    /**
+     * NATRF2022e2020 / Arizona Highway 191 South
+     * Extent: USA - Arizona - Highway 191 South
+     * See code 21778 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_191_SOUTH = 'urn:ogc:def:crs:EPSG::21777';
+
+    /**
+     * NATRF2022e2020 / Arizona Highway 191 South (ft)
+     * Extent: USA - Arizona - Highway 191 South
+     * See code 21777 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_191_SOUTH_FT = 'urn:ogc:def:crs:EPSG::21778';
+
+    /**
+     * NATRF2022e2020 / Arizona Highway 266 Fort Grant
+     * Extent: USA - Arizona - Highway 266 Fort Grant
+     * See code 21890 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_266_FORT_GRANT = 'urn:ogc:def:crs:EPSG::21889';
+
+    /**
+     * NATRF2022e2020 / Arizona Highway 266 Fort Grant (ft)
+     * Extent: USA - Arizona - Highway 266 Fort Grant
+     * See code 21889 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_266_FORT_GRANT_FT = 'urn:ogc:def:crs:EPSG::21890';
+
+    /**
+     * NATRF2022e2020 / Arizona Highway 366 Mt Graham Lower
+     * Extent: USA - Arizona - Highway 366 Mt Graham Lower
+     * See code 21902 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_366_MT_GRAHAM_LOWER = 'urn:ogc:def:crs:EPSG::21901';
+
+    /**
+     * NATRF2022e2020 / Arizona Highway 366 Mt Graham Lower (ft)
+     * Extent: USA - Arizona - Highway 366 Mt Graham Lower
+     * See code 21901 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_366_MT_GRAHAM_LOWER_FT = 'urn:ogc:def:crs:EPSG::21902';
+
+    /**
+     * NATRF2022e2020 / Arizona Highway 366 Mt Graham Upper
+     * Extent: USA - Arizona - Highway 366 Mt Graham Upper
+     * See code 21904 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_366_MT_GRAHAM_UPPER = 'urn:ogc:def:crs:EPSG::21903';
+
+    /**
+     * NATRF2022e2020 / Arizona Highway 366 Mt Graham Upper (ft)
+     * Extent: USA - Arizona - Highway 366 Mt Graham Upper
+     * See code 21903 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_366_MT_GRAHAM_UPPER_FT = 'urn:ogc:def:crs:EPSG::21904';
+
+    /**
+     * NATRF2022e2020 / Arizona Highway 386 Kitt Peak
+     * Extent: USA - Arizona - Highway 386 Kitt Peak
+     * See code 21906 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_386_KITT_PEAK = 'urn:ogc:def:crs:EPSG::21905';
+
+    /**
+     * NATRF2022e2020 / Arizona Highway 386 Kitt Peak (ft)
+     * Extent: USA - Arizona - Highway 386 Kitt Peak
+     * See code 21905 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_386_KITT_PEAK_FT = 'urn:ogc:def:crs:EPSG::21906';
+
+    /**
+     * NATRF2022e2020 / Arizona Highway 87 Sunflower
+     * Extent: USA - Arizona - Highway 87 Sunflower
+     * See code 21908 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_87_SUNFLOWER = 'urn:ogc:def:crs:EPSG::21907';
+
+    /**
+     * NATRF2022e2020 / Arizona Highway 87 Sunflower (ft)
+     * Extent: USA - Arizona - Highway 87 Sunflower
+     * See code 21907 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_87_SUNFLOWER_FT = 'urn:ogc:def:crs:EPSG::21908';
+
+    /**
+     * NATRF2022e2020 / Arizona Holbrook
+     * Extent: USA - Arizona - Holbrook
+     * See code 21826 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_HOLBROOK = 'urn:ogc:def:crs:EPSG::21825';
+
+    /**
+     * NATRF2022e2020 / Arizona Holbrook (ft)
+     * Extent: USA - Arizona - Holbrook
+     * See code 21825 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_HOLBROOK_FT = 'urn:ogc:def:crs:EPSG::21826';
+
+    /**
+     * NATRF2022e2020 / Arizona Hopi
+     * Extent: USA - Arizona - Hopi
+     * See code 21828 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_HOPI = 'urn:ogc:def:crs:EPSG::21827';
+
+    /**
+     * NATRF2022e2020 / Arizona Hopi (ft)
+     * Extent: USA - Arizona - Hopi
+     * See code 21827 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_HOPI_FT = 'urn:ogc:def:crs:EPSG::21828';
+
+    /**
+     * NATRF2022e2020 / Arizona House Rock
+     * Extent: USA - Arizona - House Rock
+     * See code 21830 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_HOUSE_ROCK = 'urn:ogc:def:crs:EPSG::21829';
+
+    /**
+     * NATRF2022e2020 / Arizona House Rock (ft)
+     * Extent: USA - Arizona - House Rock
+     * See code 21829 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_HOUSE_ROCK_FT = 'urn:ogc:def:crs:EPSG::21830';
+
+    /**
+     * NATRF2022e2020 / Arizona Interstate 40 Willow Creek
+     * Extent: USA - Arizona - Interstate 40 Willow Creek
+     * See code 21934 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_INTERSTATE_40_WILLOW_CREEK = 'urn:ogc:def:crs:EPSG::21933';
+
+    /**
+     * NATRF2022e2020 / Arizona Interstate 40 Willow Creek (ft)
+     * Extent: USA - Arizona - Interstate 40 Willow Creek
+     * See code 21933 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_INTERSTATE_40_WILLOW_CREEK_FT = 'urn:ogc:def:crs:EPSG::21934';
+
+    /**
+     * NATRF2022e2020 / Arizona Kayenta
+     * Extent: USA - Arizona - Kayenta
+     * See code 21840 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_KAYENTA = 'urn:ogc:def:crs:EPSG::21839';
+
+    /**
+     * NATRF2022e2020 / Arizona Kayenta (ft)
+     * Extent: USA - Arizona - Kayenta
+     * See code 21839 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_KAYENTA_FT = 'urn:ogc:def:crs:EPSG::21840';
+
+    /**
+     * NATRF2022e2020 / Arizona Kearny
+     * Extent: USA - Arizona - Kearny
+     * See code 21836 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_KEARNY = 'urn:ogc:def:crs:EPSG::21835';
+
+    /**
+     * NATRF2022e2020 / Arizona Kearny (ft)
+     * Extent: USA - Arizona - Kearny
+     * See code 21835 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_KEARNY_FT = 'urn:ogc:def:crs:EPSG::21836';
+
+    /**
+     * NATRF2022e2020 / Arizona Kingman
+     * Extent: USA - Arizona - Kingman
+     * See code 21838 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_KINGMAN = 'urn:ogc:def:crs:EPSG::21837';
+
+    /**
+     * NATRF2022e2020 / Arizona Kingman (ft)
+     * Extent: USA - Arizona - Kingman
+     * See code 21837 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_KINGMAN_FT = 'urn:ogc:def:crs:EPSG::21838';
+
+    /**
+     * NATRF2022e2020 / Arizona Littlefield
+     * Extent: USA - Arizona - Littlefield
+     * See code 21842 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_LITTLEFIELD = 'urn:ogc:def:crs:EPSG::21841';
+
+    /**
+     * NATRF2022e2020 / Arizona Littlefield (ft)
+     * Extent: USA - Arizona - Littlefield
+     * See code 21841 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_LITTLEFIELD_FT = 'urn:ogc:def:crs:EPSG::21842';
+
+    /**
+     * NATRF2022e2020 / Arizona Mingus Mountain
+     * Extent: USA - Arizona - Mingus Mountain
+     * See code 21926 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_MINGUS_MOUNTAIN = 'urn:ogc:def:crs:EPSG::21925';
+
+    /**
+     * NATRF2022e2020 / Arizona Mingus Mountain (ft)
+     * Extent: USA - Arizona - Mingus Mountain
+     * See code 21925 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_MINGUS_MOUNTAIN_FT = 'urn:ogc:def:crs:EPSG::21926';
+
+    /**
+     * NATRF2022e2020 / Arizona Mount Lemmon
+     * Extent: USA - Arizona - Mount Lemmon
+     * See code 21924 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_MOUNT_LEMMON = 'urn:ogc:def:crs:EPSG::21923';
+
+    /**
+     * NATRF2022e2020 / Arizona Mount Lemmon (ft)
+     * Extent: USA - Arizona - Mount Lemmon
+     * See code 21923 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_MOUNT_LEMMON_FT = 'urn:ogc:def:crs:EPSG::21924';
+
+    /**
+     * NATRF2022e2020 / Arizona Nogales
+     * Extent: USA - Arizona - Nogales
+     * See code 21844 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_NOGALES = 'urn:ogc:def:crs:EPSG::21843';
+
+    /**
+     * NATRF2022e2020 / Arizona Nogales (ft)
+     * Extent: USA - Arizona - Nogales
+     * See code 21843 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_NOGALES_FT = 'urn:ogc:def:crs:EPSG::21844';
+
+    /**
+     * NATRF2022e2020 / Arizona North Rim Kaibab
+     * Extent: USA - Arizona - North Rim Kaibab
+     * See code 21846 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_NORTH_RIM_KAIBAB = 'urn:ogc:def:crs:EPSG::21845';
+
+    /**
+     * NATRF2022e2020 / Arizona North Rim Kaibab (ft)
+     * Extent: USA - Arizona - North Rim Kaibab
+     * See code 21845 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_NORTH_RIM_KAIBAB_FT = 'urn:ogc:def:crs:EPSG::21846';
+
+    /**
+     * NATRF2022e2020 / Arizona Oak Creek Canyon
+     * Extent: USA - Arizona - Oak Creek Canyon
+     * See code 21928 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_OAK_CREEK_CANYON = 'urn:ogc:def:crs:EPSG::21927';
+
+    /**
+     * NATRF2022e2020 / Arizona Oak Creek Canyon (ft)
+     * Extent: USA - Arizona - Oak Creek Canyon
+     * See code 21927 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_OAK_CREEK_CANYON_FT = 'urn:ogc:def:crs:EPSG::21928';
+
+    /**
+     * NATRF2022e2020 / Arizona Oracle
+     * Extent: USA - Arizona - Oracle
+     * See code 21848 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_ORACLE = 'urn:ogc:def:crs:EPSG::21847';
+
+    /**
+     * NATRF2022e2020 / Arizona Oracle (ft)
+     * Extent: USA - Arizona - Oracle
+     * See code 21847 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_ORACLE_FT = 'urn:ogc:def:crs:EPSG::21848';
+
+    /**
+     * NATRF2022e2020 / Arizona Page
+     * Extent: USA - Arizona - Page
+     * See code 21850 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_PAGE = 'urn:ogc:def:crs:EPSG::21849';
+
+    /**
+     * NATRF2022e2020 / Arizona Page (ft)
+     * Extent: USA - Arizona - Page
+     * See code 21849 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_PAGE_FT = 'urn:ogc:def:crs:EPSG::21850';
+
+    /**
+     * NATRF2022e2020 / Arizona Payson
+     * Extent: USA - Arizona - Payson
+     * See code 21862 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_PAYSON = 'urn:ogc:def:crs:EPSG::21861';
+
+    /**
+     * NATRF2022e2020 / Arizona Payson (ft)
+     * Extent: USA - Arizona - Payson
+     * See code 21861 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_PAYSON_FT = 'urn:ogc:def:crs:EPSG::21862';
+
+    /**
+     * NATRF2022e2020 / Arizona Peach Springs
+     * Extent: USA - Arizona - Peach Springs
+     * See code 21856 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_PEACH_SPRINGS = 'urn:ogc:def:crs:EPSG::21855';
+
+    /**
+     * NATRF2022e2020 / Arizona Peach Springs (ft)
+     * Extent: USA - Arizona - Peach Springs
+     * See code 21855 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_PEACH_SPRINGS_FT = 'urn:ogc:def:crs:EPSG::21856';
+
+    /**
+     * NATRF2022e2020 / Arizona Phoenix-Quartzsite
+     * Extent: USA - Arizona - Phoenix-Quartzsite
+     * See code 21858 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_PHOENIX_QUARTZSITE = 'urn:ogc:def:crs:EPSG::21857';
+
+    /**
+     * NATRF2022e2020 / Arizona Phoenix-Quartzsite (ft)
+     * Extent: USA - Arizona - Phoenix-Quartzsite
+     * See code 21857 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_PHOENIX_QUARTZSITE_FT = 'urn:ogc:def:crs:EPSG::21858';
+
+    /**
+     * NATRF2022e2020 / Arizona Prescott
+     * Extent: USA - Arizona - Prescott
+     * See code 21860 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_PRESCOTT = 'urn:ogc:def:crs:EPSG::21859';
+
+    /**
+     * NATRF2022e2020 / Arizona Prescott (ft)
+     * Extent: USA - Arizona - Prescott
+     * See code 21859 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_PRESCOTT_FT = 'urn:ogc:def:crs:EPSG::21860';
+
+    /**
+     * NATRF2022e2020 / Arizona Safford
+     * Extent: USA - Arizona - Safford
+     * See code 21864 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_SAFFORD = 'urn:ogc:def:crs:EPSG::21863';
+
+    /**
+     * NATRF2022e2020 / Arizona Safford (ft)
+     * Extent: USA - Arizona - Safford
+     * See code 21863 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_SAFFORD_FT = 'urn:ogc:def:crs:EPSG::21864';
+
+    /**
+     * NATRF2022e2020 / Arizona Saint Johns
+     * Extent: USA - Arizona - Saint Johns
+     * See code 21870 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_SAINT_JOHNS = 'urn:ogc:def:crs:EPSG::21869';
+
+    /**
+     * NATRF2022e2020 / Arizona Saint Johns (ft)
+     * Extent: USA - Arizona - Saint Johns
+     * See code 21869 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_SAINT_JOHNS_FT = 'urn:ogc:def:crs:EPSG::21870';
+
+    /**
+     * NATRF2022e2020 / Arizona Santa Rosa
+     * Extent: USA - Arizona - Santa Rosa
+     * See code 21866 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_SANTA_ROSA = 'urn:ogc:def:crs:EPSG::21865';
+
+    /**
+     * NATRF2022e2020 / Arizona Santa Rosa (ft)
+     * Extent: USA - Arizona - Santa Rosa
+     * See code 21865 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_SANTA_ROSA_FT = 'urn:ogc:def:crs:EPSG::21866';
+
+    /**
+     * NATRF2022e2020 / Arizona Snowbowl
+     * Extent: USA - Arizona - Snowbowl
+     * See code 21932 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_SNOWBOWL = 'urn:ogc:def:crs:EPSG::21931';
+
+    /**
+     * NATRF2022e2020 / Arizona Snowbowl (ft)
+     * Extent: USA - Arizona - Snowbowl
+     * See code 21931 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_SNOWBOWL_FT = 'urn:ogc:def:crs:EPSG::21932';
+
+    /**
+     * NATRF2022e2020 / Arizona Sonoita
+     * Extent: USA - Arizona - Sonoita
+     * See code 21868 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_SONOITA = 'urn:ogc:def:crs:EPSG::21867';
+
+    /**
+     * NATRF2022e2020 / Arizona Sonoita (ft)
+     * Extent: USA - Arizona - Sonoita
+     * See code 21867 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_SONOITA_FT = 'urn:ogc:def:crs:EPSG::21868';
+
+    /**
+     * NATRF2022e2020 / Arizona Tuba City
+     * Extent: USA - Arizona - Tuba City
+     * See code 21874 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_TUBA_CITY = 'urn:ogc:def:crs:EPSG::21873';
+
+    /**
+     * NATRF2022e2020 / Arizona Tuba City (ft)
+     * Extent: USA - Arizona - Tuba City
+     * See code 21873 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_TUBA_CITY_FT = 'urn:ogc:def:crs:EPSG::21874';
+
+    /**
+     * NATRF2022e2020 / Arizona Tucson
+     * Extent: USA - Arizona - Tucson
+     * See code 21872 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_TUCSON = 'urn:ogc:def:crs:EPSG::21871';
+
+    /**
+     * NATRF2022e2020 / Arizona Tucson (ft)
+     * Extent: USA - Arizona - Tucson
+     * See code 21871 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_TUCSON_FT = 'urn:ogc:def:crs:EPSG::21872';
+
+    /**
+     * NATRF2022e2020 / Arizona Verde Valley Rim
+     * Extent: USA - Arizona - Verde Valley Rim
+     * See code 21876 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_VERDE_VALLEY_RIM = 'urn:ogc:def:crs:EPSG::21875';
+
+    /**
+     * NATRF2022e2020 / Arizona Verde Valley Rim (ft)
+     * Extent: USA - Arizona - Verde Valley Rim
+     * See code 21875 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_VERDE_VALLEY_RIM_FT = 'urn:ogc:def:crs:EPSG::21876';
+
+    /**
+     * NATRF2022e2020 / Arizona Whiteriver
+     * Extent: USA - Arizona - Whiteriver
+     * See code 21936 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_WHITERIVER = 'urn:ogc:def:crs:EPSG::21935';
+
+    /**
+     * NATRF2022e2020 / Arizona Whiteriver (ft)
+     * Extent: USA - Arizona - Whiteriver
+     * See code 21935 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_WHITERIVER_FT = 'urn:ogc:def:crs:EPSG::21936';
+
+    /**
+     * NATRF2022e2020 / Arizona Yarnell
+     * Extent: USA - Arizona - Yarnell
+     * See code 21884 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_YARNELL = 'urn:ogc:def:crs:EPSG::21883';
+
+    /**
+     * NATRF2022e2020 / Arizona Yarnell (ft)
+     * Extent: USA - Arizona - Yarnell
+     * See code 21883 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_YARNELL_FT = 'urn:ogc:def:crs:EPSG::21884';
+
+    /**
+     * NATRF2022e2020 / Arizona Yucca
+     * Extent: USA - Arizona - Yucca
+     * See code 21886 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_YUCCA = 'urn:ogc:def:crs:EPSG::21885';
+
+    /**
+     * NATRF2022e2020 / Arizona Yucca (ft)
+     * Extent: USA - Arizona - Yucca
+     * See code 21885 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_YUCCA_FT = 'urn:ogc:def:crs:EPSG::21886';
+
+    /**
+     * NATRF2022e2020 / Arizona Yuma-Gila Bend
+     * Extent: USA - Arizona - Yuma-Gila Bend
+     * See code 21888 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_YUMA_GILA_BEND = 'urn:ogc:def:crs:EPSG::21887';
+
+    /**
+     * NATRF2022e2020 / Arizona Yuma-Gila Bend (ft)
+     * Extent: USA - Arizona - Yuma-Gila Bend
+     * See code 21887 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_ARIZONA_YUMA_GILA_BEND_FT = 'urn:ogc:def:crs:EPSG::21888';
 
     /**
      * NATRF2022e2020 / Arkansas
@@ -3686,7 +3132,7 @@ trait ProjectedConstantsChunk3
 
     /**
      * NATRF2022e2020 / Gulf East Central (ft)
-     * Extent: USA - Gulf outer continental shelf (GoM OCS) deep water between approxinately 90°W and 84°W -
+     * Extent: USA - Gulf outer continental shelf (GoM OCS) deep water between approximately 90°W and 84°W -
      * protraction areas Mobile, Viosca Knoll, Mississippi Canyon, Atwater Valley, Lund, Lund South, Pensacola, Destin
      * Dome, De Soto Canyon, Lloyd Ridge, Henderson, Florida Plain, Campeche Escarpment, Apalachicola, Florida Middle
      * Ground, The Elbow, Vernon Basin, Howell Hook, Rankin
@@ -3762,7 +3208,7 @@ trait ProjectedConstantsChunk3
 
     /**
      * NATRF2022e2020 / Gulf West Central (ft)
-     * Extent: USA - Gulf outer continental shelf (GoM OCS) deep water between approxinately 96°W and 90°W -
+     * Extent: USA - Gulf outer continental shelf (GoM OCS) deep water between approximately 96°W and 90°W -
      * protraction areas East Breaks, Alaminos Canyon, Garden Banks, Keathley Canyon, Sigsbee Escarpment, Ewing Bank,
      * Green Canyon, Walker Ridge, Amery Terrace
      * Emulates offshore area of NAD27 / BLM 15N (ftUS) (CRS code 32065) between approximately 26°N and 28°N to
@@ -3775,7 +3221,7 @@ trait ProjectedConstantsChunk3
 
     /**
      * NATRF2022e2020 / Gulf West (ft)
-     * Extent: USA - Gulf outer continental shelf (GoM OCS) deep water west of approxinately 96°W - protraction areas
+     * Extent: USA - Gulf outer continental shelf (GoM OCS) deep water west of approximately 96°W - protraction areas
      * Corpus Christi, Port Isabel
      * Emulates offshore deep water area of NAD27 / BLM 14N (ftUS) (CRS code 32064) to better than 6 ft. Emulation
      * embeds change of ellipsoid and of unit (ftUS to ft). Notes: (i) NGS gives an equivalent definition in meters
@@ -7718,6 +7164,20 @@ trait ProjectedConstantsChunk3
      * See code 22917 for equivalent CRS in meters.
      */
     public const EPSG_NATRF2022E2020_MONTANA_SWEET_GRASS_FT = 'urn:ogc:def:crs:EPSG::22918';
+
+    /**
+     * NATRF2022e2020 / Navajo Nation
+     * Extent: USA - portions of northeastern Arizona, northwestern New Mexico and southeastern Utah - Navajo Nation
+     * See code 21604 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_NAVAJO_NATION = 'urn:ogc:def:crs:EPSG::21603';
+
+    /**
+     * NATRF2022e2020 / Navajo Nation (ft)
+     * Extent: USA - portions of northeastern Arizona, northwestern New Mexico and southeastern Utah - Navajo Nation
+     * See code 21603 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_NAVAJO_NATION_FT = 'urn:ogc:def:crs:EPSG::21604';
 
     /**
      * NATRF2022e2020 / Nebraska
@@ -12047,11 +11507,1289 @@ trait ProjectedConstantsChunk3
     public const EPSG_NATRF2022E2020_UTAH = 'urn:ogc:def:crs:EPSG::23629';
 
     /**
+     * NATRF2022e2020 / Utah Brighton-Alta
+     * Extent: USA - Utah - Brighton-Alta
+     * See code 23698 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_BRIGHTON_ALTA = 'urn:ogc:def:crs:EPSG::23697';
+
+    /**
+     * NATRF2022e2020 / Utah Brighton-Alta (ft)
+     * Extent: USA - Utah - Brighton-Alta
+     * See code 23697 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_BRIGHTON_ALTA_FT = 'urn:ogc:def:crs:EPSG::23698';
+
+    /**
+     * NATRF2022e2020 / Utah Browns Park Road
+     * Extent: USA - Utah - Browns Park Road
+     * See code 23808 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_BROWNS_PARK_ROAD = 'urn:ogc:def:crs:EPSG::23807';
+
+    /**
+     * NATRF2022e2020 / Utah Browns Park Road (ft)
+     * Extent: USA - Utah - Browns Park Road
+     * See code 23807 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_BROWNS_PARK_ROAD_FT = 'urn:ogc:def:crs:EPSG::23808';
+
+    /**
+     * NATRF2022e2020 / Utah Diamond Mountain Plateau
+     * Extent: USA - Utah - Diamond Mountain Plateau
+     * See code 23828 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_DIAMOND_MOUNTAIN_PLATEAU = 'urn:ogc:def:crs:EPSG::23827';
+
+    /**
+     * NATRF2022e2020 / Utah Diamond Mountain Plateau (ft)
+     * Extent: USA - Utah - Diamond Mountain Plateau
+     * See code 23827 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_DIAMOND_MOUNTAIN_PLATEAU_FT = 'urn:ogc:def:crs:EPSG::23828';
+
+    /**
+     * NATRF2022e2020 / Utah Escalante Desert
+     * Extent: USA - Utah - counties of Beaver; Iron
+     * See code 23650 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_ESCALANTE_DESERT = 'urn:ogc:def:crs:EPSG::23649';
+
+    /**
+     * NATRF2022e2020 / Utah Escalante Desert (ft)
+     * Extent: USA - Utah - counties of Beaver; Iron
+     * See code 23649 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_ESCALANTE_DESERT_FT = 'urn:ogc:def:crs:EPSG::23650';
+
+    /**
+     * NATRF2022e2020 / Utah Escalante-San Juan North
+     * Extent: USA - Utah - counties of Garfield, Piute; Wayne. San Juan county north of the line between Townships 37
+     * and 38 South, Salt Lake Meridian (approximately 37°32'N)
+     * See code 23652 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_ESCALANTE_SAN_JUAN_NORTH = 'urn:ogc:def:crs:EPSG::23651';
+
+    /**
+     * NATRF2022e2020 / Utah Escalante-San Juan North (ft)
+     * Extent: USA - Utah - counties of Garfield, Piute; Wayne. San Juan county north of the line between Townships 37
+     * and 38 South, Salt Lake Meridian (approximately 37°32'N)
+     * See code 23651 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_ESCALANTE_SAN_JUAN_NORTH_FT = 'urn:ogc:def:crs:EPSG::23652';
+
+    /**
+     * NATRF2022e2020 / Utah Escalante-San Juan South
+     * Extent: USA - Utah - Kane county. San Juan county south of the line between Townships 37 and 38 South, Salt Lake
+     * Meridian (approximately 37°32'N)
+     * See code 23656 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_ESCALANTE_SAN_JUAN_SOUTH = 'urn:ogc:def:crs:EPSG::23655';
+
+    /**
+     * NATRF2022e2020 / Utah Escalante-San Juan South (ft)
+     * Extent: USA - Utah - Kane county. San Juan county south of the line between Townships 37 and 38 South, Salt Lake
+     * Meridian (approximately 37°32'N)
+     * See code 23655 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_ESCALANTE_SAN_JUAN_SOUTH_FT = 'urn:ogc:def:crs:EPSG::23656';
+
+    /**
+     * NATRF2022e2020 / Utah Flaming Gorge
+     * Extent: USA - Utah - Flaming Gorge
+     * See code 23806 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_FLAMING_GORGE = 'urn:ogc:def:crs:EPSG::23805';
+
+    /**
+     * NATRF2022e2020 / Utah Flaming Gorge (ft)
+     * Extent: USA - Utah - Flaming Gorge
+     * See code 23805 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_FLAMING_GORGE_FT = 'urn:ogc:def:crs:EPSG::23806';
+
+    /**
      * NATRF2022e2020 / Utah (ft)
      * Extent: USA - Utah
      * See code 23629 for equivalent CRS in meters.
      */
     public const EPSG_NATRF2022E2020_UTAH_FT = 'urn:ogc:def:crs:EPSG::23630';
+
+    /**
+     * NATRF2022e2020 / Utah Glen Canyon National Recreation Area
+     * Extent: USA - Utah - Glen Canyon National Recreation Area
+     * See code 24084 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_GLEN_CANYON_NATIONAL_RECREATION_AREA = 'urn:ogc:def:crs:EPSG::24083';
+
+    /**
+     * NATRF2022e2020 / Utah Glen Canyon National Recreation Area (ft)
+     * Extent: USA - Utah - Glen Canyon National Recreation Area
+     * See code 24083 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_GLEN_CANYON_NATIONAL_RECREATION_AREA_FT = 'urn:ogc:def:crs:EPSG::24084';
+
+    /**
+     * NATRF2022e2020 / Utah Great Salt Lake Desert
+     * Extent: USA - Utah - Box Elder county west of approximately 112°35'W; Tooele county south and west of
+     * approximately 40°27'N, 112°36'W
+     * See code 23636 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_GREAT_SALT_LAKE_DESERT = 'urn:ogc:def:crs:EPSG::23635';
+
+    /**
+     * NATRF2022e2020 / Utah Great Salt Lake Desert (ft)
+     * Extent: USA - Utah - Box Elder county west of approximately 112°35'W; Tooele county south and west of
+     * approximately 40°27'N, 112°36'W
+     * See code 23635 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_GREAT_SALT_LAKE_DESERT_FT = 'urn:ogc:def:crs:EPSG::23636';
+
+    /**
+     * NATRF2022e2020 / Utah Great Salt Lake Ecosystem
+     * Extent: USA - Utah - Great Salt Lake area
+     * See code 24030 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_GREAT_SALT_LAKE_ECOSYSTEM = 'urn:ogc:def:crs:EPSG::24029';
+
+    /**
+     * NATRF2022e2020 / Utah Great Salt Lake Ecosystem (ft)
+     * Extent: USA - Utah - Great Salt Lake area
+     * See code 24029 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_GREAT_SALT_LAKE_ECOSYSTEM_FT = 'urn:ogc:def:crs:EPSG::24030';
+
+    /**
+     * NATRF2022e2020 / Utah Grouse Creek North
+     * Extent: USA - Utah - Grouse Creek North
+     * See code 23658 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_GROUSE_CREEK_NORTH = 'urn:ogc:def:crs:EPSG::23657';
+
+    /**
+     * NATRF2022e2020 / Utah Grouse Creek North (ft)
+     * Extent: USA - Utah - Grouse Creek North
+     * See code 23657 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_GROUSE_CREEK_NORTH_FT = 'urn:ogc:def:crs:EPSG::23658';
+
+    /**
+     * NATRF2022e2020 / Utah Grouse Creek South
+     * Extent: USA - Utah - Grouse Creek South
+     * See code 23660 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_GROUSE_CREEK_SOUTH = 'urn:ogc:def:crs:EPSG::23659';
+
+    /**
+     * NATRF2022e2020 / Utah Grouse Creek South (ft)
+     * Extent: USA - Utah - Grouse Creek South
+     * See code 23659 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_GROUSE_CREEK_SOUTH_FT = 'urn:ogc:def:crs:EPSG::23660';
+
+    /**
+     * NATRF2022e2020 / Utah Interstate 70 Cove Fort-Clear Creek Road
+     * Extent: USA - Utah - Interstate 70 Cove Fort-Clear Creek Road
+     * See code 24034 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_COVE_FORT_CLEAR_CREEK_ROAD = 'urn:ogc:def:crs:EPSG::24033';
+
+    /**
+     * NATRF2022e2020 / Utah Interstate 70 Cove Fort-Clear Creek Road (ft)
+     * Extent: USA - Utah - Interstate 70 Cove Fort-Clear Creek Road
+     * See code 24033 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_COVE_FORT_CLEAR_CREEK_ROAD_FT = 'urn:ogc:def:crs:EPSG::24034';
+
+    /**
+     * NATRF2022e2020 / Utah Interstate 70 Floy-State Line
+     * Extent: USA - Utah - Interstate 70 Floy-State Line
+     * See code 24028 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_FLOY_STATE_LINE = 'urn:ogc:def:crs:EPSG::24027';
+
+    /**
+     * NATRF2022e2020 / Utah Interstate 70 Floy-State Line (ft)
+     * Extent: USA - Utah - Interstate 70 Floy-State Line
+     * See code 24027 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_FLOY_STATE_LINE_FT = 'urn:ogc:def:crs:EPSG::24028';
+
+    /**
+     * NATRF2022e2020 / Utah Interstate 70 Gooseberry Road-Summit
+     * Extent: USA - Utah - Interstate 70 Gooseberry Road-Summit
+     * See code 24024 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_GOOSEBERRY_ROAD_SUMMIT = 'urn:ogc:def:crs:EPSG::24023';
+
+    /**
+     * NATRF2022e2020 / Utah Interstate 70 Gooseberry Road-Summit (ft)
+     * Extent: USA - Utah - Interstate 70 Gooseberry Road-Summit
+     * See code 24023 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_GOOSEBERRY_ROAD_SUMMIT_FT = 'urn:ogc:def:crs:EPSG::24024';
+
+    /**
+     * NATRF2022e2020 / Utah Interstate 70 San Rafael Swell
+     * Extent: USA - Utah - Interstate 70 San Rafael Swell
+     * See code 24026 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_SAN_RAFAEL_SWELL = 'urn:ogc:def:crs:EPSG::24025';
+
+    /**
+     * NATRF2022e2020 / Utah Interstate 70 San Rafael Swell (ft)
+     * Extent: USA - Utah - Interstate 70 San Rafael Swell
+     * See code 24025 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_SAN_RAFAEL_SWELL_FT = 'urn:ogc:def:crs:EPSG::24026';
+
+    /**
+     * NATRF2022e2020 / Utah Interstate 70 Summit-Last Chance Road
+     * Extent: USA - Utah - Interstate 70 Summit-Last Chance Road
+     * See code 24044 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_SUMMIT_LAST_CHANCE_ROAD = 'urn:ogc:def:crs:EPSG::24043';
+
+    /**
+     * NATRF2022e2020 / Utah Interstate 70 Summit-Last Chance Road (ft)
+     * Extent: USA - Utah - Interstate 70 Summit-Last Chance Road
+     * See code 24043 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_SUMMIT_LAST_CHANCE_ROAD_FT = 'urn:ogc:def:crs:EPSG::24044';
+
+    /**
+     * NATRF2022e2020 / Utah Interstate 80 Park City-Silver Creek-US40
+     * Extent: USA - Utah - Interstate 80 Park City-Silver Creek-US40
+     * See code 23724 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_INTERSTATE_80_PARK_CITY_SILVER_CREEK_US40 = 'urn:ogc:def:crs:EPSG::23723';
+
+    /**
+     * NATRF2022e2020 / Utah Interstate 80 Park City-Silver Creek-US40 (ft)
+     * Extent: USA - Utah - Interstate 80 Park City-Silver Creek-US40
+     * See code 23723 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_INTERSTATE_80_PARK_CITY_SILVER_CREEK_US40_FT = 'urn:ogc:def:crs:EPSG::23724';
+
+    /**
+     * NATRF2022e2020 / Utah Interstate 80 Parleys Canyon Upper
+     * Extent: USA - Utah - Interstate 80 Parleys Canyon Upper
+     * See code 23696 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_INTERSTATE_80_PARLEYS_CANYON_UPPER = 'urn:ogc:def:crs:EPSG::23695';
+
+    /**
+     * NATRF2022e2020 / Utah Interstate 80 Parleys Canyon Upper (ft)
+     * Extent: USA - Utah - Interstate 80 Parleys Canyon Upper
+     * See code 23695 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_INTERSTATE_80_PARLEYS_CANYON_UPPER_FT = 'urn:ogc:def:crs:EPSG::23696';
+
+    /**
+     * NATRF2022e2020 / Utah Interstate 80 Wendover
+     * Extent: USA - Utah - Interstate 80 Wendover
+     * See code 23690 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_INTERSTATE_80_WENDOVER = 'urn:ogc:def:crs:EPSG::23689';
+
+    /**
+     * NATRF2022e2020 / Utah Interstate 80 Wendover (ft)
+     * Extent: USA - Utah - Interstate 80 Wendover
+     * See code 23689 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_INTERSTATE_80_WENDOVER_FT = 'urn:ogc:def:crs:EPSG::23690';
+
+    /**
+     * NATRF2022e2020 / Utah Interstate 84 Morgan-Croydon
+     * Extent: USA - Utah - Interstate 84 Morgan-Croydon
+     * See code 23688 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_INTERSTATE_84_MORGAN_CROYDON = 'urn:ogc:def:crs:EPSG::23687';
+
+    /**
+     * NATRF2022e2020 / Utah Interstate 84 Morgan-Croydon (ft)
+     * Extent: USA - Utah - Interstate 84 Morgan-Croydon
+     * See code 23687 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_INTERSTATE_84_MORGAN_CROYDON_FT = 'urn:ogc:def:crs:EPSG::23688';
+
+    /**
+     * NATRF2022e2020 / Utah Interstate 84 Rattlesnake Pass-Howell
+     * Extent: USA - Utah - Interstate 84 Rattlesnake Pass-Howell
+     * See code 23664 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_INTERSTATE_84_RATTLESNAKE_PASS_HOWELL = 'urn:ogc:def:crs:EPSG::23663';
+
+    /**
+     * NATRF2022e2020 / Utah Interstate 84 Rattlesnake Pass-Howell (ft)
+     * Extent: USA - Utah - Interstate 84 Rattlesnake Pass-Howell
+     * See code 23663 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_INTERSTATE_84_RATTLESNAKE_PASS_HOWELL_FT = 'urn:ogc:def:crs:EPSG::23664';
+
+    /**
+     * NATRF2022e2020 / Utah Junction Hills-Beaver Dam
+     * Extent: USA - Utah - Junction Hills-Beaver Dam
+     * See code 23678 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_JUNCTION_HILLS_BEAVER_DAM = 'urn:ogc:def:crs:EPSG::23677';
+
+    /**
+     * NATRF2022e2020 / Utah Junction Hills-Beaver Dam (ft)
+     * Extent: USA - Utah - Junction Hills-Beaver Dam
+     * See code 23677 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_JUNCTION_HILLS_BEAVER_DAM_FT = 'urn:ogc:def:crs:EPSG::23678';
+
+    /**
+     * NATRF2022e2020 / Utah Manti La Sal-Fishlake
+     * Extent: USA - Utah - counties of Sanpete; Sevier. Juab county east of a line from approximately 39°37'N,
+     * 112°05'W to approximately 39°47'N, 112°12'W; Millard county east of approximately 112°12'W
+     * See code 23646 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_MANTI_LA_SAL_FISHLAKE = 'urn:ogc:def:crs:EPSG::23645';
+
+    /**
+     * NATRF2022e2020 / Utah Manti La Sal-Fishlake (ft)
+     * Extent: USA - Utah - counties of Sanpete; Sevier. Juab county east of a line from approximately 39°37'N,
+     * 112°05'W to approximately 39°47'N, 112°12'W; Millard county east of approximately 112°12'W
+     * See code 23645 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_MANTI_LA_SAL_FISHLAKE_FT = 'urn:ogc:def:crs:EPSG::23646';
+
+    /**
+     * NATRF2022e2020 / Utah San Rafael Swell
+     * Extent: USA - Utah - counties of Carbon; Emery; Grand
+     * See code 23648 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SAN_RAFAEL_SWELL = 'urn:ogc:def:crs:EPSG::23647';
+
+    /**
+     * NATRF2022e2020 / Utah San Rafael Swell (ft)
+     * Extent: USA - Utah - counties of Carbon; Emery; Grand
+     * See code 23647 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SAN_RAFAEL_SWELL_FT = 'urn:ogc:def:crs:EPSG::23648';
+
+    /**
+     * NATRF2022e2020 / Utah Sevier Desert
+     * Extent: USA - Utah - Juab county west of a line from approximately 39°37'N, 112°05'W to approximately
+     * 39°47'N, 112°12'W; Millard county west of approximately 112°12'W
+     * See code 23644 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SEVIER_DESERT = 'urn:ogc:def:crs:EPSG::23643';
+
+    /**
+     * NATRF2022e2020 / Utah Sevier Desert (ft)
+     * Extent: USA - Utah - Juab county west of a line from approximately 39°37'N, 112°05'W to approximately
+     * 39°47'N, 112°12'W; Millard county west of approximately 112°12'W
+     * See code 23643 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SEVIER_DESERT_FT = 'urn:ogc:def:crs:EPSG::23644';
+
+    /**
+     * NATRF2022e2020 / Utah SR101 Left Hand Fork Road-Richards Hollow
+     * Extent: USA - Utah - SR101 Left Hand Fork Road-Richards Hollow
+     * See code 23674 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR101_LEFT_HAND_FORK_ROAD_RICHARDS_HOLLOW = 'urn:ogc:def:crs:EPSG::23673';
+
+    /**
+     * NATRF2022e2020 / Utah SR101 Left Hand Fork Road-Richards Hollow (ft)
+     * Extent: USA - Utah - SR101 Left Hand Fork Road-Richards Hollow
+     * See code 23673 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR101_LEFT_HAND_FORK_ROAD_RICHARDS_HOLLOW_FT = 'urn:ogc:def:crs:EPSG::23674';
+
+    /**
+     * NATRF2022e2020 / Utah SR10 Moore-Huntington
+     * Extent: USA - Utah - SR10 Moore-Huntington
+     * See code 24022 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR10_MOORE_HUNTINGTON = 'urn:ogc:def:crs:EPSG::24021';
+
+    /**
+     * NATRF2022e2020 / Utah SR10 Moore-Huntington (ft)
+     * Extent: USA - Utah - SR10 Moore-Huntington
+     * See code 24021 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR10_MOORE_HUNTINGTON_FT = 'urn:ogc:def:crs:EPSG::24022';
+
+    /**
+     * NATRF2022e2020 / Utah SR121 Whiterocks
+     * Extent: USA - Utah - SR121 Whiterocks
+     * See code 23876 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR121_WHITEROCKS = 'urn:ogc:def:crs:EPSG::23875';
+
+    /**
+     * NATRF2022e2020 / Utah SR121 Whiterocks (ft)
+     * Extent: USA - Utah - SR121 Whiterocks
+     * See code 23875 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR121_WHITEROCKS_FT = 'urn:ogc:def:crs:EPSG::23876';
+
+    /**
+     * NATRF2022e2020 / Utah SR12 Boulder-Roundup Flat Summit
+     * Extent: USA - Utah - SR12 Boulder-Roundup Flat Summit
+     * See code 24060 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR12_BOULDER_ROUNDUP_FLAT_SUMMIT = 'urn:ogc:def:crs:EPSG::24059';
+
+    /**
+     * NATRF2022e2020 / Utah SR12 Boulder-Roundup Flat Summit (ft)
+     * Extent: USA - Utah - SR12 Boulder-Roundup Flat Summit
+     * See code 24059 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR12_BOULDER_ROUNDUP_FLAT_SUMMIT_FT = 'urn:ogc:def:crs:EPSG::24060';
+
+    /**
+     * NATRF2022e2020 / Utah SR12 Carcass Creek-Grover
+     * Extent: USA - Utah - SR12 Carcass Creek-Grover
+     * See code 24058 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR12_CARCASS_CREEK_GROVER = 'urn:ogc:def:crs:EPSG::24057';
+
+    /**
+     * NATRF2022e2020 / Utah SR12 Carcass Creek-Grover (ft)
+     * Extent: USA - Utah - SR12 Carcass Creek-Grover
+     * See code 24057 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR12_CARCASS_CREEK_GROVER_FT = 'urn:ogc:def:crs:EPSG::24058';
+
+    /**
+     * NATRF2022e2020 / Utah SR12 Dry Creek-Henrieville Creek
+     * Extent: USA - Utah - SR12 Dry Creek-Henrieville Creek
+     * See code 24078 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR12_DRY_CREEK_HENRIEVILLE_CREEK = 'urn:ogc:def:crs:EPSG::24077';
+
+    /**
+     * NATRF2022e2020 / Utah SR12 Dry Creek-Henrieville Creek (ft)
+     * Extent: USA - Utah - SR12 Dry Creek-Henrieville Creek
+     * See code 24077 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR12_DRY_CREEK_HENRIEVILLE_CREEK_FT = 'urn:ogc:def:crs:EPSG::24078';
+
+    /**
+     * NATRF2022e2020 / Utah SR12 Paria Hollow-Lincoln Flat
+     * Extent: USA - Utah - SR12 Paria Hollow-Lincoln Flat
+     * See code 24082 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR12_PARIA_HOLLOW_LINCOLN_FLAT = 'urn:ogc:def:crs:EPSG::24081';
+
+    /**
+     * NATRF2022e2020 / Utah SR12 Paria Hollow-Lincoln Flat (ft)
+     * Extent: USA - Utah - SR12 Paria Hollow-Lincoln Flat
+     * See code 24081 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR12_PARIA_HOLLOW_LINCOLN_FLAT_FT = 'urn:ogc:def:crs:EPSG::24082';
+
+    /**
+     * NATRF2022e2020 / Utah SR12 Roundup Flat Summit-Happy Valley Road
+     * Extent: USA - Utah - SR12 Roundup Flat Summit-Happy Valley Road
+     * See code 24080 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR12_ROUNDUP_FLAT_SUMMIT_HAPPY_VALLEY_ROAD = 'urn:ogc:def:crs:EPSG::24079';
+
+    /**
+     * NATRF2022e2020 / Utah SR12 Roundup Flat Summit-Happy Valley Road (ft)
+     * Extent: USA - Utah - SR12 Roundup Flat Summit-Happy Valley Road
+     * See code 24079 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR12_ROUNDUP_FLAT_SUMMIT_HAPPY_VALLEY_ROAD_FT = 'urn:ogc:def:crs:EPSG::24080';
+
+    /**
+     * NATRF2022e2020 / Utah SR150 Lost Creek Lake-Bald Mountain Pass
+     * Extent: USA - Utah - SR150 Lost Creek Lake-Bald Mountain Pass
+     * See code 23728 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR150_LOST_CREEK_LAKE_BALD_MOUNTAIN_PASS = 'urn:ogc:def:crs:EPSG::23727';
+
+    /**
+     * NATRF2022e2020 / Utah SR150 Lost Creek Lake-Bald Mountain Pass (ft)
+     * Extent: USA - Utah - SR150 Lost Creek Lake-Bald Mountain Pass
+     * See code 23727 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR150_LOST_CREEK_LAKE_BALD_MOUNTAIN_PASS_FT = 'urn:ogc:def:crs:EPSG::23728';
+
+    /**
+     * NATRF2022e2020 / Utah SR150 Mirror Lake
+     * Extent: USA - Utah - SR150 Mirror Lake
+     * See code 23790 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR150_MIRROR_LAKE = 'urn:ogc:def:crs:EPSG::23789';
+
+    /**
+     * NATRF2022e2020 / Utah SR150 Mirror Lake (ft)
+     * Extent: USA - Utah - SR150 Mirror Lake
+     * See code 23789 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR150_MIRROR_LAKE_FT = 'urn:ogc:def:crs:EPSG::23790';
+
+    /**
+     * NATRF2022e2020 / Utah SR150 North Slope
+     * Extent: USA - Utah - SR150 North Slope
+     * See code 23764 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR150_NORTH_SLOPE = 'urn:ogc:def:crs:EPSG::23763';
+
+    /**
+     * NATRF2022e2020 / Utah SR150 North Slope (ft)
+     * Extent: USA - Utah - SR150 North Slope
+     * See code 23763 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR150_NORTH_SLOPE_FT = 'urn:ogc:def:crs:EPSG::23764';
+
+    /**
+     * NATRF2022e2020 / Utah SR150 Samak-Soapstone Basin Road
+     * Extent: USA - Utah - SR150 Samak-Soapstone Basin Road
+     * See code 23726 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR150_SAMAK_SOAPSTONE_BASIN_ROAD = 'urn:ogc:def:crs:EPSG::23725';
+
+    /**
+     * NATRF2022e2020 / Utah SR150 Samak-Soapstone Basin Road (ft)
+     * Extent: USA - Utah - SR150 Samak-Soapstone Basin Road
+     * See code 23725 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR150_SAMAK_SOAPSTONE_BASIN_ROAD_FT = 'urn:ogc:def:crs:EPSG::23726';
+
+    /**
+     * NATRF2022e2020 / Utah SR150 Spring Canyon-Lost Creek Lake
+     * Extent: USA - Utah - SR150 Spring Canyon-Lost Creek Lake
+     * See code 23762 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR150_SPRING_CANYON_LOST_CREEK_LAKE = 'urn:ogc:def:crs:EPSG::23761';
+
+    /**
+     * NATRF2022e2020 / Utah SR150 Spring Canyon-Lost Creek Lake (ft)
+     * Extent: USA - Utah - SR150 Spring Canyon-Lost Creek Lake
+     * See code 23761 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR150_SPRING_CANYON_LOST_CREEK_LAKE_FT = 'urn:ogc:def:crs:EPSG::23762';
+
+    /**
+     * NATRF2022e2020 / Utah SR162 US163-Bluff-Aneth
+     * Extent: USA - Utah - SR162 US163-Bluff-Aneth
+     * See code 24096 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR162_US163_BLUFF_ANETH = 'urn:ogc:def:crs:EPSG::24095';
+
+    /**
+     * NATRF2022e2020 / Utah SR162 US163-Bluff-Aneth (ft)
+     * Extent: USA - Utah - SR162 US163-Bluff-Aneth
+     * See code 24095 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR162_US163_BLUFF_ANETH_FT = 'urn:ogc:def:crs:EPSG::24096';
+
+    /**
+     * NATRF2022e2020 / Utah SR167 Trappers Loop North-South
+     * Extent: USA - Utah - SR167 Trappers Loop North-South
+     * See code 23686 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR167_TRAPPERS_LOOP_NORTH_SOUTH = 'urn:ogc:def:crs:EPSG::23685';
+
+    /**
+     * NATRF2022e2020 / Utah SR167 Trappers Loop North-South (ft)
+     * Extent: USA - Utah - SR167 Trappers Loop North-South
+     * See code 23685 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR167_TRAPPERS_LOOP_NORTH_SOUTH_FT = 'urn:ogc:def:crs:EPSG::23686';
+
+    /**
+     * NATRF2022e2020 / Utah SR18 Pine Valley
+     * Extent: USA - Utah - SR18 Pine Valley
+     * See code 24066 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR18_PINE_VALLEY = 'urn:ogc:def:crs:EPSG::24065';
+
+    /**
+     * NATRF2022e2020 / Utah SR18 Pine Valley (ft)
+     * Extent: USA - Utah - SR18 Pine Valley
+     * See code 24065 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR18_PINE_VALLEY_FT = 'urn:ogc:def:crs:EPSG::24066';
+
+    /**
+     * NATRF2022e2020 / Utah SR18 Santa Clara-Veyo
+     * Extent: USA - Utah - SR18 Santa Clara-Veyo
+     * See code 24068 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR18_SANTA_CLARA_VEYO = 'urn:ogc:def:crs:EPSG::24067';
+
+    /**
+     * NATRF2022e2020 / Utah SR18 Santa Clara-Veyo (ft)
+     * Extent: USA - Utah - SR18 Santa Clara-Veyo
+     * See code 24067 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR18_SANTA_CLARA_VEYO_FT = 'urn:ogc:def:crs:EPSG::24068';
+
+    /**
+     * NATRF2022e2020 / Utah SR24 Caineville
+     * Extent: USA - Utah - SR24 Caineville
+     * See code 24046 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR24_CAINEVILLE = 'urn:ogc:def:crs:EPSG::24045';
+
+    /**
+     * NATRF2022e2020 / Utah SR24 Caineville (ft)
+     * Extent: USA - Utah - SR24 Caineville
+     * See code 24045 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR24_CAINEVILLE_FT = 'urn:ogc:def:crs:EPSG::24046';
+
+    /**
+     * NATRF2022e2020 / Utah SR24 Fish Lake
+     * Extent: USA - Utah - SR24 Fish Lake
+     * See code 24042 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR24_FISH_LAKE = 'urn:ogc:def:crs:EPSG::24041';
+
+    /**
+     * NATRF2022e2020 / Utah SR24 Fish Lake (ft)
+     * Extent: USA - Utah - SR24 Fish Lake
+     * See code 24041 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR24_FISH_LAKE_FT = 'urn:ogc:def:crs:EPSG::24042';
+
+    /**
+     * NATRF2022e2020 / Utah SR24 Hanksville
+     * Extent: USA - Utah - SR24 Hanksville
+     * See code 24056 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR24_HANKSVILLE = 'urn:ogc:def:crs:EPSG::24055';
+
+    /**
+     * NATRF2022e2020 / Utah SR24 Hanksville (ft)
+     * Extent: USA - Utah - SR24 Hanksville
+     * See code 24055 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR24_HANKSVILLE_FT = 'urn:ogc:def:crs:EPSG::24056';
+
+    /**
+     * NATRF2022e2020 / Utah SR24 Loa-Bicknell
+     * Extent: USA - Utah - SR24 Loa-Bicknell
+     * See code 24052 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR24_LOA_BICKNELL = 'urn:ogc:def:crs:EPSG::24051';
+
+    /**
+     * NATRF2022e2020 / Utah SR24 Loa-Bicknell (ft)
+     * Extent: USA - Utah - SR24 Loa-Bicknell
+     * See code 24051 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR24_LOA_BICKNELL_FT = 'urn:ogc:def:crs:EPSG::24052';
+
+    /**
+     * NATRF2022e2020 / Utah SR24 Notom
+     * Extent: USA - Utah - SR24 Notom
+     * See code 24054 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR24_NOTOM = 'urn:ogc:def:crs:EPSG::24053';
+
+    /**
+     * NATRF2022e2020 / Utah SR24 Notom (ft)
+     * Extent: USA - Utah - SR24 Notom
+     * See code 24053 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR24_NOTOM_FT = 'urn:ogc:def:crs:EPSG::24054';
+
+    /**
+     * NATRF2022e2020 / Utah SR24 Plateau Valley
+     * Extent: USA - Utah - SR24 Plateau Valley
+     * See code 24036 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR24_PLATEAU_VALLEY = 'urn:ogc:def:crs:EPSG::24035';
+
+    /**
+     * NATRF2022e2020 / Utah SR24 Plateau Valley (ft)
+     * Extent: USA - Utah - SR24 Plateau Valley
+     * See code 24035 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR24_PLATEAU_VALLEY_FT = 'urn:ogc:def:crs:EPSG::24036';
+
+    /**
+     * NATRF2022e2020 / Utah SR59 Hurricane-Hildale
+     * Extent: USA - Utah - SR59 Hurricane-Hildale
+     * See code 24098 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR59_HURRICANE_HILDALE = 'urn:ogc:def:crs:EPSG::24097';
+
+    /**
+     * NATRF2022e2020 / Utah SR59 Hurricane-Hildale (ft)
+     * Extent: USA - Utah - SR59 Hurricane-Hildale
+     * See code 24097 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR59_HURRICANE_HILDALE_FT = 'urn:ogc:def:crs:EPSG::24098';
+
+    /**
+     * NATRF2022e2020 / Utah SR87 Mountain Home
+     * Extent: USA - Utah - SR87 Mountain Home
+     * See code 23874 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR87_MOUNTAIN_HOME = 'urn:ogc:def:crs:EPSG::23873';
+
+    /**
+     * NATRF2022e2020 / Utah SR87 Mountain Home (ft)
+     * Extent: USA - Utah - SR87 Mountain Home
+     * See code 23873 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR87_MOUNTAIN_HOME_FT = 'urn:ogc:def:crs:EPSG::23874';
+
+    /**
+     * NATRF2022e2020 / Utah SR9 Virgin-Zion
+     * Extent: USA - Utah - SR9 Virgin-Zion
+     * See code 24070 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR9_VIRGIN_ZION = 'urn:ogc:def:crs:EPSG::24069';
+
+    /**
+     * NATRF2022e2020 / Utah SR9 Virgin-Zion (ft)
+     * Extent: USA - Utah - SR9 Virgin-Zion
+     * See code 24069 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR9_VIRGIN_ZION_FT = 'urn:ogc:def:crs:EPSG::24070';
+
+    /**
+     * NATRF2022e2020 / Utah SR9 Zion-Mount Carmel
+     * Extent: USA - Utah - SR9 Zion-Mount Carmel
+     * See code 24072 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR9_ZION_MOUNT_CARMEL = 'urn:ogc:def:crs:EPSG::24071';
+
+    /**
+     * NATRF2022e2020 / Utah SR9 Zion-Mount Carmel (ft)
+     * Extent: USA - Utah - SR9 Zion-Mount Carmel
+     * See code 24071 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SR9_ZION_MOUNT_CARMEL_FT = 'urn:ogc:def:crs:EPSG::24072';
+
+    /**
+     * NATRF2022e2020 / Utah Summit-Upper Bear River
+     * Extent: USA - Utah - counties of Rich; Wasatch. Cache county east of approximately 111°42'W. Summit county west
+     * of approximately 111°05'W and south of approximately 40°48'N
+     * See code 23640 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SUMMIT_UPPER_BEAR_RIVER = 'urn:ogc:def:crs:EPSG::23639';
+
+    /**
+     * NATRF2022e2020 / Utah Summit-Upper Bear River (ft)
+     * Extent: USA - Utah - counties of Rich; Wasatch. Cache county east of approximately 111°42'W. Summit county west
+     * of approximately 111°05'W and south of approximately 40°48'N
+     * See code 23639 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_SUMMIT_UPPER_BEAR_RIVER_FT = 'urn:ogc:def:crs:EPSG::23640';
+
+    /**
+     * NATRF2022e2020 / Utah Tooele-Rush-Cedar-Mountain View Corridor
+     * Extent: USA - Utah - Tooele-Rush-Cedar-Mountain View Corridor
+     * See code 23694 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_TOOELE_RUSH_CEDAR_MOUNTAIN_VIEW_CORRIDOR = 'urn:ogc:def:crs:EPSG::23693';
+
+    /**
+     * NATRF2022e2020 / Utah Tooele-Rush-Cedar-Mountain View Corridor (ft)
+     * Extent: USA - Utah - Tooele-Rush-Cedar-Mountain View Corridor
+     * See code 23693 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_TOOELE_RUSH_CEDAR_MOUNTAIN_VIEW_CORRIDOR_FT = 'urn:ogc:def:crs:EPSG::23694';
+
+    /**
+     * NATRF2022e2020 / Utah Uinta
+     * Extent: USA - Utah - counties of Daggett; Duchesne; Uintah. Summit county east of approximately 111°05'W and
+     * north of approximately 40°48'N
+     * See code 23642 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_UINTA = 'urn:ogc:def:crs:EPSG::23641';
+
+    /**
+     * NATRF2022e2020 / Utah Uinta (ft)
+     * Extent: USA - Utah - counties of Daggett; Duchesne; Uintah. Summit county east of approximately 111°05'W and
+     * north of approximately 40°48'N
+     * See code 23641 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_UINTA_FT = 'urn:ogc:def:crs:EPSG::23642';
+
+    /**
+     * NATRF2022e2020 / Utah US163 Monument Pass
+     * Extent: USA - Utah - US163 Monument Pass
+     * See code 24094 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US163_MONUMENT_PASS = 'urn:ogc:def:crs:EPSG::24093';
+
+    /**
+     * NATRF2022e2020 / Utah US163 Monument Pass (ft)
+     * Extent: USA - Utah - US163 Monument Pass
+     * See code 24093 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US163_MONUMENT_PASS_FT = 'urn:ogc:def:crs:EPSG::24094';
+
+    /**
+     * NATRF2022e2020 / Utah US191 Blanding-SR95
+     * Extent: USA - Utah - US191 Blanding-SR95
+     * See code 24088 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US191_BLANDING_SR95 = 'urn:ogc:def:crs:EPSG::24087';
+
+    /**
+     * NATRF2022e2020 / Utah US191 Blanding-SR95 (ft)
+     * Extent: USA - Utah - US191 Blanding-SR95
+     * See code 24087 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US191_BLANDING_SR95_FT = 'urn:ogc:def:crs:EPSG::24088';
+
+    /**
+     * NATRF2022e2020 / Utah US191 Canyon Rim-Limestone Road
+     * Extent: USA - Utah - US191 Canyon Rim-Limestone Road
+     * See code 23818 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US191_CANYON_RIM_LIMESTONE_ROAD = 'urn:ogc:def:crs:EPSG::23817';
+
+    /**
+     * NATRF2022e2020 / Utah US191 Canyon Rim-Limestone Road (ft)
+     * Extent: USA - Utah - US191 Canyon Rim-Limestone Road
+     * See code 23817 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US191_CANYON_RIM_LIMESTONE_ROAD_FT = 'urn:ogc:def:crs:EPSG::23818';
+
+    /**
+     * NATRF2022e2020 / Utah US191 Emma Park-Bad Lands Cliffs
+     * Extent: USA - Utah - US191 Emma Park-Bad Lands Cliffs
+     * See code 24014 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US191_EMMA_PARK_BAD_LANDS_CLIFFS = 'urn:ogc:def:crs:EPSG::24013';
+
+    /**
+     * NATRF2022e2020 / Utah US191 Emma Park-Bad Lands Cliffs (ft)
+     * Extent: USA - Utah - US191 Emma Park-Bad Lands Cliffs
+     * See code 24013 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US191_EMMA_PARK_BAD_LANDS_CLIFFS_FT = 'urn:ogc:def:crs:EPSG::24014';
+
+    /**
+     * NATRF2022e2020 / Utah US191 Grass Hollow-Right Fork-Indian Hollow
+     * Extent: USA - Utah - US191 Grass Hollow-Right Fork-Indian Hollow
+     * See code 24004 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US191_GRASS_HOLLOW_RIGHT_FORK_INDIAN_HOLLOW = 'urn:ogc:def:crs:EPSG::24003';
+
+    /**
+     * NATRF2022e2020 / Utah US191 Grass Hollow-Right Fork-Indian Hollow (ft)
+     * Extent: USA - Utah - US191 Grass Hollow-Right Fork-Indian Hollow
+     * See code 24003 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US191_GRASS_HOLLOW_RIGHT_FORK_INDIAN_HOLLOW_FT = 'urn:ogc:def:crs:EPSG::24004';
+
+    /**
+     * NATRF2022e2020 / Utah US191 Limestone Road-US44
+     * Extent: USA - Utah - US191 Limestone Road-US44
+     * See code 23810 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US191_LIMESTONE_ROAD_US44 = 'urn:ogc:def:crs:EPSG::23809';
+
+    /**
+     * NATRF2022e2020 / Utah US191 Limestone Road-US44 (ft)
+     * Extent: USA - Utah - US191 Limestone Road-US44
+     * See code 23809 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US191_LIMESTONE_ROAD_US44_FT = 'urn:ogc:def:crs:EPSG::23810';
+
+    /**
+     * NATRF2022e2020 / Utah US191 Stein Draw-Canyon Rim
+     * Extent: USA - Utah - US191 Stein Draw-Canyon Rim
+     * See code 23926 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US191_STEIN_DRAW_CANYON_RIM = 'urn:ogc:def:crs:EPSG::23925';
+
+    /**
+     * NATRF2022e2020 / Utah US191 Stein Draw-Canyon Rim (ft)
+     * Extent: USA - Utah - US191 Stein Draw-Canyon Rim
+     * See code 23925 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US191_STEIN_DRAW_CANYON_RIM_FT = 'urn:ogc:def:crs:EPSG::23926';
+
+    /**
+     * NATRF2022e2020 / Utah US30 Old Laketown Canyon-Northfork-Sage Creek
+     * Extent: USA - Utah - US30 Old Laketown Canyon-Northfork-Sage Creek
+     * See code 23670 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US30_OLD_LAKETOWN_CANYON_NORTHFORK_SAGE_CREEK = 'urn:ogc:def:crs:EPSG::23669';
+
+    /**
+     * NATRF2022e2020 / Utah US30 Old Laketown Canyon-Northfork-Sage Creek (ft)
+     * Extent: USA - Utah - US30 Old Laketown Canyon-Northfork-Sage Creek
+     * See code 23669 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US30_OLD_LAKETOWN_CANYON_NORTHFORK_SAGE_CREEK_FT = 'urn:ogc:def:crs:EPSG::23670';
+
+    /**
+     * NATRF2022e2020 / Utah US30 Rossette
+     * Extent: USA - Utah - US30 Rossette
+     * See code 23662 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US30_ROSSETTE = 'urn:ogc:def:crs:EPSG::23661';
+
+    /**
+     * NATRF2022e2020 / Utah US30 Rossette (ft)
+     * Extent: USA - Utah - US30 Rossette
+     * See code 23661 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US30_ROSSETTE_FT = 'urn:ogc:def:crs:EPSG::23662';
+
+    /**
+     * NATRF2022e2020 / Utah US39 Beaver Creek-County Line
+     * Extent: USA - Utah - US39 Beaver Creek-County Line
+     * See code 23680 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US39_BEAVER_CREEK_COUNTY_LINE = 'urn:ogc:def:crs:EPSG::23679';
+
+    /**
+     * NATRF2022e2020 / Utah US39 Beaver Creek-County Line (ft)
+     * Extent: USA - Utah - US39 Beaver Creek-County Line
+     * See code 23679 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US39_BEAVER_CREEK_COUNTY_LINE_FT = 'urn:ogc:def:crs:EPSG::23680';
+
+    /**
+     * NATRF2022e2020 / Utah US39 Curtis Creek-Birch Creek Reservoir
+     * Extent: USA - Utah - US39 Curtis Creek-Birch Creek Reservoir
+     * See code 23682 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US39_CURTIS_CREEK_BIRCH_CREEK_RESERVOIR = 'urn:ogc:def:crs:EPSG::23681';
+
+    /**
+     * NATRF2022e2020 / Utah US39 Curtis Creek-Birch Creek Reservoir (ft)
+     * Extent: USA - Utah - US39 Curtis Creek-Birch Creek Reservoir
+     * See code 23681 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US39_CURTIS_CREEK_BIRCH_CREEK_RESERVOIR_FT = 'urn:ogc:def:crs:EPSG::23682';
+
+    /**
+     * NATRF2022e2020 / Utah US40 Strawberry Reservoir
+     * Extent: USA - Utah - US40 Strawberry Reservoir
+     * See code 23928 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US40_STRAWBERRY_RESERVOIR = 'urn:ogc:def:crs:EPSG::23927';
+
+    /**
+     * NATRF2022e2020 / Utah US40 Strawberry Reservoir (ft)
+     * Extent: USA - Utah - US40 Strawberry Reservoir
+     * See code 23927 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US40_STRAWBERRY_RESERVOIR_FT = 'urn:ogc:def:crs:EPSG::23928';
+
+    /**
+     * NATRF2022e2020 / Utah US40 Vernal-State Line
+     * Extent: USA - Utah - US40 Vernal-State Line
+     * See code 24006 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US40_VERNAL_STATE_LINE = 'urn:ogc:def:crs:EPSG::24005';
+
+    /**
+     * NATRF2022e2020 / Utah US40 Vernal-State Line (ft)
+     * Extent: USA - Utah - US40 Vernal-State Line
+     * See code 24005 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US40_VERNAL_STATE_LINE_FT = 'urn:ogc:def:crs:EPSG::24006';
+
+    /**
+     * NATRF2022e2020 / Utah US46 La Sal
+     * Extent: USA - Utah - US46 La Sal
+     * See code 24062 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US46_LA_SAL = 'urn:ogc:def:crs:EPSG::24061';
+
+    /**
+     * NATRF2022e2020 / Utah US46 La Sal (ft)
+     * Extent: USA - Utah - US46 La Sal
+     * See code 24061 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US46_LA_SAL_FT = 'urn:ogc:def:crs:EPSG::24062';
+
+    /**
+     * NATRF2022e2020 / Utah US46 Old La Sal
+     * Extent: USA - Utah - US46 Old La Sal
+     * See code 24064 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US46_OLD_LA_SAL = 'urn:ogc:def:crs:EPSG::24063';
+
+    /**
+     * NATRF2022e2020 / Utah US46 Old La Sal (ft)
+     * Extent: USA - Utah - US46 Old La Sal
+     * See code 24063 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US46_OLD_LA_SAL_FT = 'urn:ogc:def:crs:EPSG::24064';
+
+    /**
+     * NATRF2022e2020 / Utah US491 Monticello-State Line
+     * Extent: USA - Utah - US491 Monticello-State Line
+     * See code 24086 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US491_MONTICELLO_STATE_LINE = 'urn:ogc:def:crs:EPSG::24085';
+
+    /**
+     * NATRF2022e2020 / Utah US491 Monticello-State Line (ft)
+     * Extent: USA - Utah - US491 Monticello-State Line
+     * See code 24085 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US491_MONTICELLO_STATE_LINE_FT = 'urn:ogc:def:crs:EPSG::24086';
+
+    /**
+     * NATRF2022e2020 / Utah US50 Salina-Scipio
+     * Extent: USA - Utah - US50 Salina-Scipio
+     * See code 24020 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US50_SALINA_SCIPIO = 'urn:ogc:def:crs:EPSG::24019';
+
+    /**
+     * NATRF2022e2020 / Utah US50 Salina-Scipio (ft)
+     * Extent: USA - Utah - US50 Salina-Scipio
+     * See code 24019 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US50_SALINA_SCIPIO_FT = 'urn:ogc:def:crs:EPSG::24020';
+
+    /**
+     * NATRF2022e2020 / Utah US63 Bryce Canyon National Park
+     * Extent: USA - Utah - US63 Bryce Canyon National Park
+     * See code 24076 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US63_BRYCE_CANYON_NATIONAL_PARK = 'urn:ogc:def:crs:EPSG::24075';
+
+    /**
+     * NATRF2022e2020 / Utah US63 Bryce Canyon National Park (ft)
+     * Extent: USA - Utah - US63 Bryce Canyon National Park
+     * See code 24075 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US63_BRYCE_CANYON_NATIONAL_PARK_FT = 'urn:ogc:def:crs:EPSG::24076';
+
+    /**
+     * NATRF2022e2020 / Utah US6 King Cove-State Line
+     * Extent: USA - Utah - US6 King Cove-State Line
+     * See code 24018 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US6_KING_COVE_STATE_LINE = 'urn:ogc:def:crs:EPSG::24017';
+
+    /**
+     * NATRF2022e2020 / Utah US6 King Cove-State Line (ft)
+     * Extent: USA - Utah - US6 King Cove-State Line
+     * See code 24017 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US6_KING_COVE_STATE_LINE_FT = 'urn:ogc:def:crs:EPSG::24018';
+
+    /**
+     * NATRF2022e2020 / Utah US6 Price Canyon-US191
+     * Extent: USA - Utah - US6 Price Canyon-US191
+     * See code 24012 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US6_PRICE_CANYON_US191 = 'urn:ogc:def:crs:EPSG::24011';
+
+    /**
+     * NATRF2022e2020 / Utah US6 Price Canyon-US191 (ft)
+     * Extent: USA - Utah - US6 Price Canyon-US191
+     * See code 24011 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US6_PRICE_CANYON_US191_FT = 'urn:ogc:def:crs:EPSG::24012';
+
+    /**
+     * NATRF2022e2020 / Utah US6 Soldier Summit-SR96
+     * Extent: USA - Utah - US6 Soldier Summit-SR96
+     * See code 24010 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US6_SOLDIER_SUMMIT_SR96 = 'urn:ogc:def:crs:EPSG::24009';
+
+    /**
+     * NATRF2022e2020 / Utah US6 Soldier Summit-SR96 (ft)
+     * Extent: USA - Utah - US6 Soldier Summit-SR96
+     * See code 24009 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US6_SOLDIER_SUMMIT_SR96_FT = 'urn:ogc:def:crs:EPSG::24010';
+
+    /**
+     * NATRF2022e2020 / Utah US6 Wellington-Woodside
+     * Extent: USA - Utah - US6 Wellington-Woodside
+     * See code 24016 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US6_WELLINGTON_WOODSIDE = 'urn:ogc:def:crs:EPSG::24015';
+
+    /**
+     * NATRF2022e2020 / Utah US6 Wellington-Woodside (ft)
+     * Extent: USA - Utah - US6 Wellington-Woodside
+     * See code 24015 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US6_WELLINGTON_WOODSIDE_FT = 'urn:ogc:def:crs:EPSG::24016';
+
+    /**
+     * NATRF2022e2020 / Utah US89 Big Water-Rimrocks
+     * Extent: USA - Utah - US89 Big Water-Rimrocks
+     * See code 24092 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US89_BIG_WATER_RIMROCKS = 'urn:ogc:def:crs:EPSG::24091';
+
+    /**
+     * NATRF2022e2020 / Utah US89 Big Water-Rimrocks (ft)
+     * Extent: USA - Utah - US89 Big Water-Rimrocks
+     * See code 24091 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US89_BIG_WATER_RIMROCKS_FT = 'urn:ogc:def:crs:EPSG::24092';
+
+    /**
+     * NATRF2022e2020 / Utah US89 Brigham City-Summit
+     * Extent: USA - Utah - US89 Brigham City-Summit
+     * See code 23676 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US89_BRIGHAM_CITY_SUMMIT = 'urn:ogc:def:crs:EPSG::23675';
+
+    /**
+     * NATRF2022e2020 / Utah US89 Brigham City-Summit (ft)
+     * Extent: USA - Utah - US89 Brigham City-Summit
+     * See code 23675 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US89_BRIGHAM_CITY_SUMMIT_FT = 'urn:ogc:def:crs:EPSG::23676';
+
+    /**
+     * NATRF2022e2020 / Utah US89 Fairview-Hilltop
+     * Extent: USA - Utah - US89 Fairview-Hilltop
+     * See code 24008 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US89_FAIRVIEW_HILLTOP = 'urn:ogc:def:crs:EPSG::24007';
+
+    /**
+     * NATRF2022e2020 / Utah US89 Fairview-Hilltop (ft)
+     * Extent: USA - Utah - US89 Fairview-Hilltop
+     * See code 24007 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US89_FAIRVIEW_HILLTOP_FT = 'urn:ogc:def:crs:EPSG::24008';
+
+    /**
+     * NATRF2022e2020 / Utah US89 Jct 243-Lake View Drive
+     * Extent: USA - Utah - US89 Jct 243-Lake View Drive
+     * See code 23668 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US89_JCT_243_LAKE_VIEW_DRIVE = 'urn:ogc:def:crs:EPSG::23667';
+
+    /**
+     * NATRF2022e2020 / Utah US89 Jct 243-Lake View Drive (ft)
+     * Extent: USA - Utah - US89 Jct 243-Lake View Drive
+     * See code 23667 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US89_JCT_243_LAKE_VIEW_DRIVE_FT = 'urn:ogc:def:crs:EPSG::23668';
+
+    /**
+     * NATRF2022e2020 / Utah US89 Logan Canyon-Wood Camp Hollow
+     * Extent: USA - Utah - US89 Logan Canyon-Wood Camp Hollow
+     * See code 23672 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US89_LOGAN_CANYON_WOOD_CAMP_HOLLOW = 'urn:ogc:def:crs:EPSG::23671';
+
+    /**
+     * NATRF2022e2020 / Utah US89 Logan Canyon-Wood Camp Hollow (ft)
+     * Extent: USA - Utah - US89 Logan Canyon-Wood Camp Hollow
+     * See code 23671 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US89_LOGAN_CANYON_WOOD_CAMP_HOLLOW_FT = 'urn:ogc:def:crs:EPSG::23672';
+
+    /**
+     * NATRF2022e2020 / Utah US89 Mount Carmel Jct-Long Valley Jct
+     * Extent: USA - Utah - US89 Mount Carmel Jct-Long Valley Jct
+     * See code 24074 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US89_MOUNT_CARMEL_JCT_LONG_VALLEY_JCT = 'urn:ogc:def:crs:EPSG::24073';
+
+    /**
+     * NATRF2022e2020 / Utah US89 Mount Carmel Jct-Long Valley Jct (ft)
+     * Extent: USA - Utah - US89 Mount Carmel Jct-Long Valley Jct
+     * See code 24073 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US89_MOUNT_CARMEL_JCT_LONG_VALLEY_JCT_FT = 'urn:ogc:def:crs:EPSG::24074';
+
+    /**
+     * NATRF2022e2020 / Utah US89 Spry-Thompsonville
+     * Extent: USA - Utah - US89 Spry-Thompsonville
+     * See code 24050 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US89_SPRY_THOMPSONVILLE = 'urn:ogc:def:crs:EPSG::24049';
+
+    /**
+     * NATRF2022e2020 / Utah US89 Spry-Thompsonville (ft)
+     * Extent: USA - Utah - US89 Spry-Thompsonville
+     * See code 24049 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US89_SPRY_THOMPSONVILLE_FT = 'urn:ogc:def:crs:EPSG::24050';
+
+    /**
+     * NATRF2022e2020 / Utah US89 Telegraph Flats
+     * Extent: USA - Utah - US89 Telegraph Flats
+     * See code 24090 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US89_TELEGRAPH_FLATS = 'urn:ogc:def:crs:EPSG::24089';
+
+    /**
+     * NATRF2022e2020 / Utah US89 Telegraph Flats (ft)
+     * Extent: USA - Utah - US89 Telegraph Flats
+     * See code 24089 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US89_TELEGRAPH_FLATS_FT = 'urn:ogc:def:crs:EPSG::24090';
+
+    /**
+     * NATRF2022e2020 / Utah US89 Tony Grove-Franklin Basin Road
+     * Extent: USA - Utah - US89 Tony Grove-Franklin Basin Road
+     * See code 23666 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US89_TONY_GROVE_FRANKLIN_BASIN_ROAD = 'urn:ogc:def:crs:EPSG::23665';
+
+    /**
+     * NATRF2022e2020 / Utah US89 Tony Grove-Franklin Basin Road (ft)
+     * Extent: USA - Utah - US89 Tony Grove-Franklin Basin Road
+     * See code 23665 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_US89_TONY_GROVE_FRANKLIN_BASIN_ROAD_FT = 'urn:ogc:def:crs:EPSG::23666';
+
+    /**
+     * NATRF2022e2020 / Utah Wasatch Front
+     * Extent: USA - Utah - counties of Davis; Morgan; Salt Lake; Utah; Weber. Box Elder county east of approximately
+     * 112°35'W; Cache county west of approximately 111°42'W; Tooele county north and east of approximately 40°27'N,
+     * 112°36'W
+     * See code 23638 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_WASATCH_FRONT = 'urn:ogc:def:crs:EPSG::23637';
+
+    /**
+     * NATRF2022e2020 / Utah Wasatch Front Benches and Canyons
+     * Extent: USA - Utah - Wasatch Front Benches and Canyons
+     * See code 23684 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_WASATCH_FRONT_BENCHES_AND_CANYONS = 'urn:ogc:def:crs:EPSG::23683';
+
+    /**
+     * NATRF2022e2020 / Utah Wasatch Front Benches and Canyons (ft)
+     * Extent: USA - Utah - Wasatch Front Benches and Canyons
+     * See code 23683 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_WASATCH_FRONT_BENCHES_AND_CANYONS_FT = 'urn:ogc:def:crs:EPSG::23684';
+
+    /**
+     * NATRF2022e2020 / Utah Wasatch Front (ft)
+     * Extent: USA - Utah - counties of Davis; Morgan; Salt Lake; Utah; Weber. Box Elder county east of approximately
+     * 112°35'W; Cache county west of approximately 111°42'W; Tooele county north and east of approximately 40°27'N,
+     * 112°36'W
+     * See code 23637 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_WASATCH_FRONT_FT = 'urn:ogc:def:crs:EPSG::23638';
+
+    /**
+     * NATRF2022e2020 / Utah Washington
+     * Extent: USA - Utah - Washington county
+     * See code 23654 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_WASHINGTON = 'urn:ogc:def:crs:EPSG::23653';
+
+    /**
+     * NATRF2022e2020 / Utah Washington (ft)
+     * Extent: USA - Utah - Washington county
+     * See code 23653 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_UTAH_WASHINGTON_FT = 'urn:ogc:def:crs:EPSG::23654';
 
     /**
      * NATRF2022e2020 / UTM zone 10N
@@ -13189,513 +13927,4 @@ trait ProjectedConstantsChunk3
      * Part of the Wisconsin Grid Ground System (WIGGS). See code 24278 for equivalent CRS in (international) feet.
      */
     public const EPSG_NATRF2022E2020_WISCONSIN_WAUKESHA = 'urn:ogc:def:crs:EPSG::24277';
-
-    /**
-     * NATRF2022e2020 / Wisconsin Waukesha (ft)
-     * Extent: USA - Wisconsin - Waukesha county
-     * Part of the Wisconsin Grid Ground System (WIGGS). See code 24277 for equivalent CRS in meters.
-     */
-    public const EPSG_NATRF2022E2020_WISCONSIN_WAUKESHA_FT = 'urn:ogc:def:crs:EPSG::24278';
-
-    /**
-     * NATRF2022e2020 / Wisconsin Waupaca
-     * Extent: USA - Wisconsin - Waupaca county
-     * Part of the Wisconsin Grid Ground System (WIGGS). See code 24280 for equivalent CRS in (international) feet.
-     */
-    public const EPSG_NATRF2022E2020_WISCONSIN_WAUPACA = 'urn:ogc:def:crs:EPSG::24279';
-
-    /**
-     * NATRF2022e2020 / Wisconsin Waupaca (ft)
-     * Extent: USA - Wisconsin - Waupaca county
-     * Part of the Wisconsin Grid Ground System (WIGGS). See code 24279 for equivalent CRS in meters.
-     */
-    public const EPSG_NATRF2022E2020_WISCONSIN_WAUPACA_FT = 'urn:ogc:def:crs:EPSG::24280';
-
-    /**
-     * NATRF2022e2020 / Wisconsin Waushara
-     * Extent: USA - Wisconsin - Waushara county
-     * Part of the Wisconsin Grid Ground System (WIGGS). See code 24282 for equivalent CRS in (international) feet.
-     */
-    public const EPSG_NATRF2022E2020_WISCONSIN_WAUSHARA = 'urn:ogc:def:crs:EPSG::24281';
-
-    /**
-     * NATRF2022e2020 / Wisconsin Waushara (ft)
-     * Extent: USA - Wisconsin - Waushara county
-     * Part of the Wisconsin Grid Ground System (WIGGS). See code 24281 for equivalent CRS in meters.
-     */
-    public const EPSG_NATRF2022E2020_WISCONSIN_WAUSHARA_FT = 'urn:ogc:def:crs:EPSG::24282';
-
-    /**
-     * NATRF2022e2020 / Wisconsin Wood
-     * Extent: USA - Wisconsin - Wood county
-     * Part of the Wisconsin Grid Ground System (WIGGS). See code 24284 for equivalent CRS in (international) feet.
-     */
-    public const EPSG_NATRF2022E2020_WISCONSIN_WOOD = 'urn:ogc:def:crs:EPSG::24283';
-
-    /**
-     * NATRF2022e2020 / Wisconsin Wood (ft)
-     * Extent: USA - Wisconsin - Wood county
-     * Part of the Wisconsin Grid Ground System (WIGGS). See code 24283 for equivalent CRS in meters.
-     */
-    public const EPSG_NATRF2022E2020_WISCONSIN_WOOD_FT = 'urn:ogc:def:crs:EPSG::24284';
-
-    /**
-     * NATRF2022e2020 / Wyoming
-     * Extent: USA - Wyoming
-     * See code 24286 for equivalent CRS in (international) feet.
-     */
-    public const EPSG_NATRF2022E2020_WYOMING = 'urn:ogc:def:crs:EPSG::24285';
-
-    /**
-     * NATRF2022e2020 / Wyoming East
-     * Extent: USA - Wyoming - counties of Albany; Campbell; Converse; Crook; Goshen; Laramie; Niobrara; Platte; Weston
-     * See code 24288 for equivalent CRS in (international) feet.
-     */
-    public const EPSG_NATRF2022E2020_WYOMING_EAST = 'urn:ogc:def:crs:EPSG::24287';
-
-    /**
-     * NATRF2022e2020 / Wyoming East Central
-     * Extent: USA - Wyoming - counties of Big Horn; Carbon; Johnson; Natrona; Sheridan; Washakie
-     * See code 24290 for equivalent CRS in (international) feet.
-     */
-    public const EPSG_NATRF2022E2020_WYOMING_EAST_CENTRAL = 'urn:ogc:def:crs:EPSG::24289';
-
-    /**
-     * NATRF2022e2020 / Wyoming East Central (ft)
-     * Extent: USA - Wyoming - counties of Big Horn; Carbon; Johnson; Natrona; Sheridan; Washakie
-     * See code 24289 for equivalent CRS in meters.
-     */
-    public const EPSG_NATRF2022E2020_WYOMING_EAST_CENTRAL_FT = 'urn:ogc:def:crs:EPSG::24290';
-
-    /**
-     * NATRF2022e2020 / Wyoming East (ft)
-     * Extent: USA - Wyoming - counties of Albany; Campbell; Converse; Crook; Goshen; Laramie; Niobrara; Platte; Weston
-     * See code 24287 for equivalent CRS in meters.
-     */
-    public const EPSG_NATRF2022E2020_WYOMING_EAST_FT = 'urn:ogc:def:crs:EPSG::24288';
-
-    /**
-     * NATRF2022e2020 / Wyoming (ft)
-     * Extent: USA - Wyoming
-     * See code 24285 for equivalent CRS in meters.
-     */
-    public const EPSG_NATRF2022E2020_WYOMING_FT = 'urn:ogc:def:crs:EPSG::24286';
-
-    /**
-     * NATRF2022e2020 / Wyoming West
-     * Extent: USA - Wyoming - counties of Lincoln; Sublette; Teton; Uinta
-     * See code 24296 for equivalent CRS in (international) feet.
-     */
-    public const EPSG_NATRF2022E2020_WYOMING_WEST = 'urn:ogc:def:crs:EPSG::24295';
-
-    /**
-     * NATRF2022e2020 / Wyoming West Central
-     * Extent: USA - Wyoming - counties of Fremont; Hot Springs; Park; Sweetwater
-     * See code 24294 for equivalent CRS in (international) feet.
-     */
-    public const EPSG_NATRF2022E2020_WYOMING_WEST_CENTRAL = 'urn:ogc:def:crs:EPSG::24293';
-
-    /**
-     * NATRF2022e2020 / Wyoming West Central (ft)
-     * Extent: USA - Wyoming - counties of Fremont; Hot Springs; Park; Sweetwater
-     * See code 24293 for equivalent CRS in meters.
-     */
-    public const EPSG_NATRF2022E2020_WYOMING_WEST_CENTRAL_FT = 'urn:ogc:def:crs:EPSG::24294';
-
-    /**
-     * NATRF2022e2020 / Wyoming West (ft)
-     * Extent: USA - Wyoming - counties of Lincoln; Sublette; Teton; Uinta
-     * See code 24295 for equivalent CRS in meters.
-     */
-    public const EPSG_NATRF2022E2020_WYOMING_WEST_FT = 'urn:ogc:def:crs:EPSG::24296';
-
-    /**
-     * NATRF2022e2020 / Wyoming Wind River Nation
-     * Extent: USA - Wyoming - Wind River Indian Reservation
-     * See code 24298 for equivalent CRS in (international) feet.
-     */
-    public const EPSG_NATRF2022E2020_WYOMING_WIND_RIVER_NATION = 'urn:ogc:def:crs:EPSG::24297';
-
-    /**
-     * NATRF2022e2020 / Wyoming Wind River Nation (ft)
-     * Extent: USA - Wyoming - Wind River Indian Reservation
-     * See code 24297 for equivalent CRS in meters.
-     */
-    public const EPSG_NATRF2022E2020_WYOMING_WIND_RIVER_NATION_FT = 'urn:ogc:def:crs:EPSG::24298';
-
-    /**
-     * @deprecated use EPSG_NATRF2022E2020_GULF instead
-     */
-    public const EPSG_NATRF2022_GULF = 'urn:ogc:def:crs:EPSG::10979';
-
-    /**
-     * @deprecated use EPSG_NATRF2022E2020_GULF_EAST_CENTRAL_FT instead
-     */
-    public const EPSG_NATRF2022_GULF_EAST_CENTRAL_FT = 'urn:ogc:def:crs:EPSG::10986';
-
-    /**
-     * @deprecated use EPSG_NATRF2022E2020_GULF_EAST_FT instead
-     */
-    public const EPSG_NATRF2022_GULF_EAST_FT = 'urn:ogc:def:crs:EPSG::10987';
-
-    /**
-     * @deprecated use EPSG_NATRF2022E2020_GULF_FT instead
-     */
-    public const EPSG_NATRF2022_GULF_FT = 'urn:ogc:def:crs:EPSG::10980';
-
-    /**
-     * @deprecated use EPSG_NATRF2022E2020_GULF_LOUISIANA_SHELF_FT instead
-     */
-    public const EPSG_NATRF2022_GULF_LOUISIANA_SHELF_FT = 'urn:ogc:def:crs:EPSG::10981';
-
-    /**
-     * @deprecated use EPSG_NATRF2022E2020_GULF_TEXAS_SHELF_NORTH_FT instead
-     */
-    public const EPSG_NATRF2022_GULF_TEXAS_SHELF_NORTH_FT = 'urn:ogc:def:crs:EPSG::10982';
-
-    /**
-     * @deprecated use EPSG_NATRF2022E2020_GULF_TEXAS_SHELF_SOUTH_FT instead
-     */
-    public const EPSG_NATRF2022_GULF_TEXAS_SHELF_SOUTH_FT = 'urn:ogc:def:crs:EPSG::10983';
-
-    /**
-     * @deprecated use EPSG_NATRF2022E2020_GULF_WEST_CENTRAL_FT instead
-     */
-    public const EPSG_NATRF2022_GULF_WEST_CENTRAL_FT = 'urn:ogc:def:crs:EPSG::10985';
-
-    /**
-     * @deprecated use EPSG_NATRF2022E2020_GULF_WEST_FT instead
-     */
-    public const EPSG_NATRF2022_GULF_WEST_FT = 'urn:ogc:def:crs:EPSG::10984';
-
-    /**
-     * NEA74 Noumea / Noumea Lambert
-     * Extent: New Caledonia - Grande Terre - Noumea district
-     * Replaced by RGNC91-93 / Lambert Caledonie (CRS code 3163). Gives identical conversion results as NEA74 Noumea /
-     * Noumea Lambert 2 (CRS code 3166).
-     */
-    public const EPSG_NEA74_NOUMEA_NOUMEA_LAMBERT = 'urn:ogc:def:crs:EPSG::3165';
-
-    /**
-     * NEA74 Noumea / Noumea Lambert 2
-     * Extent: New Caledonia - Grande Terre - Noumea district
-     * Replaced by RGNC91-93 / Lambert Caledonie (CRS code 3163). Variant of NEA74 Noumea / Noumea Lambert (CRS code
-     * 3166) with defining parameters at integer seconds: gives identical conversion results.
-     */
-    public const EPSG_NEA74_NOUMEA_NOUMEA_LAMBERT_2 = 'urn:ogc:def:crs:EPSG::3166';
-
-    /**
-     * NEA74 Noumea / UTM zone 58S
-     * Extent: New Caledonia - Grande Terre - Noumea district
-     * Replaced by RGNC91-93 / Lambert Caledonie (CRS code 3163).
-     */
-    public const EPSG_NEA74_NOUMEA_UTM_ZONE_58S = 'urn:ogc:def:crs:EPSG::2998';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 102E
-     * Extent: China - between 100°30'E and 103°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 34 (code 4770).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_102E = 'urn:ogc:def:crs:EPSG::4791';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 105E
-     * Extent: China - between 103°30'E and 106°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 35 (code 4771).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_105E = 'urn:ogc:def:crs:EPSG::4792';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 108E
-     * Extent: China - onshore between 106°30'E and 109°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 36 (code 4772).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_108E = 'urn:ogc:def:crs:EPSG::4793';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 111E
-     * Extent: China - onshore between 109°30'E and 112°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 37 (code 4773).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_111E = 'urn:ogc:def:crs:EPSG::4794';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 114E
-     * Extent: China - onshore between 112°30'E and 115°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 38 (code 4774).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_114E = 'urn:ogc:def:crs:EPSG::4795';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 117E
-     * Extent: China - onshore between 115°30'E and 118°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 39 (code 4775).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_117E = 'urn:ogc:def:crs:EPSG::4796';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 120E
-     * Extent: China - onshore between 118°30'E and 121°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 40 (code 4776).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_120E = 'urn:ogc:def:crs:EPSG::4797';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 123E
-     * Extent: China - onshore between 121°30'E and 124°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 41 (code 4777).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_123E = 'urn:ogc:def:crs:EPSG::4798';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 126E
-     * Extent: China - onshore between 124°30'E and 127°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 42 (code 4778).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_126E = 'urn:ogc:def:crs:EPSG::4799';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 129E
-     * Extent: China - between 127°30'E and 130°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 43 (code 4779).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_129E = 'urn:ogc:def:crs:EPSG::4800';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 132E
-     * Extent: China - between 130°30'E and 133°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 44 (code 4780).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_132E = 'urn:ogc:def:crs:EPSG::4812';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 135E
-     * Extent: China - east of 133°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 45 (code 4781).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_135E = 'urn:ogc:def:crs:EPSG::4822';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 75E
-     * Extent: China - west of 76°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 25 (code 4652).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_75E = 'urn:ogc:def:crs:EPSG::4782';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 78E
-     * Extent: China - between 76°30'E and 79°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 26 (code 4653).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_78E = 'urn:ogc:def:crs:EPSG::4783';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 81E
-     * Extent: China - between 79°30'E and 82°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 27 (code 4654).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_81E = 'urn:ogc:def:crs:EPSG::4784';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 84E
-     * Extent: China - between 82°30'E and 85°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 28 (code 4655).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_84E = 'urn:ogc:def:crs:EPSG::4785';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 87E
-     * Extent: China - between 85°30'E and 88°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 29 (code 4656).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_87E = 'urn:ogc:def:crs:EPSG::4786';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 90E
-     * Extent: China - between 88°30'E and 91°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 30 (code 4766).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_90E = 'urn:ogc:def:crs:EPSG::4787';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 93E
-     * Extent: China - between 91°30'E and 94°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 31 (code 4767).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_93E = 'urn:ogc:def:crs:EPSG::4788';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 96E
-     * Extent: China - between 94°30'E and 97°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 32 (code 4768).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_96E = 'urn:ogc:def:crs:EPSG::4789';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger CM 99E
-     * Extent: China - between 97°30'E and 100°30'E
-     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 33 (code 4769).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_99E = 'urn:ogc:def:crs:EPSG::4790';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 25
-     * Extent: China - west of 76°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 75E (code 4782).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_25 = 'urn:ogc:def:crs:EPSG::4652';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 26
-     * Extent: China - between 76°30'E and 79°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 78E (code 4783).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_26 = 'urn:ogc:def:crs:EPSG::4653';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 27
-     * Extent: China - between 79°30'E and 82°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 81E (code 4784).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_27 = 'urn:ogc:def:crs:EPSG::4654';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 28
-     * Extent: China - between 82°30'E and 85°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 84E (code 4785).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_28 = 'urn:ogc:def:crs:EPSG::4655';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 29
-     * Extent: China - between 85°30'E and 88°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 87E (code 4786).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_29 = 'urn:ogc:def:crs:EPSG::4656';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 30
-     * Extent: China - between 88°30'E and 91°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 90E (code 4787).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_30 = 'urn:ogc:def:crs:EPSG::4766';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 31
-     * Extent: China - between 91°30'E and 94°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 93E (code 4788).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_31 = 'urn:ogc:def:crs:EPSG::4767';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 32
-     * Extent: China - between 94°30'E and 97°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 96E (code 4789).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_32 = 'urn:ogc:def:crs:EPSG::4768';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 33
-     * Extent: China - between 97°30'E and 100°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 99E (code 4790).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_33 = 'urn:ogc:def:crs:EPSG::4769';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 34
-     * Extent: China - between 100°30'E and 103°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 102E (code 4791).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_34 = 'urn:ogc:def:crs:EPSG::4770';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 35
-     * Extent: China - between 103°30'E and 106°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 105E (code 4792).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_35 = 'urn:ogc:def:crs:EPSG::4771';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 36
-     * Extent: China - onshore between 106°30'E and 109°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 108E (code 4793).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_36 = 'urn:ogc:def:crs:EPSG::4772';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 37
-     * Extent: China - onshore between 109°30'E and 112°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 111E (code 4794).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_37 = 'urn:ogc:def:crs:EPSG::4773';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 38
-     * Extent: China - onshore between 112°30'E and 115°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 114E (code 4795).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_38 = 'urn:ogc:def:crs:EPSG::4774';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 39
-     * Extent: China - onshore between 115°30'E and 118°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 117E (code 4796).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_39 = 'urn:ogc:def:crs:EPSG::4775';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 40
-     * Extent: China - onshore between 118°30'E and 121°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 120E (code 4797).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_40 = 'urn:ogc:def:crs:EPSG::4776';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 41
-     * Extent: China - onshore between 121°30'E and 124°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 123E (code 4798).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_41 = 'urn:ogc:def:crs:EPSG::4777';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 42
-     * Extent: China - onshore between 124°30'E and 127°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 126E (code 4799).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_42 = 'urn:ogc:def:crs:EPSG::4778';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 43
-     * Extent: China - between 127°30'E and 130°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 129E (code 4800).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_43 = 'urn:ogc:def:crs:EPSG::4779';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 44
-     * Extent: China - between 130°30'E and 133°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 132E (code 4812).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_44 = 'urn:ogc:def:crs:EPSG::4780';
-
-    /**
-     * New Beijing / 3-degree Gauss-Kruger zone 45
-     * Extent: China - east of 133°30'E
-     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 135E (code 4822).
-     */
-    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_45 = 'urn:ogc:def:crs:EPSG::4781';
-
-    /**
-     * New Beijing / Gauss-Kruger CM 105E
-     * Extent: China - onshore between 102°E and 108°E
-     * Truncated form of New Beijing / [6-degree] Gauss-Kruger zone 18 (code 4573).
-     */
-    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_CM_105E = 'urn:ogc:def:crs:EPSG::4584';
-
-    /**
-     * New Beijing / Gauss-Kruger CM 111E
-     * Extent: China - onshore between 108°E and 114°E
-     * Truncated form of New Beijing / [6-degree] Gauss-Kruger zone 19 (code 4574).
-     */
-    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_CM_111E = 'urn:ogc:def:crs:EPSG::4585';
 }

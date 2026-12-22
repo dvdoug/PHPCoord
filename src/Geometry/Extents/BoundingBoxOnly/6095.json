@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6095",
+    "title": "North America/USA - Arizona - Hopi",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.11, 35.39], [-109.69000000000001, 35.39], [-109.69000000000001, 36.78], [-111.11, 36.78], [-111.11, 35.39]
+        ]
+    ]
+}

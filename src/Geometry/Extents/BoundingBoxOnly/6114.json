@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6114",
+    "title": "North America/USA - Arizona - Tuba City",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.91, 35.4], [-110.34, 35.4], [-110.34, 37.11], [-111.91, 37.11], [-111.91, 35.4]
+        ]
+    ]
+}

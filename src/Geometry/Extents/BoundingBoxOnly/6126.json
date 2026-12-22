@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6126",
+    "title": "North America/USA - Arizona - Flagstaff",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-112.21, 34.97], [-111.35000000000001, 34.97], [-111.35000000000001, 35.59], [-112.21, 35.59], [-112.21, 34.97]
+        ]
+    ]
+}

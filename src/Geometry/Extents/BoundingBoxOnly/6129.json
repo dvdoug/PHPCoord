@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6129",
+    "title": "North America/USA - Arizona - Grand Canyon Kanab Canyon-Diamond Creek",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-113.61, 35.46], [-112.39, 35.46], [-112.39, 36.5], [-113.61, 36.5], [-113.61, 35.46]
+        ]
+    ]
+}

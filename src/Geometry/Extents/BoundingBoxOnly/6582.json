@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6582",
+    "title": "North America/USA - Utah - US6 Price Canyon-US191",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.05, 39.58], [-110.71000000000001, 39.58], [-110.71000000000001, 39.9], [-111.05, 39.9], [-111.05, 39.58]
+        ]
+    ]
+}

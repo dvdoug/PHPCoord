@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6575",
+    "title": "North America/USA - Utah - SR121 Whiterocks",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-110.3, 40.28], [-109.51, 40.28], [-109.51, 40.74], [-110.3, 40.74], [-110.3, 40.28]
+        ]
+    ]
+}

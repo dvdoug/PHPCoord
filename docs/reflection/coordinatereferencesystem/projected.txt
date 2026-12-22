@@ -48455,6 +48455,1618 @@ NATRF2022e2020 / Arizona (ft)
 
 See code 21773 for equivalent CRS in meters.
 
+NATRF2022e2020 / Arizona Ajo
+----------------------------
+| Extent: USA - Arizona - Ajo
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_AJO)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21783')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_AJO)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21783')
+
+See code 21784 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Ajo (ft)
+---------------------------------
+| Extent: USA - Arizona - Ajo
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_AJO_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21784')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_AJO_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21784')
+
+See code 21783 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Benson
+-------------------------------
+| Extent: USA - Arizona - Benson
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_BENSON)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21785')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_BENSON)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21785')
+
+See code 21786 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Benson (ft)
+------------------------------------
+| Extent: USA - Arizona - Benson
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_BENSON_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21786')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_BENSON_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21786')
+
+See code 21785 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Bisbee
+-------------------------------
+| Extent: USA - Arizona - Bisbee
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_BISBEE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21909')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_BISBEE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21909')
+
+See code 21910 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Bisbee (ft)
+------------------------------------
+| Extent: USA - Arizona - Bisbee
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_BISBEE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21910')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_BISBEE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21910')
+
+See code 21909 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Black Canyon City
+------------------------------------------
+| Extent: USA - Arizona - Black Canyon City
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_BLACK_CANYON_CITY)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21787')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_BLACK_CANYON_CITY)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21787')
+
+See code 21788 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Black Canyon City (ft)
+-----------------------------------------------
+| Extent: USA - Arizona - Black Canyon City
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_BLACK_CANYON_CITY_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21788')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_BLACK_CANYON_CITY_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21788')
+
+See code 21787 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Bowie
+------------------------------
+| Extent: USA - Arizona - Bowie
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_BOWIE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21789')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_BOWIE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21789')
+
+See code 21790 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Bowie (ft)
+-----------------------------------
+| Extent: USA - Arizona - Bowie
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_BOWIE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21790')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_BOWIE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21790')
+
+See code 21789 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Camp Verde-Cottonwood-Sedona
+-----------------------------------------------------
+| Extent: USA - Arizona - Camp Verde-Cottonwood-Sedona
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CAMP_VERDE_COTTONWOOD_SEDONA)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21807')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CAMP_VERDE_COTTONWOOD_SEDONA)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21807')
+
+See code 21808 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Camp Verde-Cottonwood-Sedona (ft)
+----------------------------------------------------------
+| Extent: USA - Arizona - Camp Verde-Cottonwood-Sedona
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CAMP_VERDE_COTTONWOOD_SEDONA_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21808')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CAMP_VERDE_COTTONWOOD_SEDONA_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21808')
+
+See code 21807 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Casa Grande
+------------------------------------
+| Extent: USA - Arizona - Casa Grande
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CASA_GRANDE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21791')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CASA_GRANDE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21791')
+
+See code 21792 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Casa Grande (ft)
+-----------------------------------------
+| Extent: USA - Arizona - Casa Grande
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CASA_GRANDE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21792')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CASA_GRANDE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21792')
+
+See code 21791 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Central Arizona Project
+------------------------------------------------
+| Extent: USA - Arizona - Central Arizona project area
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CENTRAL_ARIZONA_PROJECT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21911')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CENTRAL_ARIZONA_PROJECT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21911')
+
+See code 21912 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Central Arizona Project (ft)
+-----------------------------------------------------
+| Extent: USA - Arizona - Central Arizona project area
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CENTRAL_ARIZONA_PROJECT_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21912')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CENTRAL_ARIZONA_PROJECT_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21912')
+
+See code 21911 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Clifton
+--------------------------------
+| Extent: USA - Arizona - Clifton
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CLIFTON)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21793')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CLIFTON)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21793')
+
+See code 21794 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Clifton (ft)
+-------------------------------------
+| Extent: USA - Arizona - Clifton
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CLIFTON_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21794')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CLIFTON_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21794')
+
+See code 21793 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Cochise County Center
+----------------------------------------------
+| Extent: USA - Arizona - Cochise County Center
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_COCHISE_COUNTY_CENTER)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21795')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_COCHISE_COUNTY_CENTER)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21795')
+
+See code 21796 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Cochise County Center (ft)
+---------------------------------------------------
+| Extent: USA - Arizona - Cochise County Center
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_COCHISE_COUNTY_CENTER_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21796')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_COCHISE_COUNTY_CENTER_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21796')
+
+See code 21795 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Coconino County Center
+-----------------------------------------------
+| Extent: USA - Arizona - Coconino County Center
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_COCONINO_COUNTY_CENTER)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21797')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_COCONINO_COUNTY_CENTER)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21797')
+
+See code 21798 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Coconino County Center (ft)
+----------------------------------------------------
+| Extent: USA - Arizona - Coconino County Center
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_COCONINO_COUNTY_CENTER_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21798')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_COCONINO_COUNTY_CENTER_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21798')
+
+See code 21797 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Colorado River
+---------------------------------------
+| Extent: USA - Arizona - Colorado River
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_COLORADO_RIVER)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21799')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_COLORADO_RIVER)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21799')
+
+See code 21800 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Colorado River (ft)
+--------------------------------------------
+| Extent: USA - Arizona - Colorado River
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_COLORADO_RIVER_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21800')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_COLORADO_RIVER_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21800')
+
+See code 21799 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Congress
+---------------------------------
+| Extent: USA - Arizona - Congress
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CONGRESS)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21803')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CONGRESS)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21803')
+
+See code 21804 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Congress (ft)
+--------------------------------------
+| Extent: USA - Arizona - Congress
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CONGRESS_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21804')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CONGRESS_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21804')
+
+See code 21803 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Cordes Junction
+----------------------------------------
+| Extent: USA - Arizona - Cordes Junction
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CORDES_JUNCTION)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21805')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CORDES_JUNCTION)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21805')
+
+See code 21806 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Cordes Junction (ft)
+---------------------------------------------
+| Extent: USA - Arizona - Cordes Junction
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CORDES_JUNCTION_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21806')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_CORDES_JUNCTION_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21806')
+
+See code 21805 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Dolan Springs
+--------------------------------------
+| Extent: USA - Arizona - Dolan Springs
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_DOLAN_SPRINGS)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21809')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_DOLAN_SPRINGS)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21809')
+
+See code 21810 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Dolan Springs (ft)
+-------------------------------------------
+| Extent: USA - Arizona - Dolan Springs
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_DOLAN_SPRINGS_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21810')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_DOLAN_SPRINGS_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21810')
+
+See code 21809 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Flagstaff
+----------------------------------
+| Extent: USA - Arizona - Flagstaff
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_FLAGSTAFF)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21913')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_FLAGSTAFF)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21913')
+
+See code 21914 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Flagstaff (ft)
+---------------------------------------
+| Extent: USA - Arizona - Flagstaff
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_FLAGSTAFF_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21914')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_FLAGSTAFF_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21914')
+
+See code 21913 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Fredonia
+---------------------------------
+| Extent: USA - Arizona - Fredonia
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_FREDONIA)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21811')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_FREDONIA)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21811')
+
+See code 21812 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Fredonia (ft)
+--------------------------------------
+| Extent: USA - Arizona - Fredonia
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_FREDONIA_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21812')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_FREDONIA_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21812')
+
+See code 21811 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Ganado
+-------------------------------
+| Extent: USA - Arizona - Ganado
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GANADO)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21823')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GANADO)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21823')
+
+See code 21824 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Ganado (ft)
+------------------------------------
+| Extent: USA - Arizona - Ganado
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GANADO_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21824')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GANADO_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21824')
+
+See code 21823 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Globe
+------------------------------
+| Extent: USA - Arizona - Globe
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GLOBE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21815')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GLOBE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21815')
+
+See code 21816 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Globe (ft)
+-----------------------------------
+| Extent: USA - Arizona - Globe
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GLOBE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21816')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GLOBE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21816')
+
+See code 21815 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Grand Canyon
+-------------------------------------
+| Extent: USA - Arizona - Grand Canyon
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21813')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21813')
+
+See code 21814 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Grand Canyon (ft)
+------------------------------------------
+| Extent: USA - Arizona - Grand Canyon
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21814')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21814')
+
+See code 21813 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Grand Canyon Diamond Creek-Hoover Dam
+--------------------------------------------------------------
+| Extent: USA - Arizona - Grand Canyon between Diamond Creek and the Hoover Dam
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_DIAMOND_CREEK_HOOVER_DAM)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21921')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_DIAMOND_CREEK_HOOVER_DAM)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21921')
+
+See code 21922 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Grand Canyon Diamond Creek-Hoover Dam (ft)
+-------------------------------------------------------------------
+| Extent: USA - Arizona - Grand Canyon between Diamond Creek and the Hoover Dam
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_DIAMOND_CREEK_HOOVER_DAM_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21922')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_DIAMOND_CREEK_HOOVER_DAM_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21922')
+
+See code 21921 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Grand Canyon Kanab Canyon-Diamond Creek
+----------------------------------------------------------------
+| Extent: USA - Arizona - Grand Canyon between Kanab Canyon and Diamond Creek
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_KANAB_CANYON_DIAMOND_CREEK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21919')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_KANAB_CANYON_DIAMOND_CREEK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21919')
+
+See code 21920 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Grand Canyon Kanab Canyon-Diamond Creek (ft)
+---------------------------------------------------------------------
+| Extent: USA - Arizona - Grand Canyon between Kanab Canyon and Diamond Creek
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_KANAB_CANYON_DIAMOND_CREEK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21920')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_KANAB_CANYON_DIAMOND_CREEK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21920')
+
+See code 21919 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Grand Canyon Little Colorado River-Kanab Canyon
+------------------------------------------------------------------------
+| Extent: USA - Arizona - Grand Canyon between the Little Colorado River and Kanab Canyon
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_LITTLE_COLORADO_RIVER_KANAB_CANYON)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21917')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_LITTLE_COLORADO_RIVER_KANAB_CANYON)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21917')
+
+See code 21918 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Grand Canyon Little Colorado River-Kanab Canyon (ft)
+-----------------------------------------------------------------------------
+| Extent: USA - Arizona - Grand Canyon between the Little Colorado River and Kanab Canyon
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_LITTLE_COLORADO_RIVER_KANAB_CANYON_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21918')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_LITTLE_COLORADO_RIVER_KANAB_CANYON_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21918')
+
+See code 21917 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Grand Canyon Page-Little Colorado River
+----------------------------------------------------------------
+| Extent: USA - Arizona - Grand Canyon between Page and the Little Colorado River
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_PAGE_LITTLE_COLORADO_RIVER)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21915')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_PAGE_LITTLE_COLORADO_RIVER)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21915')
+
+See code 21916 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Grand Canyon Page-Little Colorado River (ft)
+---------------------------------------------------------------------
+| Extent: USA - Arizona - Grand Canyon between Page and the Little Colorado River
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_PAGE_LITTLE_COLORADO_RIVER_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21916')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_GRAND_CANYON_PAGE_LITTLE_COLORADO_RIVER_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21916')
+
+See code 21915 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Highway 191 North
+------------------------------------------
+| Extent: USA - Arizona - Highway 191 North
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_191_NORTH)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21775')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_191_NORTH)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21775')
+
+See code 21776 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Highway 191 North (ft)
+-----------------------------------------------
+| Extent: USA - Arizona - Highway 191 North
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_191_NORTH_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21776')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_191_NORTH_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21776')
+
+See code 21775 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Highway 191 South
+------------------------------------------
+| Extent: USA - Arizona - Highway 191 South
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_191_SOUTH)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21777')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_191_SOUTH)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21777')
+
+See code 21778 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Highway 191 South (ft)
+-----------------------------------------------
+| Extent: USA - Arizona - Highway 191 South
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_191_SOUTH_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21778')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_191_SOUTH_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21778')
+
+See code 21777 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Highway 266 Fort Grant
+-----------------------------------------------
+| Extent: USA - Arizona - Highway 266 Fort Grant
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_266_FORT_GRANT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21889')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_266_FORT_GRANT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21889')
+
+See code 21890 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Highway 266 Fort Grant (ft)
+----------------------------------------------------
+| Extent: USA - Arizona - Highway 266 Fort Grant
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_266_FORT_GRANT_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21890')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_266_FORT_GRANT_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21890')
+
+See code 21889 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Highway 366 Mt Graham Lower
+----------------------------------------------------
+| Extent: USA - Arizona - Highway 366 Mt Graham Lower
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_366_MT_GRAHAM_LOWER)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21901')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_366_MT_GRAHAM_LOWER)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21901')
+
+See code 21902 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Highway 366 Mt Graham Lower (ft)
+---------------------------------------------------------
+| Extent: USA - Arizona - Highway 366 Mt Graham Lower
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_366_MT_GRAHAM_LOWER_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21902')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_366_MT_GRAHAM_LOWER_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21902')
+
+See code 21901 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Highway 366 Mt Graham Upper
+----------------------------------------------------
+| Extent: USA - Arizona - Highway 366 Mt Graham Upper
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_366_MT_GRAHAM_UPPER)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21903')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_366_MT_GRAHAM_UPPER)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21903')
+
+See code 21904 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Highway 366 Mt Graham Upper (ft)
+---------------------------------------------------------
+| Extent: USA - Arizona - Highway 366 Mt Graham Upper
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_366_MT_GRAHAM_UPPER_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21904')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_366_MT_GRAHAM_UPPER_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21904')
+
+See code 21903 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Highway 386 Kitt Peak
+----------------------------------------------
+| Extent: USA - Arizona - Highway 386 Kitt Peak
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_386_KITT_PEAK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21905')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_386_KITT_PEAK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21905')
+
+See code 21906 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Highway 386 Kitt Peak (ft)
+---------------------------------------------------
+| Extent: USA - Arizona - Highway 386 Kitt Peak
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_386_KITT_PEAK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21906')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_386_KITT_PEAK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21906')
+
+See code 21905 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Highway 87 Sunflower
+---------------------------------------------
+| Extent: USA - Arizona - Highway 87 Sunflower
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_87_SUNFLOWER)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21907')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_87_SUNFLOWER)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21907')
+
+See code 21908 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Highway 87 Sunflower (ft)
+--------------------------------------------------
+| Extent: USA - Arizona - Highway 87 Sunflower
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_87_SUNFLOWER_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21908')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HIGHWAY_87_SUNFLOWER_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21908')
+
+See code 21907 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Holbrook
+---------------------------------
+| Extent: USA - Arizona - Holbrook
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HOLBROOK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21825')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HOLBROOK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21825')
+
+See code 21826 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Holbrook (ft)
+--------------------------------------
+| Extent: USA - Arizona - Holbrook
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HOLBROOK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21826')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HOLBROOK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21826')
+
+See code 21825 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Hopi
+-----------------------------
+| Extent: USA - Arizona - Hopi
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HOPI)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21827')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HOPI)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21827')
+
+See code 21828 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Hopi (ft)
+----------------------------------
+| Extent: USA - Arizona - Hopi
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HOPI_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21828')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HOPI_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21828')
+
+See code 21827 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona House Rock
+-----------------------------------
+| Extent: USA - Arizona - House Rock
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HOUSE_ROCK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21829')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HOUSE_ROCK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21829')
+
+See code 21830 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona House Rock (ft)
+----------------------------------------
+| Extent: USA - Arizona - House Rock
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HOUSE_ROCK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21830')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_HOUSE_ROCK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21830')
+
+See code 21829 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Interstate 40 Willow Creek
+---------------------------------------------------
+| Extent: USA - Arizona - Interstate 40 Willow Creek
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_INTERSTATE_40_WILLOW_CREEK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21933')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_INTERSTATE_40_WILLOW_CREEK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21933')
+
+See code 21934 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Interstate 40 Willow Creek (ft)
+--------------------------------------------------------
+| Extent: USA - Arizona - Interstate 40 Willow Creek
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_INTERSTATE_40_WILLOW_CREEK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21934')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_INTERSTATE_40_WILLOW_CREEK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21934')
+
+See code 21933 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Kayenta
+--------------------------------
+| Extent: USA - Arizona - Kayenta
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_KAYENTA)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21839')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_KAYENTA)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21839')
+
+See code 21840 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Kayenta (ft)
+-------------------------------------
+| Extent: USA - Arizona - Kayenta
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_KAYENTA_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21840')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_KAYENTA_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21840')
+
+See code 21839 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Kearny
+-------------------------------
+| Extent: USA - Arizona - Kearny
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_KEARNY)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21835')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_KEARNY)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21835')
+
+See code 21836 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Kearny (ft)
+------------------------------------
+| Extent: USA - Arizona - Kearny
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_KEARNY_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21836')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_KEARNY_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21836')
+
+See code 21835 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Kingman
+--------------------------------
+| Extent: USA - Arizona - Kingman
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_KINGMAN)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21837')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_KINGMAN)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21837')
+
+See code 21838 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Kingman (ft)
+-------------------------------------
+| Extent: USA - Arizona - Kingman
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_KINGMAN_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21838')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_KINGMAN_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21838')
+
+See code 21837 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Littlefield
+------------------------------------
+| Extent: USA - Arizona - Littlefield
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_LITTLEFIELD)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21841')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_LITTLEFIELD)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21841')
+
+See code 21842 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Littlefield (ft)
+-----------------------------------------
+| Extent: USA - Arizona - Littlefield
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_LITTLEFIELD_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21842')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_LITTLEFIELD_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21842')
+
+See code 21841 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Mingus Mountain
+----------------------------------------
+| Extent: USA - Arizona - Mingus Mountain
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_MINGUS_MOUNTAIN)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21925')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_MINGUS_MOUNTAIN)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21925')
+
+See code 21926 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Mingus Mountain (ft)
+---------------------------------------------
+| Extent: USA - Arizona - Mingus Mountain
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_MINGUS_MOUNTAIN_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21926')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_MINGUS_MOUNTAIN_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21926')
+
+See code 21925 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Mount Lemmon
+-------------------------------------
+| Extent: USA - Arizona - Mount Lemmon
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_MOUNT_LEMMON)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21923')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_MOUNT_LEMMON)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21923')
+
+See code 21924 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Mount Lemmon (ft)
+------------------------------------------
+| Extent: USA - Arizona - Mount Lemmon
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_MOUNT_LEMMON_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21924')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_MOUNT_LEMMON_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21924')
+
+See code 21923 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Nogales
+--------------------------------
+| Extent: USA - Arizona - Nogales
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_NOGALES)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21843')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_NOGALES)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21843')
+
+See code 21844 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Nogales (ft)
+-------------------------------------
+| Extent: USA - Arizona - Nogales
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_NOGALES_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21844')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_NOGALES_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21844')
+
+See code 21843 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona North Rim Kaibab
+-----------------------------------------
+| Extent: USA - Arizona - North Rim Kaibab
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_NORTH_RIM_KAIBAB)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21845')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_NORTH_RIM_KAIBAB)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21845')
+
+See code 21846 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona North Rim Kaibab (ft)
+----------------------------------------------
+| Extent: USA - Arizona - North Rim Kaibab
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_NORTH_RIM_KAIBAB_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21846')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_NORTH_RIM_KAIBAB_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21846')
+
+See code 21845 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Oak Creek Canyon
+-----------------------------------------
+| Extent: USA - Arizona - Oak Creek Canyon
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_OAK_CREEK_CANYON)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21927')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_OAK_CREEK_CANYON)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21927')
+
+See code 21928 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Oak Creek Canyon (ft)
+----------------------------------------------
+| Extent: USA - Arizona - Oak Creek Canyon
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_OAK_CREEK_CANYON_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21928')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_OAK_CREEK_CANYON_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21928')
+
+See code 21927 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Oracle
+-------------------------------
+| Extent: USA - Arizona - Oracle
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_ORACLE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21847')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_ORACLE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21847')
+
+See code 21848 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Oracle (ft)
+------------------------------------
+| Extent: USA - Arizona - Oracle
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_ORACLE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21848')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_ORACLE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21848')
+
+See code 21847 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Page
+-----------------------------
+| Extent: USA - Arizona - Page
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_PAGE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21849')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_PAGE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21849')
+
+See code 21850 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Page (ft)
+----------------------------------
+| Extent: USA - Arizona - Page
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_PAGE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21850')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_PAGE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21850')
+
+See code 21849 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Payson
+-------------------------------
+| Extent: USA - Arizona - Payson
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_PAYSON)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21861')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_PAYSON)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21861')
+
+See code 21862 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Payson (ft)
+------------------------------------
+| Extent: USA - Arizona - Payson
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_PAYSON_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21862')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_PAYSON_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21862')
+
+See code 21861 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Peach Springs
+--------------------------------------
+| Extent: USA - Arizona - Peach Springs
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_PEACH_SPRINGS)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21855')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_PEACH_SPRINGS)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21855')
+
+See code 21856 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Peach Springs (ft)
+-------------------------------------------
+| Extent: USA - Arizona - Peach Springs
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_PEACH_SPRINGS_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21856')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_PEACH_SPRINGS_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21856')
+
+See code 21855 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Phoenix-Quartzsite
+-------------------------------------------
+| Extent: USA - Arizona - Phoenix-Quartzsite
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_PHOENIX_QUARTZSITE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21857')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_PHOENIX_QUARTZSITE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21857')
+
+See code 21858 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Phoenix-Quartzsite (ft)
+------------------------------------------------
+| Extent: USA - Arizona - Phoenix-Quartzsite
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_PHOENIX_QUARTZSITE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21858')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_PHOENIX_QUARTZSITE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21858')
+
+See code 21857 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Prescott
+---------------------------------
+| Extent: USA - Arizona - Prescott
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_PRESCOTT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21859')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_PRESCOTT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21859')
+
+See code 21860 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Prescott (ft)
+--------------------------------------
+| Extent: USA - Arizona - Prescott
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_PRESCOTT_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21860')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_PRESCOTT_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21860')
+
+See code 21859 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Safford
+--------------------------------
+| Extent: USA - Arizona - Safford
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_SAFFORD)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21863')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_SAFFORD)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21863')
+
+See code 21864 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Safford (ft)
+-------------------------------------
+| Extent: USA - Arizona - Safford
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_SAFFORD_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21864')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_SAFFORD_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21864')
+
+See code 21863 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Saint Johns
+------------------------------------
+| Extent: USA - Arizona - Saint Johns
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_SAINT_JOHNS)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21869')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_SAINT_JOHNS)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21869')
+
+See code 21870 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Saint Johns (ft)
+-----------------------------------------
+| Extent: USA - Arizona - Saint Johns
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_SAINT_JOHNS_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21870')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_SAINT_JOHNS_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21870')
+
+See code 21869 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Santa Rosa
+-----------------------------------
+| Extent: USA - Arizona - Santa Rosa
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_SANTA_ROSA)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21865')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_SANTA_ROSA)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21865')
+
+See code 21866 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Santa Rosa (ft)
+----------------------------------------
+| Extent: USA - Arizona - Santa Rosa
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_SANTA_ROSA_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21866')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_SANTA_ROSA_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21866')
+
+See code 21865 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Snowbowl
+---------------------------------
+| Extent: USA - Arizona - Snowbowl
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_SNOWBOWL)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21931')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_SNOWBOWL)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21931')
+
+See code 21932 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Snowbowl (ft)
+--------------------------------------
+| Extent: USA - Arizona - Snowbowl
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_SNOWBOWL_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21932')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_SNOWBOWL_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21932')
+
+See code 21931 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Sonoita
+--------------------------------
+| Extent: USA - Arizona - Sonoita
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_SONOITA)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21867')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_SONOITA)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21867')
+
+See code 21868 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Sonoita (ft)
+-------------------------------------
+| Extent: USA - Arizona - Sonoita
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_SONOITA_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21868')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_SONOITA_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21868')
+
+See code 21867 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Tuba City
+----------------------------------
+| Extent: USA - Arizona - Tuba City
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_TUBA_CITY)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21873')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_TUBA_CITY)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21873')
+
+See code 21874 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Tuba City (ft)
+---------------------------------------
+| Extent: USA - Arizona - Tuba City
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_TUBA_CITY_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21874')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_TUBA_CITY_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21874')
+
+See code 21873 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Tucson
+-------------------------------
+| Extent: USA - Arizona - Tucson
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_TUCSON)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21871')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_TUCSON)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21871')
+
+See code 21872 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Tucson (ft)
+------------------------------------
+| Extent: USA - Arizona - Tucson
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_TUCSON_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21872')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_TUCSON_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21872')
+
+See code 21871 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Verde Valley Rim
+-----------------------------------------
+| Extent: USA - Arizona - Verde Valley Rim
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_VERDE_VALLEY_RIM)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21875')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_VERDE_VALLEY_RIM)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21875')
+
+See code 21876 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Verde Valley Rim (ft)
+----------------------------------------------
+| Extent: USA - Arizona - Verde Valley Rim
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_VERDE_VALLEY_RIM_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21876')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_VERDE_VALLEY_RIM_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21876')
+
+See code 21875 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Whiteriver
+-----------------------------------
+| Extent: USA - Arizona - Whiteriver
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_WHITERIVER)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21935')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_WHITERIVER)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21935')
+
+See code 21936 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Whiteriver (ft)
+----------------------------------------
+| Extent: USA - Arizona - Whiteriver
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_WHITERIVER_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21936')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_WHITERIVER_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21936')
+
+See code 21935 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Yarnell
+--------------------------------
+| Extent: USA - Arizona - Yarnell
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_YARNELL)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21883')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_YARNELL)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21883')
+
+See code 21884 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Yarnell (ft)
+-------------------------------------
+| Extent: USA - Arizona - Yarnell
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_YARNELL_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21884')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_YARNELL_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21884')
+
+See code 21883 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Yucca
+------------------------------
+| Extent: USA - Arizona - Yucca
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_YUCCA)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21885')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_YUCCA)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21885')
+
+See code 21886 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Yucca (ft)
+-----------------------------------
+| Extent: USA - Arizona - Yucca
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_YUCCA_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21886')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_YUCCA_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21886')
+
+See code 21885 for equivalent CRS in meters.
+
+NATRF2022e2020 / Arizona Yuma-Gila Bend
+---------------------------------------
+| Extent: USA - Arizona - Yuma-Gila Bend
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_YUMA_GILA_BEND)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21887')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_YUMA_GILA_BEND)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21887')
+
+See code 21888 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Arizona Yuma-Gila Bend (ft)
+--------------------------------------------
+| Extent: USA - Arizona - Yuma-Gila Bend
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_YUMA_GILA_BEND_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21888')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA_YUMA_GILA_BEND_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21888')
+
+See code 21887 for equivalent CRS in meters.
+
 NATRF2022e2020 / Arkansas
 -------------------------
 | Extent: USA - Arkansas
@@ -57256,6 +58868,32 @@ NATRF2022e2020 / Montana Sweet Grass (ft)
 
 See code 22917 for equivalent CRS in meters.
 
+NATRF2022e2020 / Navajo Nation
+------------------------------
+| Extent: USA - portions of northeastern Arizona, northwestern New Mexico and southeastern Utah - Navajo Nation
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_NAVAJO_NATION)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21603')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_NAVAJO_NATION)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21603')
+
+See code 21604 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Navajo Nation (ft)
+-----------------------------------
+| Extent: USA - portions of northeastern Arizona, northwestern New Mexico and southeastern Utah - Navajo Nation
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_NAVAJO_NATION_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::21604')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_NAVAJO_NATION_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::21604')
+
+See code 21603 for equivalent CRS in meters.
+
 NATRF2022e2020 / Nebraska
 -------------------------
 | Extent: USA - Nebraska
@@ -65471,6 +67109,2346 @@ NATRF2022e2020 / Utah (ft)
     CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23630')
 
 See code 23629 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Brighton-Alta
+-----------------------------------
+| Extent: USA - Utah - Brighton-Alta
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_BRIGHTON_ALTA)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23697')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_BRIGHTON_ALTA)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23697')
+
+See code 23698 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Brighton-Alta (ft)
+----------------------------------------
+| Extent: USA - Utah - Brighton-Alta
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_BRIGHTON_ALTA_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23698')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_BRIGHTON_ALTA_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23698')
+
+See code 23697 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Browns Park Road
+--------------------------------------
+| Extent: USA - Utah - Browns Park Road
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_BROWNS_PARK_ROAD)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23807')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_BROWNS_PARK_ROAD)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23807')
+
+See code 23808 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Browns Park Road (ft)
+-------------------------------------------
+| Extent: USA - Utah - Browns Park Road
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_BROWNS_PARK_ROAD_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23808')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_BROWNS_PARK_ROAD_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23808')
+
+See code 23807 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Diamond Mountain Plateau
+----------------------------------------------
+| Extent: USA - Utah - Diamond Mountain Plateau
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_DIAMOND_MOUNTAIN_PLATEAU)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23827')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_DIAMOND_MOUNTAIN_PLATEAU)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23827')
+
+See code 23828 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Diamond Mountain Plateau (ft)
+---------------------------------------------------
+| Extent: USA - Utah - Diamond Mountain Plateau
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_DIAMOND_MOUNTAIN_PLATEAU_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23828')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_DIAMOND_MOUNTAIN_PLATEAU_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23828')
+
+See code 23827 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Escalante Desert
+--------------------------------------
+| Extent: USA - Utah - counties of Beaver; Iron
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_ESCALANTE_DESERT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23649')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_ESCALANTE_DESERT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23649')
+
+See code 23650 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Escalante Desert (ft)
+-------------------------------------------
+| Extent: USA - Utah - counties of Beaver; Iron
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_ESCALANTE_DESERT_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23650')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_ESCALANTE_DESERT_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23650')
+
+See code 23649 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Escalante-San Juan North
+----------------------------------------------
+| Extent: USA - Utah - counties of Garfield, Piute; Wayne. San Juan county north of the line between Townships 37 and 38 South, Salt Lake Meridian (approximately 37°32'N)
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_ESCALANTE_SAN_JUAN_NORTH)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23651')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_ESCALANTE_SAN_JUAN_NORTH)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23651')
+
+See code 23652 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Escalante-San Juan North (ft)
+---------------------------------------------------
+| Extent: USA - Utah - counties of Garfield, Piute; Wayne. San Juan county north of the line between Townships 37 and 38 South, Salt Lake Meridian (approximately 37°32'N)
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_ESCALANTE_SAN_JUAN_NORTH_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23652')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_ESCALANTE_SAN_JUAN_NORTH_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23652')
+
+See code 23651 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Escalante-San Juan South
+----------------------------------------------
+| Extent: USA - Utah - Kane county. San Juan county south of the line between Townships 37 and 38 South, Salt Lake Meridian (approximately 37°32'N)
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_ESCALANTE_SAN_JUAN_SOUTH)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23655')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_ESCALANTE_SAN_JUAN_SOUTH)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23655')
+
+See code 23656 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Escalante-San Juan South (ft)
+---------------------------------------------------
+| Extent: USA - Utah - Kane county. San Juan county south of the line between Townships 37 and 38 South, Salt Lake Meridian (approximately 37°32'N)
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_ESCALANTE_SAN_JUAN_SOUTH_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23656')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_ESCALANTE_SAN_JUAN_SOUTH_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23656')
+
+See code 23655 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Flaming Gorge
+-----------------------------------
+| Extent: USA - Utah - Flaming Gorge
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_FLAMING_GORGE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23805')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_FLAMING_GORGE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23805')
+
+See code 23806 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Flaming Gorge (ft)
+----------------------------------------
+| Extent: USA - Utah - Flaming Gorge
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_FLAMING_GORGE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23806')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_FLAMING_GORGE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23806')
+
+See code 23805 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Glen Canyon National Recreation Area
+----------------------------------------------------------
+| Extent: USA - Utah - Glen Canyon National Recreation Area
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_GLEN_CANYON_NATIONAL_RECREATION_AREA)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24083')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_GLEN_CANYON_NATIONAL_RECREATION_AREA)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24083')
+
+See code 24084 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Glen Canyon National Recreation Area (ft)
+---------------------------------------------------------------
+| Extent: USA - Utah - Glen Canyon National Recreation Area
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_GLEN_CANYON_NATIONAL_RECREATION_AREA_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24084')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_GLEN_CANYON_NATIONAL_RECREATION_AREA_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24084')
+
+See code 24083 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Great Salt Lake Desert
+--------------------------------------------
+| Extent: USA - Utah - Box Elder county west of approximately 112°35'W; Tooele county south and west of approximately 40°27'N, 112°36'W
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_GREAT_SALT_LAKE_DESERT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23635')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_GREAT_SALT_LAKE_DESERT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23635')
+
+See code 23636 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Great Salt Lake Desert (ft)
+-------------------------------------------------
+| Extent: USA - Utah - Box Elder county west of approximately 112°35'W; Tooele county south and west of approximately 40°27'N, 112°36'W
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_GREAT_SALT_LAKE_DESERT_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23636')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_GREAT_SALT_LAKE_DESERT_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23636')
+
+See code 23635 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Great Salt Lake Ecosystem
+-----------------------------------------------
+| Extent: USA - Utah - Great Salt Lake area
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_GREAT_SALT_LAKE_ECOSYSTEM)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24029')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_GREAT_SALT_LAKE_ECOSYSTEM)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24029')
+
+See code 24030 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Great Salt Lake Ecosystem (ft)
+----------------------------------------------------
+| Extent: USA - Utah - Great Salt Lake area
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_GREAT_SALT_LAKE_ECOSYSTEM_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24030')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_GREAT_SALT_LAKE_ECOSYSTEM_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24030')
+
+See code 24029 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Grouse Creek North
+----------------------------------------
+| Extent: USA - Utah - Grouse Creek North
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_GROUSE_CREEK_NORTH)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23657')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_GROUSE_CREEK_NORTH)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23657')
+
+See code 23658 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Grouse Creek North (ft)
+---------------------------------------------
+| Extent: USA - Utah - Grouse Creek North
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_GROUSE_CREEK_NORTH_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23658')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_GROUSE_CREEK_NORTH_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23658')
+
+See code 23657 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Grouse Creek South
+----------------------------------------
+| Extent: USA - Utah - Grouse Creek South
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_GROUSE_CREEK_SOUTH)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23659')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_GROUSE_CREEK_SOUTH)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23659')
+
+See code 23660 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Grouse Creek South (ft)
+---------------------------------------------
+| Extent: USA - Utah - Grouse Creek South
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_GROUSE_CREEK_SOUTH_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23660')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_GROUSE_CREEK_SOUTH_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23660')
+
+See code 23659 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Interstate 70 Cove Fort-Clear Creek Road
+--------------------------------------------------------------
+| Extent: USA - Utah - Interstate 70 Cove Fort-Clear Creek Road
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_COVE_FORT_CLEAR_CREEK_ROAD)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24033')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_COVE_FORT_CLEAR_CREEK_ROAD)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24033')
+
+See code 24034 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Interstate 70 Cove Fort-Clear Creek Road (ft)
+-------------------------------------------------------------------
+| Extent: USA - Utah - Interstate 70 Cove Fort-Clear Creek Road
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_COVE_FORT_CLEAR_CREEK_ROAD_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24034')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_COVE_FORT_CLEAR_CREEK_ROAD_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24034')
+
+See code 24033 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Interstate 70 Floy-State Line
+---------------------------------------------------
+| Extent: USA - Utah - Interstate 70 Floy-State Line
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_FLOY_STATE_LINE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24027')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_FLOY_STATE_LINE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24027')
+
+See code 24028 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Interstate 70 Floy-State Line (ft)
+--------------------------------------------------------
+| Extent: USA - Utah - Interstate 70 Floy-State Line
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_FLOY_STATE_LINE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24028')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_FLOY_STATE_LINE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24028')
+
+See code 24027 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Interstate 70 Gooseberry Road-Summit
+----------------------------------------------------------
+| Extent: USA - Utah - Interstate 70 Gooseberry Road-Summit
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_GOOSEBERRY_ROAD_SUMMIT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24023')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_GOOSEBERRY_ROAD_SUMMIT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24023')
+
+See code 24024 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Interstate 70 Gooseberry Road-Summit (ft)
+---------------------------------------------------------------
+| Extent: USA - Utah - Interstate 70 Gooseberry Road-Summit
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_GOOSEBERRY_ROAD_SUMMIT_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24024')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_GOOSEBERRY_ROAD_SUMMIT_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24024')
+
+See code 24023 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Interstate 70 San Rafael Swell
+----------------------------------------------------
+| Extent: USA - Utah - Interstate 70 San Rafael Swell
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_SAN_RAFAEL_SWELL)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24025')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_SAN_RAFAEL_SWELL)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24025')
+
+See code 24026 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Interstate 70 San Rafael Swell (ft)
+---------------------------------------------------------
+| Extent: USA - Utah - Interstate 70 San Rafael Swell
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_SAN_RAFAEL_SWELL_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24026')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_SAN_RAFAEL_SWELL_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24026')
+
+See code 24025 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Interstate 70 Summit-Last Chance Road
+-----------------------------------------------------------
+| Extent: USA - Utah - Interstate 70 Summit-Last Chance Road
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_SUMMIT_LAST_CHANCE_ROAD)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24043')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_SUMMIT_LAST_CHANCE_ROAD)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24043')
+
+See code 24044 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Interstate 70 Summit-Last Chance Road (ft)
+----------------------------------------------------------------
+| Extent: USA - Utah - Interstate 70 Summit-Last Chance Road
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_SUMMIT_LAST_CHANCE_ROAD_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24044')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_70_SUMMIT_LAST_CHANCE_ROAD_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24044')
+
+See code 24043 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Interstate 80 Park City-Silver Creek-US40
+---------------------------------------------------------------
+| Extent: USA - Utah - Interstate 80 Park City-Silver Creek-US40
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_80_PARK_CITY_SILVER_CREEK_US40)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23723')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_80_PARK_CITY_SILVER_CREEK_US40)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23723')
+
+See code 23724 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Interstate 80 Park City-Silver Creek-US40 (ft)
+--------------------------------------------------------------------
+| Extent: USA - Utah - Interstate 80 Park City-Silver Creek-US40
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_80_PARK_CITY_SILVER_CREEK_US40_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23724')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_80_PARK_CITY_SILVER_CREEK_US40_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23724')
+
+See code 23723 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Interstate 80 Parleys Canyon Upper
+--------------------------------------------------------
+| Extent: USA - Utah - Interstate 80 Parleys Canyon Upper
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_80_PARLEYS_CANYON_UPPER)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23695')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_80_PARLEYS_CANYON_UPPER)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23695')
+
+See code 23696 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Interstate 80 Parleys Canyon Upper (ft)
+-------------------------------------------------------------
+| Extent: USA - Utah - Interstate 80 Parleys Canyon Upper
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_80_PARLEYS_CANYON_UPPER_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23696')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_80_PARLEYS_CANYON_UPPER_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23696')
+
+See code 23695 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Interstate 80 Wendover
+--------------------------------------------
+| Extent: USA - Utah - Interstate 80 Wendover
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_80_WENDOVER)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23689')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_80_WENDOVER)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23689')
+
+See code 23690 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Interstate 80 Wendover (ft)
+-------------------------------------------------
+| Extent: USA - Utah - Interstate 80 Wendover
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_80_WENDOVER_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23690')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_80_WENDOVER_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23690')
+
+See code 23689 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Interstate 84 Morgan-Croydon
+--------------------------------------------------
+| Extent: USA - Utah - Interstate 84 Morgan-Croydon
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_84_MORGAN_CROYDON)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23687')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_84_MORGAN_CROYDON)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23687')
+
+See code 23688 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Interstate 84 Morgan-Croydon (ft)
+-------------------------------------------------------
+| Extent: USA - Utah - Interstate 84 Morgan-Croydon
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_84_MORGAN_CROYDON_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23688')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_84_MORGAN_CROYDON_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23688')
+
+See code 23687 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Interstate 84 Rattlesnake Pass-Howell
+-----------------------------------------------------------
+| Extent: USA - Utah - Interstate 84 Rattlesnake Pass-Howell
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_84_RATTLESNAKE_PASS_HOWELL)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23663')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_84_RATTLESNAKE_PASS_HOWELL)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23663')
+
+See code 23664 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Interstate 84 Rattlesnake Pass-Howell (ft)
+----------------------------------------------------------------
+| Extent: USA - Utah - Interstate 84 Rattlesnake Pass-Howell
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_84_RATTLESNAKE_PASS_HOWELL_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23664')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_INTERSTATE_84_RATTLESNAKE_PASS_HOWELL_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23664')
+
+See code 23663 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Junction Hills-Beaver Dam
+-----------------------------------------------
+| Extent: USA - Utah - Junction Hills-Beaver Dam
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_JUNCTION_HILLS_BEAVER_DAM)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23677')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_JUNCTION_HILLS_BEAVER_DAM)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23677')
+
+See code 23678 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Junction Hills-Beaver Dam (ft)
+----------------------------------------------------
+| Extent: USA - Utah - Junction Hills-Beaver Dam
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_JUNCTION_HILLS_BEAVER_DAM_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23678')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_JUNCTION_HILLS_BEAVER_DAM_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23678')
+
+See code 23677 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Manti La Sal-Fishlake
+-------------------------------------------
+| Extent: USA - Utah - counties of Sanpete; Sevier. Juab county east of a line from approximately 39°37'N, 112°05'W to approximately 39°47'N, 112°12'W; Millard county east of approximately 112°12'W
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_MANTI_LA_SAL_FISHLAKE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23645')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_MANTI_LA_SAL_FISHLAKE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23645')
+
+See code 23646 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Manti La Sal-Fishlake (ft)
+------------------------------------------------
+| Extent: USA - Utah - counties of Sanpete; Sevier. Juab county east of a line from approximately 39°37'N, 112°05'W to approximately 39°47'N, 112°12'W; Millard county east of approximately 112°12'W
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_MANTI_LA_SAL_FISHLAKE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23646')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_MANTI_LA_SAL_FISHLAKE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23646')
+
+See code 23645 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR10 Moore-Huntington
+-------------------------------------------
+| Extent: USA - Utah - SR10 Moore-Huntington
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR10_MOORE_HUNTINGTON)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24021')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR10_MOORE_HUNTINGTON)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24021')
+
+See code 24022 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR10 Moore-Huntington (ft)
+------------------------------------------------
+| Extent: USA - Utah - SR10 Moore-Huntington
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR10_MOORE_HUNTINGTON_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24022')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR10_MOORE_HUNTINGTON_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24022')
+
+See code 24021 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR101 Left Hand Fork Road-Richards Hollow
+---------------------------------------------------------------
+| Extent: USA - Utah - SR101 Left Hand Fork Road-Richards Hollow
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR101_LEFT_HAND_FORK_ROAD_RICHARDS_HOLLOW)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23673')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR101_LEFT_HAND_FORK_ROAD_RICHARDS_HOLLOW)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23673')
+
+See code 23674 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR101 Left Hand Fork Road-Richards Hollow (ft)
+--------------------------------------------------------------------
+| Extent: USA - Utah - SR101 Left Hand Fork Road-Richards Hollow
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR101_LEFT_HAND_FORK_ROAD_RICHARDS_HOLLOW_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23674')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR101_LEFT_HAND_FORK_ROAD_RICHARDS_HOLLOW_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23674')
+
+See code 23673 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR12 Boulder-Roundup Flat Summit
+------------------------------------------------------
+| Extent: USA - Utah - SR12 Boulder-Roundup Flat Summit
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR12_BOULDER_ROUNDUP_FLAT_SUMMIT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24059')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR12_BOULDER_ROUNDUP_FLAT_SUMMIT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24059')
+
+See code 24060 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR12 Boulder-Roundup Flat Summit (ft)
+-----------------------------------------------------------
+| Extent: USA - Utah - SR12 Boulder-Roundup Flat Summit
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR12_BOULDER_ROUNDUP_FLAT_SUMMIT_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24060')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR12_BOULDER_ROUNDUP_FLAT_SUMMIT_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24060')
+
+See code 24059 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR12 Carcass Creek-Grover
+-----------------------------------------------
+| Extent: USA - Utah - SR12 Carcass Creek-Grover
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR12_CARCASS_CREEK_GROVER)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24057')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR12_CARCASS_CREEK_GROVER)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24057')
+
+See code 24058 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR12 Carcass Creek-Grover (ft)
+----------------------------------------------------
+| Extent: USA - Utah - SR12 Carcass Creek-Grover
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR12_CARCASS_CREEK_GROVER_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24058')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR12_CARCASS_CREEK_GROVER_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24058')
+
+See code 24057 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR12 Dry Creek-Henrieville Creek
+------------------------------------------------------
+| Extent: USA - Utah - SR12 Dry Creek-Henrieville Creek
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR12_DRY_CREEK_HENRIEVILLE_CREEK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24077')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR12_DRY_CREEK_HENRIEVILLE_CREEK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24077')
+
+See code 24078 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR12 Dry Creek-Henrieville Creek (ft)
+-----------------------------------------------------------
+| Extent: USA - Utah - SR12 Dry Creek-Henrieville Creek
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR12_DRY_CREEK_HENRIEVILLE_CREEK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24078')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR12_DRY_CREEK_HENRIEVILLE_CREEK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24078')
+
+See code 24077 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR12 Paria Hollow-Lincoln Flat
+----------------------------------------------------
+| Extent: USA - Utah - SR12 Paria Hollow-Lincoln Flat
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR12_PARIA_HOLLOW_LINCOLN_FLAT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24081')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR12_PARIA_HOLLOW_LINCOLN_FLAT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24081')
+
+See code 24082 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR12 Paria Hollow-Lincoln Flat (ft)
+---------------------------------------------------------
+| Extent: USA - Utah - SR12 Paria Hollow-Lincoln Flat
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR12_PARIA_HOLLOW_LINCOLN_FLAT_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24082')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR12_PARIA_HOLLOW_LINCOLN_FLAT_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24082')
+
+See code 24081 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR12 Roundup Flat Summit-Happy Valley Road
+----------------------------------------------------------------
+| Extent: USA - Utah - SR12 Roundup Flat Summit-Happy Valley Road
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR12_ROUNDUP_FLAT_SUMMIT_HAPPY_VALLEY_ROAD)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24079')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR12_ROUNDUP_FLAT_SUMMIT_HAPPY_VALLEY_ROAD)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24079')
+
+See code 24080 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR12 Roundup Flat Summit-Happy Valley Road (ft)
+---------------------------------------------------------------------
+| Extent: USA - Utah - SR12 Roundup Flat Summit-Happy Valley Road
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR12_ROUNDUP_FLAT_SUMMIT_HAPPY_VALLEY_ROAD_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24080')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR12_ROUNDUP_FLAT_SUMMIT_HAPPY_VALLEY_ROAD_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24080')
+
+See code 24079 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR121 Whiterocks
+--------------------------------------
+| Extent: USA - Utah - SR121 Whiterocks
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR121_WHITEROCKS)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23875')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR121_WHITEROCKS)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23875')
+
+See code 23876 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR121 Whiterocks (ft)
+-------------------------------------------
+| Extent: USA - Utah - SR121 Whiterocks
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR121_WHITEROCKS_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23876')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR121_WHITEROCKS_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23876')
+
+See code 23875 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR150 Lost Creek Lake-Bald Mountain Pass
+--------------------------------------------------------------
+| Extent: USA - Utah - SR150 Lost Creek Lake-Bald Mountain Pass
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR150_LOST_CREEK_LAKE_BALD_MOUNTAIN_PASS)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23727')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR150_LOST_CREEK_LAKE_BALD_MOUNTAIN_PASS)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23727')
+
+See code 23728 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR150 Lost Creek Lake-Bald Mountain Pass (ft)
+-------------------------------------------------------------------
+| Extent: USA - Utah - SR150 Lost Creek Lake-Bald Mountain Pass
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR150_LOST_CREEK_LAKE_BALD_MOUNTAIN_PASS_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23728')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR150_LOST_CREEK_LAKE_BALD_MOUNTAIN_PASS_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23728')
+
+See code 23727 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR150 Mirror Lake
+---------------------------------------
+| Extent: USA - Utah - SR150 Mirror Lake
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR150_MIRROR_LAKE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23789')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR150_MIRROR_LAKE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23789')
+
+See code 23790 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR150 Mirror Lake (ft)
+--------------------------------------------
+| Extent: USA - Utah - SR150 Mirror Lake
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR150_MIRROR_LAKE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23790')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR150_MIRROR_LAKE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23790')
+
+See code 23789 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR150 North Slope
+---------------------------------------
+| Extent: USA - Utah - SR150 North Slope
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR150_NORTH_SLOPE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23763')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR150_NORTH_SLOPE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23763')
+
+See code 23764 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR150 North Slope (ft)
+--------------------------------------------
+| Extent: USA - Utah - SR150 North Slope
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR150_NORTH_SLOPE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23764')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR150_NORTH_SLOPE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23764')
+
+See code 23763 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR150 Samak-Soapstone Basin Road
+------------------------------------------------------
+| Extent: USA - Utah - SR150 Samak-Soapstone Basin Road
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR150_SAMAK_SOAPSTONE_BASIN_ROAD)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23725')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR150_SAMAK_SOAPSTONE_BASIN_ROAD)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23725')
+
+See code 23726 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR150 Samak-Soapstone Basin Road (ft)
+-----------------------------------------------------------
+| Extent: USA - Utah - SR150 Samak-Soapstone Basin Road
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR150_SAMAK_SOAPSTONE_BASIN_ROAD_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23726')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR150_SAMAK_SOAPSTONE_BASIN_ROAD_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23726')
+
+See code 23725 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR150 Spring Canyon-Lost Creek Lake
+---------------------------------------------------------
+| Extent: USA - Utah - SR150 Spring Canyon-Lost Creek Lake
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR150_SPRING_CANYON_LOST_CREEK_LAKE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23761')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR150_SPRING_CANYON_LOST_CREEK_LAKE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23761')
+
+See code 23762 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR150 Spring Canyon-Lost Creek Lake (ft)
+--------------------------------------------------------------
+| Extent: USA - Utah - SR150 Spring Canyon-Lost Creek Lake
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR150_SPRING_CANYON_LOST_CREEK_LAKE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23762')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR150_SPRING_CANYON_LOST_CREEK_LAKE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23762')
+
+See code 23761 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR162 US163-Bluff-Aneth
+---------------------------------------------
+| Extent: USA - Utah - SR162 US163-Bluff-Aneth
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR162_US163_BLUFF_ANETH)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24095')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR162_US163_BLUFF_ANETH)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24095')
+
+See code 24096 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR162 US163-Bluff-Aneth (ft)
+--------------------------------------------------
+| Extent: USA - Utah - SR162 US163-Bluff-Aneth
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR162_US163_BLUFF_ANETH_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24096')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR162_US163_BLUFF_ANETH_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24096')
+
+See code 24095 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR167 Trappers Loop North-South
+-----------------------------------------------------
+| Extent: USA - Utah - SR167 Trappers Loop North-South
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR167_TRAPPERS_LOOP_NORTH_SOUTH)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23685')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR167_TRAPPERS_LOOP_NORTH_SOUTH)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23685')
+
+See code 23686 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR167 Trappers Loop North-South (ft)
+----------------------------------------------------------
+| Extent: USA - Utah - SR167 Trappers Loop North-South
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR167_TRAPPERS_LOOP_NORTH_SOUTH_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23686')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR167_TRAPPERS_LOOP_NORTH_SOUTH_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23686')
+
+See code 23685 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR18 Pine Valley
+--------------------------------------
+| Extent: USA - Utah - SR18 Pine Valley
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR18_PINE_VALLEY)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24065')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR18_PINE_VALLEY)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24065')
+
+See code 24066 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR18 Pine Valley (ft)
+-------------------------------------------
+| Extent: USA - Utah - SR18 Pine Valley
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR18_PINE_VALLEY_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24066')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR18_PINE_VALLEY_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24066')
+
+See code 24065 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR18 Santa Clara-Veyo
+-------------------------------------------
+| Extent: USA - Utah - SR18 Santa Clara-Veyo
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR18_SANTA_CLARA_VEYO)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24067')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR18_SANTA_CLARA_VEYO)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24067')
+
+See code 24068 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR18 Santa Clara-Veyo (ft)
+------------------------------------------------
+| Extent: USA - Utah - SR18 Santa Clara-Veyo
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR18_SANTA_CLARA_VEYO_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24068')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR18_SANTA_CLARA_VEYO_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24068')
+
+See code 24067 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR24 Caineville
+-------------------------------------
+| Extent: USA - Utah - SR24 Caineville
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_CAINEVILLE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24045')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_CAINEVILLE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24045')
+
+See code 24046 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR24 Caineville (ft)
+------------------------------------------
+| Extent: USA - Utah - SR24 Caineville
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_CAINEVILLE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24046')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_CAINEVILLE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24046')
+
+See code 24045 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR24 Fish Lake
+------------------------------------
+| Extent: USA - Utah - SR24 Fish Lake
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_FISH_LAKE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24041')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_FISH_LAKE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24041')
+
+See code 24042 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR24 Fish Lake (ft)
+-----------------------------------------
+| Extent: USA - Utah - SR24 Fish Lake
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_FISH_LAKE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24042')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_FISH_LAKE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24042')
+
+See code 24041 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR24 Hanksville
+-------------------------------------
+| Extent: USA - Utah - SR24 Hanksville
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_HANKSVILLE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24055')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_HANKSVILLE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24055')
+
+See code 24056 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR24 Hanksville (ft)
+------------------------------------------
+| Extent: USA - Utah - SR24 Hanksville
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_HANKSVILLE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24056')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_HANKSVILLE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24056')
+
+See code 24055 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR24 Loa-Bicknell
+---------------------------------------
+| Extent: USA - Utah - SR24 Loa-Bicknell
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_LOA_BICKNELL)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24051')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_LOA_BICKNELL)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24051')
+
+See code 24052 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR24 Loa-Bicknell (ft)
+--------------------------------------------
+| Extent: USA - Utah - SR24 Loa-Bicknell
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_LOA_BICKNELL_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24052')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_LOA_BICKNELL_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24052')
+
+See code 24051 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR24 Notom
+--------------------------------
+| Extent: USA - Utah - SR24 Notom
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_NOTOM)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24053')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_NOTOM)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24053')
+
+See code 24054 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR24 Notom (ft)
+-------------------------------------
+| Extent: USA - Utah - SR24 Notom
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_NOTOM_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24054')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_NOTOM_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24054')
+
+See code 24053 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR24 Plateau Valley
+-----------------------------------------
+| Extent: USA - Utah - SR24 Plateau Valley
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_PLATEAU_VALLEY)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24035')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_PLATEAU_VALLEY)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24035')
+
+See code 24036 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR24 Plateau Valley (ft)
+----------------------------------------------
+| Extent: USA - Utah - SR24 Plateau Valley
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_PLATEAU_VALLEY_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24036')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR24_PLATEAU_VALLEY_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24036')
+
+See code 24035 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR59 Hurricane-Hildale
+--------------------------------------------
+| Extent: USA - Utah - SR59 Hurricane-Hildale
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR59_HURRICANE_HILDALE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24097')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR59_HURRICANE_HILDALE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24097')
+
+See code 24098 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR59 Hurricane-Hildale (ft)
+-------------------------------------------------
+| Extent: USA - Utah - SR59 Hurricane-Hildale
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR59_HURRICANE_HILDALE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24098')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR59_HURRICANE_HILDALE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24098')
+
+See code 24097 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR87 Mountain Home
+----------------------------------------
+| Extent: USA - Utah - SR87 Mountain Home
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR87_MOUNTAIN_HOME)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23873')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR87_MOUNTAIN_HOME)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23873')
+
+See code 23874 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR87 Mountain Home (ft)
+---------------------------------------------
+| Extent: USA - Utah - SR87 Mountain Home
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR87_MOUNTAIN_HOME_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23874')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR87_MOUNTAIN_HOME_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23874')
+
+See code 23873 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR9 Virgin-Zion
+-------------------------------------
+| Extent: USA - Utah - SR9 Virgin-Zion
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR9_VIRGIN_ZION)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24069')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR9_VIRGIN_ZION)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24069')
+
+See code 24070 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR9 Virgin-Zion (ft)
+------------------------------------------
+| Extent: USA - Utah - SR9 Virgin-Zion
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR9_VIRGIN_ZION_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24070')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR9_VIRGIN_ZION_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24070')
+
+See code 24069 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah SR9 Zion-Mount Carmel
+-------------------------------------------
+| Extent: USA - Utah - SR9 Zion-Mount Carmel
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR9_ZION_MOUNT_CARMEL)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24071')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR9_ZION_MOUNT_CARMEL)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24071')
+
+See code 24072 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah SR9 Zion-Mount Carmel (ft)
+------------------------------------------------
+| Extent: USA - Utah - SR9 Zion-Mount Carmel
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR9_ZION_MOUNT_CARMEL_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24072')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SR9_ZION_MOUNT_CARMEL_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24072')
+
+See code 24071 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah San Rafael Swell
+--------------------------------------
+| Extent: USA - Utah - counties of Carbon; Emery; Grand
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SAN_RAFAEL_SWELL)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23647')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SAN_RAFAEL_SWELL)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23647')
+
+See code 23648 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah San Rafael Swell (ft)
+-------------------------------------------
+| Extent: USA - Utah - counties of Carbon; Emery; Grand
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SAN_RAFAEL_SWELL_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23648')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SAN_RAFAEL_SWELL_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23648')
+
+See code 23647 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Sevier Desert
+-----------------------------------
+| Extent: USA - Utah - Juab county west of a line from approximately 39°37'N, 112°05'W to approximately 39°47'N, 112°12'W; Millard county west of approximately 112°12'W
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SEVIER_DESERT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23643')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SEVIER_DESERT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23643')
+
+See code 23644 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Sevier Desert (ft)
+----------------------------------------
+| Extent: USA - Utah - Juab county west of a line from approximately 39°37'N, 112°05'W to approximately 39°47'N, 112°12'W; Millard county west of approximately 112°12'W
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SEVIER_DESERT_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23644')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SEVIER_DESERT_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23644')
+
+See code 23643 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Summit-Upper Bear River
+---------------------------------------------
+| Extent: USA - Utah - counties of Rich; Wasatch. Cache county east of approximately 111°42'W. Summit county west of approximately 111°05'W and south of approximately 40°48'N
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SUMMIT_UPPER_BEAR_RIVER)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23639')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SUMMIT_UPPER_BEAR_RIVER)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23639')
+
+See code 23640 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Summit-Upper Bear River (ft)
+--------------------------------------------------
+| Extent: USA - Utah - counties of Rich; Wasatch. Cache county east of approximately 111°42'W. Summit county west of approximately 111°05'W and south of approximately 40°48'N
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SUMMIT_UPPER_BEAR_RIVER_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23640')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_SUMMIT_UPPER_BEAR_RIVER_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23640')
+
+See code 23639 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Tooele-Rush-Cedar-Mountain View Corridor
+--------------------------------------------------------------
+| Extent: USA - Utah - Tooele-Rush-Cedar-Mountain View Corridor
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_TOOELE_RUSH_CEDAR_MOUNTAIN_VIEW_CORRIDOR)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23693')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_TOOELE_RUSH_CEDAR_MOUNTAIN_VIEW_CORRIDOR)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23693')
+
+See code 23694 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Tooele-Rush-Cedar-Mountain View Corridor (ft)
+-------------------------------------------------------------------
+| Extent: USA - Utah - Tooele-Rush-Cedar-Mountain View Corridor
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_TOOELE_RUSH_CEDAR_MOUNTAIN_VIEW_CORRIDOR_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23694')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_TOOELE_RUSH_CEDAR_MOUNTAIN_VIEW_CORRIDOR_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23694')
+
+See code 23693 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US163 Monument Pass
+-----------------------------------------
+| Extent: USA - Utah - US163 Monument Pass
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US163_MONUMENT_PASS)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24093')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US163_MONUMENT_PASS)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24093')
+
+See code 24094 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US163 Monument Pass (ft)
+----------------------------------------------
+| Extent: USA - Utah - US163 Monument Pass
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US163_MONUMENT_PASS_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24094')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US163_MONUMENT_PASS_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24094')
+
+See code 24093 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US191 Blanding-SR95
+-----------------------------------------
+| Extent: USA - Utah - US191 Blanding-SR95
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_BLANDING_SR95)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24087')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_BLANDING_SR95)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24087')
+
+See code 24088 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US191 Blanding-SR95 (ft)
+----------------------------------------------
+| Extent: USA - Utah - US191 Blanding-SR95
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_BLANDING_SR95_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24088')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_BLANDING_SR95_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24088')
+
+See code 24087 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US191 Canyon Rim-Limestone Road
+-----------------------------------------------------
+| Extent: USA - Utah - US191 Canyon Rim-Limestone Road
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_CANYON_RIM_LIMESTONE_ROAD)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23817')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_CANYON_RIM_LIMESTONE_ROAD)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23817')
+
+See code 23818 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US191 Canyon Rim-Limestone Road (ft)
+----------------------------------------------------------
+| Extent: USA - Utah - US191 Canyon Rim-Limestone Road
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_CANYON_RIM_LIMESTONE_ROAD_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23818')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_CANYON_RIM_LIMESTONE_ROAD_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23818')
+
+See code 23817 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US191 Emma Park-Bad Lands Cliffs
+------------------------------------------------------
+| Extent: USA - Utah - US191 Emma Park-Bad Lands Cliffs
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_EMMA_PARK_BAD_LANDS_CLIFFS)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24013')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_EMMA_PARK_BAD_LANDS_CLIFFS)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24013')
+
+See code 24014 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US191 Emma Park-Bad Lands Cliffs (ft)
+-----------------------------------------------------------
+| Extent: USA - Utah - US191 Emma Park-Bad Lands Cliffs
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_EMMA_PARK_BAD_LANDS_CLIFFS_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24014')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_EMMA_PARK_BAD_LANDS_CLIFFS_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24014')
+
+See code 24013 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US191 Grass Hollow-Right Fork-Indian Hollow
+-----------------------------------------------------------------
+| Extent: USA - Utah - US191 Grass Hollow-Right Fork-Indian Hollow
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_GRASS_HOLLOW_RIGHT_FORK_INDIAN_HOLLOW)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24003')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_GRASS_HOLLOW_RIGHT_FORK_INDIAN_HOLLOW)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24003')
+
+See code 24004 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US191 Grass Hollow-Right Fork-Indian Hollow (ft)
+----------------------------------------------------------------------
+| Extent: USA - Utah - US191 Grass Hollow-Right Fork-Indian Hollow
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_GRASS_HOLLOW_RIGHT_FORK_INDIAN_HOLLOW_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24004')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_GRASS_HOLLOW_RIGHT_FORK_INDIAN_HOLLOW_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24004')
+
+See code 24003 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US191 Limestone Road-US44
+-----------------------------------------------
+| Extent: USA - Utah - US191 Limestone Road-US44
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_LIMESTONE_ROAD_US44)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23809')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_LIMESTONE_ROAD_US44)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23809')
+
+See code 23810 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US191 Limestone Road-US44 (ft)
+----------------------------------------------------
+| Extent: USA - Utah - US191 Limestone Road-US44
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_LIMESTONE_ROAD_US44_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23810')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_LIMESTONE_ROAD_US44_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23810')
+
+See code 23809 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US191 Stein Draw-Canyon Rim
+-------------------------------------------------
+| Extent: USA - Utah - US191 Stein Draw-Canyon Rim
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_STEIN_DRAW_CANYON_RIM)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23925')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_STEIN_DRAW_CANYON_RIM)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23925')
+
+See code 23926 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US191 Stein Draw-Canyon Rim (ft)
+------------------------------------------------------
+| Extent: USA - Utah - US191 Stein Draw-Canyon Rim
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_STEIN_DRAW_CANYON_RIM_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23926')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US191_STEIN_DRAW_CANYON_RIM_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23926')
+
+See code 23925 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US30 Old Laketown Canyon-Northfork-Sage Creek
+-------------------------------------------------------------------
+| Extent: USA - Utah - US30 Old Laketown Canyon-Northfork-Sage Creek
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US30_OLD_LAKETOWN_CANYON_NORTHFORK_SAGE_CREEK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23669')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US30_OLD_LAKETOWN_CANYON_NORTHFORK_SAGE_CREEK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23669')
+
+See code 23670 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US30 Old Laketown Canyon-Northfork-Sage Creek (ft)
+------------------------------------------------------------------------
+| Extent: USA - Utah - US30 Old Laketown Canyon-Northfork-Sage Creek
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US30_OLD_LAKETOWN_CANYON_NORTHFORK_SAGE_CREEK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23670')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US30_OLD_LAKETOWN_CANYON_NORTHFORK_SAGE_CREEK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23670')
+
+See code 23669 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US30 Rossette
+-----------------------------------
+| Extent: USA - Utah - US30 Rossette
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US30_ROSSETTE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23661')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US30_ROSSETTE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23661')
+
+See code 23662 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US30 Rossette (ft)
+----------------------------------------
+| Extent: USA - Utah - US30 Rossette
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US30_ROSSETTE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23662')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US30_ROSSETTE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23662')
+
+See code 23661 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US39 Beaver Creek-County Line
+---------------------------------------------------
+| Extent: USA - Utah - US39 Beaver Creek-County Line
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US39_BEAVER_CREEK_COUNTY_LINE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23679')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US39_BEAVER_CREEK_COUNTY_LINE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23679')
+
+See code 23680 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US39 Beaver Creek-County Line (ft)
+--------------------------------------------------------
+| Extent: USA - Utah - US39 Beaver Creek-County Line
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US39_BEAVER_CREEK_COUNTY_LINE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23680')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US39_BEAVER_CREEK_COUNTY_LINE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23680')
+
+See code 23679 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US39 Curtis Creek-Birch Creek Reservoir
+-------------------------------------------------------------
+| Extent: USA - Utah - US39 Curtis Creek-Birch Creek Reservoir
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US39_CURTIS_CREEK_BIRCH_CREEK_RESERVOIR)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23681')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US39_CURTIS_CREEK_BIRCH_CREEK_RESERVOIR)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23681')
+
+See code 23682 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US39 Curtis Creek-Birch Creek Reservoir (ft)
+------------------------------------------------------------------
+| Extent: USA - Utah - US39 Curtis Creek-Birch Creek Reservoir
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US39_CURTIS_CREEK_BIRCH_CREEK_RESERVOIR_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23682')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US39_CURTIS_CREEK_BIRCH_CREEK_RESERVOIR_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23682')
+
+See code 23681 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US40 Strawberry Reservoir
+-----------------------------------------------
+| Extent: USA - Utah - US40 Strawberry Reservoir
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US40_STRAWBERRY_RESERVOIR)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23927')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US40_STRAWBERRY_RESERVOIR)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23927')
+
+See code 23928 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US40 Strawberry Reservoir (ft)
+----------------------------------------------------
+| Extent: USA - Utah - US40 Strawberry Reservoir
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US40_STRAWBERRY_RESERVOIR_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23928')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US40_STRAWBERRY_RESERVOIR_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23928')
+
+See code 23927 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US40 Vernal-State Line
+--------------------------------------------
+| Extent: USA - Utah - US40 Vernal-State Line
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US40_VERNAL_STATE_LINE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24005')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US40_VERNAL_STATE_LINE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24005')
+
+See code 24006 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US40 Vernal-State Line (ft)
+-------------------------------------------------
+| Extent: USA - Utah - US40 Vernal-State Line
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US40_VERNAL_STATE_LINE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24006')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US40_VERNAL_STATE_LINE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24006')
+
+See code 24005 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US46 La Sal
+---------------------------------
+| Extent: USA - Utah - US46 La Sal
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US46_LA_SAL)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24061')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US46_LA_SAL)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24061')
+
+See code 24062 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US46 La Sal (ft)
+--------------------------------------
+| Extent: USA - Utah - US46 La Sal
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US46_LA_SAL_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24062')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US46_LA_SAL_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24062')
+
+See code 24061 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US46 Old La Sal
+-------------------------------------
+| Extent: USA - Utah - US46 Old La Sal
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US46_OLD_LA_SAL)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24063')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US46_OLD_LA_SAL)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24063')
+
+See code 24064 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US46 Old La Sal (ft)
+------------------------------------------
+| Extent: USA - Utah - US46 Old La Sal
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US46_OLD_LA_SAL_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24064')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US46_OLD_LA_SAL_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24064')
+
+See code 24063 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US491 Monticello-State Line
+-------------------------------------------------
+| Extent: USA - Utah - US491 Monticello-State Line
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US491_MONTICELLO_STATE_LINE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24085')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US491_MONTICELLO_STATE_LINE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24085')
+
+See code 24086 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US491 Monticello-State Line (ft)
+------------------------------------------------------
+| Extent: USA - Utah - US491 Monticello-State Line
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US491_MONTICELLO_STATE_LINE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24086')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US491_MONTICELLO_STATE_LINE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24086')
+
+See code 24085 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US50 Salina-Scipio
+----------------------------------------
+| Extent: USA - Utah - US50 Salina-Scipio
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US50_SALINA_SCIPIO)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24019')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US50_SALINA_SCIPIO)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24019')
+
+See code 24020 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US50 Salina-Scipio (ft)
+---------------------------------------------
+| Extent: USA - Utah - US50 Salina-Scipio
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US50_SALINA_SCIPIO_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24020')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US50_SALINA_SCIPIO_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24020')
+
+See code 24019 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US6 King Cove-State Line
+----------------------------------------------
+| Extent: USA - Utah - US6 King Cove-State Line
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US6_KING_COVE_STATE_LINE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24017')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US6_KING_COVE_STATE_LINE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24017')
+
+See code 24018 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US6 King Cove-State Line (ft)
+---------------------------------------------------
+| Extent: USA - Utah - US6 King Cove-State Line
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US6_KING_COVE_STATE_LINE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24018')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US6_KING_COVE_STATE_LINE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24018')
+
+See code 24017 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US6 Price Canyon-US191
+--------------------------------------------
+| Extent: USA - Utah - US6 Price Canyon-US191
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US6_PRICE_CANYON_US191)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24011')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US6_PRICE_CANYON_US191)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24011')
+
+See code 24012 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US6 Price Canyon-US191 (ft)
+-------------------------------------------------
+| Extent: USA - Utah - US6 Price Canyon-US191
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US6_PRICE_CANYON_US191_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24012')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US6_PRICE_CANYON_US191_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24012')
+
+See code 24011 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US6 Soldier Summit-SR96
+---------------------------------------------
+| Extent: USA - Utah - US6 Soldier Summit-SR96
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US6_SOLDIER_SUMMIT_SR96)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24009')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US6_SOLDIER_SUMMIT_SR96)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24009')
+
+See code 24010 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US6 Soldier Summit-SR96 (ft)
+--------------------------------------------------
+| Extent: USA - Utah - US6 Soldier Summit-SR96
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US6_SOLDIER_SUMMIT_SR96_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24010')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US6_SOLDIER_SUMMIT_SR96_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24010')
+
+See code 24009 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US6 Wellington-Woodside
+---------------------------------------------
+| Extent: USA - Utah - US6 Wellington-Woodside
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US6_WELLINGTON_WOODSIDE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24015')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US6_WELLINGTON_WOODSIDE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24015')
+
+See code 24016 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US6 Wellington-Woodside (ft)
+--------------------------------------------------
+| Extent: USA - Utah - US6 Wellington-Woodside
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US6_WELLINGTON_WOODSIDE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24016')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US6_WELLINGTON_WOODSIDE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24016')
+
+See code 24015 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US63 Bryce Canyon National Park
+-----------------------------------------------------
+| Extent: USA - Utah - US63 Bryce Canyon National Park
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US63_BRYCE_CANYON_NATIONAL_PARK)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24075')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US63_BRYCE_CANYON_NATIONAL_PARK)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24075')
+
+See code 24076 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US63 Bryce Canyon National Park (ft)
+----------------------------------------------------------
+| Extent: USA - Utah - US63 Bryce Canyon National Park
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US63_BRYCE_CANYON_NATIONAL_PARK_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24076')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US63_BRYCE_CANYON_NATIONAL_PARK_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24076')
+
+See code 24075 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US89 Big Water-Rimrocks
+---------------------------------------------
+| Extent: USA - Utah - US89 Big Water-Rimrocks
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_BIG_WATER_RIMROCKS)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24091')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_BIG_WATER_RIMROCKS)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24091')
+
+See code 24092 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US89 Big Water-Rimrocks (ft)
+--------------------------------------------------
+| Extent: USA - Utah - US89 Big Water-Rimrocks
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_BIG_WATER_RIMROCKS_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24092')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_BIG_WATER_RIMROCKS_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24092')
+
+See code 24091 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US89 Brigham City-Summit
+----------------------------------------------
+| Extent: USA - Utah - US89 Brigham City-Summit
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_BRIGHAM_CITY_SUMMIT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23675')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_BRIGHAM_CITY_SUMMIT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23675')
+
+See code 23676 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US89 Brigham City-Summit (ft)
+---------------------------------------------------
+| Extent: USA - Utah - US89 Brigham City-Summit
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_BRIGHAM_CITY_SUMMIT_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23676')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_BRIGHAM_CITY_SUMMIT_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23676')
+
+See code 23675 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US89 Fairview-Hilltop
+-------------------------------------------
+| Extent: USA - Utah - US89 Fairview-Hilltop
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_FAIRVIEW_HILLTOP)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24007')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_FAIRVIEW_HILLTOP)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24007')
+
+See code 24008 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US89 Fairview-Hilltop (ft)
+------------------------------------------------
+| Extent: USA - Utah - US89 Fairview-Hilltop
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_FAIRVIEW_HILLTOP_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24008')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_FAIRVIEW_HILLTOP_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24008')
+
+See code 24007 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US89 Jct 243-Lake View Drive
+--------------------------------------------------
+| Extent: USA - Utah - US89 Jct 243-Lake View Drive
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_JCT_243_LAKE_VIEW_DRIVE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23667')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_JCT_243_LAKE_VIEW_DRIVE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23667')
+
+See code 23668 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US89 Jct 243-Lake View Drive (ft)
+-------------------------------------------------------
+| Extent: USA - Utah - US89 Jct 243-Lake View Drive
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_JCT_243_LAKE_VIEW_DRIVE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23668')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_JCT_243_LAKE_VIEW_DRIVE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23668')
+
+See code 23667 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US89 Logan Canyon-Wood Camp Hollow
+--------------------------------------------------------
+| Extent: USA - Utah - US89 Logan Canyon-Wood Camp Hollow
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_LOGAN_CANYON_WOOD_CAMP_HOLLOW)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23671')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_LOGAN_CANYON_WOOD_CAMP_HOLLOW)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23671')
+
+See code 23672 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US89 Logan Canyon-Wood Camp Hollow (ft)
+-------------------------------------------------------------
+| Extent: USA - Utah - US89 Logan Canyon-Wood Camp Hollow
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_LOGAN_CANYON_WOOD_CAMP_HOLLOW_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23672')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_LOGAN_CANYON_WOOD_CAMP_HOLLOW_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23672')
+
+See code 23671 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US89 Mount Carmel Jct-Long Valley Jct
+-----------------------------------------------------------
+| Extent: USA - Utah - US89 Mount Carmel Jct-Long Valley Jct
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_MOUNT_CARMEL_JCT_LONG_VALLEY_JCT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24073')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_MOUNT_CARMEL_JCT_LONG_VALLEY_JCT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24073')
+
+See code 24074 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US89 Mount Carmel Jct-Long Valley Jct (ft)
+----------------------------------------------------------------
+| Extent: USA - Utah - US89 Mount Carmel Jct-Long Valley Jct
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_MOUNT_CARMEL_JCT_LONG_VALLEY_JCT_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24074')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_MOUNT_CARMEL_JCT_LONG_VALLEY_JCT_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24074')
+
+See code 24073 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US89 Spry-Thompsonville
+---------------------------------------------
+| Extent: USA - Utah - US89 Spry-Thompsonville
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_SPRY_THOMPSONVILLE)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24049')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_SPRY_THOMPSONVILLE)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24049')
+
+See code 24050 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US89 Spry-Thompsonville (ft)
+--------------------------------------------------
+| Extent: USA - Utah - US89 Spry-Thompsonville
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_SPRY_THOMPSONVILLE_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24050')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_SPRY_THOMPSONVILLE_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24050')
+
+See code 24049 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US89 Telegraph Flats
+------------------------------------------
+| Extent: USA - Utah - US89 Telegraph Flats
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_TELEGRAPH_FLATS)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24089')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_TELEGRAPH_FLATS)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24089')
+
+See code 24090 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US89 Telegraph Flats (ft)
+-----------------------------------------------
+| Extent: USA - Utah - US89 Telegraph Flats
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_TELEGRAPH_FLATS_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::24090')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_TELEGRAPH_FLATS_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::24090')
+
+See code 24089 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah US89 Tony Grove-Franklin Basin Road
+---------------------------------------------------------
+| Extent: USA - Utah - US89 Tony Grove-Franklin Basin Road
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_TONY_GROVE_FRANKLIN_BASIN_ROAD)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23665')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_TONY_GROVE_FRANKLIN_BASIN_ROAD)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23665')
+
+See code 23666 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah US89 Tony Grove-Franklin Basin Road (ft)
+--------------------------------------------------------------
+| Extent: USA - Utah - US89 Tony Grove-Franklin Basin Road
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_TONY_GROVE_FRANKLIN_BASIN_ROAD_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23666')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_US89_TONY_GROVE_FRANKLIN_BASIN_ROAD_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23666')
+
+See code 23665 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Uinta
+---------------------------
+| Extent: USA - Utah - counties of Daggett; Duchesne; Uintah. Summit county east of approximately 111°05'W and north of approximately 40°48'N
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_UINTA)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23641')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_UINTA)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23641')
+
+See code 23642 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Uinta (ft)
+--------------------------------
+| Extent: USA - Utah - counties of Daggett; Duchesne; Uintah. Summit county east of approximately 111°05'W and north of approximately 40°48'N
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_UINTA_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23642')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_UINTA_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23642')
+
+See code 23641 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Wasatch Front
+-----------------------------------
+| Extent: USA - Utah - counties of Davis; Morgan; Salt Lake; Utah; Weber. Box Elder county east of approximately 112°35'W; Cache county west of approximately 111°42'W; Tooele county north and east of approximately 40°27'N, 112°36'W
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_WASATCH_FRONT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23637')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_WASATCH_FRONT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23637')
+
+See code 23638 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Wasatch Front (ft)
+----------------------------------------
+| Extent: USA - Utah - counties of Davis; Morgan; Salt Lake; Utah; Weber. Box Elder county east of approximately 112°35'W; Cache county west of approximately 111°42'W; Tooele county north and east of approximately 40°27'N, 112°36'W
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_WASATCH_FRONT_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23638')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_WASATCH_FRONT_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23638')
+
+See code 23637 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Wasatch Front Benches and Canyons
+-------------------------------------------------------
+| Extent: USA - Utah - Wasatch Front Benches and Canyons
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_WASATCH_FRONT_BENCHES_AND_CANYONS)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23683')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_WASATCH_FRONT_BENCHES_AND_CANYONS)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23683')
+
+See code 23684 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Wasatch Front Benches and Canyons (ft)
+------------------------------------------------------------
+| Extent: USA - Utah - Wasatch Front Benches and Canyons
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_WASATCH_FRONT_BENCHES_AND_CANYONS_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23684')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_WASATCH_FRONT_BENCHES_AND_CANYONS_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23684')
+
+See code 23683 for equivalent CRS in meters.
+
+NATRF2022e2020 / Utah Washington
+--------------------------------
+| Extent: USA - Utah - Washington county
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_WASHINGTON)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23653')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_WASHINGTON)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23653')
+
+See code 23654 for equivalent CRS in (international) feet.
+
+NATRF2022e2020 / Utah Washington (ft)
+-------------------------------------
+| Extent: USA - Utah - Washington county
+
+.. code-block:: php
+
+    Projected::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_WASHINGTON_FT)
+    Projected::fromSRID('urn:ogc:def:crs:EPSG::23654')
+    CoordinateReferenceSystem::fromSRID(Projected::EPSG_NATRF2022E2020_UTAH_WASHINGTON_FT)
+    CoordinateReferenceSystem::fromSRID('urn:ogc:def:crs:EPSG::23654')
+
+See code 23653 for equivalent CRS in meters.
 
 NATRF2022e2020 / Vermont
 ------------------------

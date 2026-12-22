@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6577",
+    "title": "North America/USA - Utah - US40 Strawberry Reservoir",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.41, 39.949999999999996], [-110.87, 39.949999999999996], [-110.87, 40.51], [-111.41, 40.51], [-111.41, 39.949999999999996]
+        ]
+    ]
+}

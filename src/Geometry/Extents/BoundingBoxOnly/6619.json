@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6619",
+    "title": "North America/USA - Utah - US163 Monument Pass",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-110.25999999999999, 36.89], [-109.9, 36.89], [-109.9, 37.38], [-110.25999999999999, 37.38], [-110.25999999999999, 36.89]
+        ]
+    ]
+}

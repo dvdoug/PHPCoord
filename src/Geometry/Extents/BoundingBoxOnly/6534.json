@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6534",
+    "title": "North America/USA - Utah - Summit-Upper Bear River",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.83999999999999, 39.79], [-110.78, 39.79], [-110.78, 42.11], [-111.83999999999999, 42.11], [-111.83999999999999, 39.79]
+        ]
+    ]
+}

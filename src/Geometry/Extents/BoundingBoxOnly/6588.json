@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6588",
+    "title": "North America/USA - Utah - Interstate 70 Gooseberry Road-Summit",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.91999999999999, 38.699999999999996], [-111.36, 38.699999999999996], [-111.36, 39.06], [-111.91999999999999, 39.06], [-111.91999999999999, 38.699999999999996]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6081",
+    "title": "North America/USA - Arizona - Casa Grande",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-112.64999999999999, 32.4], [-110.65, 32.4], [-110.65, 33.96], [-112.64999999999999, 33.96], [-112.64999999999999, 32.4]
+        ]
+    ]
+}

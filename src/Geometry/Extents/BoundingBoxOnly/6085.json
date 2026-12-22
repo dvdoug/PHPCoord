@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6085",
+    "title": "North America/USA - Arizona - Colorado River",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-114.86, 32.92], [-113.23, 32.92], [-113.23, 36.300000000000004], [-114.86, 36.300000000000004], [-114.86, 32.92]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6127",
+    "title": "North America/USA - Arizona - Grand Canyon Page-Little Colorado River",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-112.1, 36.08], [-111.37, 36.08], [-111.37, 37.050000000000004], [-112.1, 37.050000000000004], [-112.1, 36.08]
+        ]
+    ]
+}

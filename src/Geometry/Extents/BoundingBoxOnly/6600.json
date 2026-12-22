@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6600",
+    "title": "North America/USA - Utah - SR24 Hanksville",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.03, 38.11], [-110.53, 38.11], [-110.53, 38.68], [-111.03, 38.68], [-111.03, 38.11]
+        ]
+    ]
+}

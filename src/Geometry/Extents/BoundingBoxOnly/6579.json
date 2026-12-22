@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6579",
+    "title": "North America/USA - Utah - US40 Vernal-State Line",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-109.83, 39.9], [-108.95, 39.9], [-108.95, 40.58], [-109.83, 40.58], [-109.83, 39.9]
+        ]
+    ]
+}

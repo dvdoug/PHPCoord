@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6533",
+    "title": "North America/USA - Utah - Wasatch Front",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-112.74, 39.67], [-110.75, 39.67], [-110.75, 42.11], [-112.74, 42.11], [-112.74, 39.67]
+        ]
+    ]
+}

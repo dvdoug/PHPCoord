@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6617",
+    "title": "North America/USA - Utah - US89 Telegraph Flats",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-112.39999999999999, 36.9], [-111.87, 36.9], [-111.87, 37.36], [-112.39999999999999, 37.36], [-112.39999999999999, 36.9]
+        ]
+    ]
+}

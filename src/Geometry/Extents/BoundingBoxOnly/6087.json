@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6087",
+    "title": "North America/USA - Arizona - Cordes Junction",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-112.3, 34.15], [-111.59, 34.15], [-111.59, 34.67], [-112.3, 34.67], [-112.3, 34.15]
+        ]
+    ]
+}

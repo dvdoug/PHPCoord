@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6089",
+    "title": "North America/USA - Arizona - Dolan Springs",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-114.77, 34.87], [-113.61, 34.87], [-113.61, 36.18], [-114.77, 36.18], [-114.77, 34.87]
+        ]
+    ]
+}

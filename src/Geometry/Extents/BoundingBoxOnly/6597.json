@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6597",
+    "title": "North America/USA - Utah - US89 Spry-Thompsonville",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-112.66, 37.65], [-111.74000000000001, 37.65], [-111.74000000000001, 38.58], [-112.66, 38.58], [-112.66, 37.65]
+        ]
+    ]
+}

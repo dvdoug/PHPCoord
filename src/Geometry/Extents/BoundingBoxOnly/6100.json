@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6100",
+    "title": "North America/USA - Arizona - Littlefield",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-114.16, 36.58], [-113.2, 36.58], [-113.2, 37.11], [-114.16, 37.11], [-114.16, 36.58]
+        ]
+    ]
+}

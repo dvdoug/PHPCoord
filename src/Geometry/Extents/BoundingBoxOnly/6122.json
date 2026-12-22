@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6122",
+    "title": "North America/USA - Arizona - Highway 386 Kitt Peak",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.75, 31.82], [-111.43, 31.82], [-111.43, 32.15], [-111.75, 32.15], [-111.75, 31.82]
+        ]
+    ]
+}

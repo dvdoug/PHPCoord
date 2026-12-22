@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6096",
+    "title": "North America/USA - Arizona - House Rock",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-112.47, 36.24], [-111.47, 36.24], [-111.47, 37.11], [-112.47, 37.11], [-112.47, 36.24]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6556",
+    "title": "North America/USA - Utah - Wasatch Front Benches and Canyons",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-112.13, 40.29], [-111.5, 40.29], [-111.5, 41.51], [-112.13, 41.51], [-112.13, 40.29]
+        ]
+    ]
+}

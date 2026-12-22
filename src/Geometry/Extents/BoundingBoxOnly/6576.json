@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6576",
+    "title": "North America/USA - Utah - US191 Stein Draw-Canyon Rim",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-109.64999999999999, 40.43], [-109.22, 40.43], [-109.22, 40.75], [-109.64999999999999, 40.75], [-109.64999999999999, 40.43]
+        ]
+    ]
+}

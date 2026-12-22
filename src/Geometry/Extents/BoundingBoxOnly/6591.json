@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6591",
+    "title": "North America/USA - Utah - Great Salt Lake Ecosystem",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-113.28999999999999, 40.48], [-111.81, 40.48], [-111.81, 41.89], [-113.28999999999999, 41.89], [-113.28999999999999, 40.48]
+        ]
+    ]
+}
