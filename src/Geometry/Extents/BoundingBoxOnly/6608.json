@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6608",
+    "title": "North America/USA - Utah - SR9 Zion-Mount Carmel",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-113.08, 37.05], [-112.55000000000001, 37.05], [-112.55000000000001, 37.49], [-113.08, 37.49], [-113.08, 37.05]
+        ]
+    ]
+}

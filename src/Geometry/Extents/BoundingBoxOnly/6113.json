@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6113",
+    "title": "North America/USA - Arizona - Tucson",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.78, 31.32], [-110.34, 31.32], [-110.34, 32.620000000000005], [-111.78, 32.620000000000005], [-111.78, 31.32]
+        ]
+    ]
+}

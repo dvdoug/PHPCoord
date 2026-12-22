@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6088",
+    "title": "North America/USA - Arizona - Camp Verde-Cottonwood-Sedona",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-112.3, 34.15], [-111.56, 34.15], [-111.56, 35.14], [-112.3, 35.14], [-112.3, 34.15]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6120",
+    "title": "North America/USA - Arizona - Highway 366 Mt Graham Lower",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-109.94, 32.5], [-109.62, 32.5], [-109.62, 32.84], [-109.94, 32.84], [-109.94, 32.5]
+        ]
+    ]
+}

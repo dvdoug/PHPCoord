@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6571",
+    "title": "North America/USA - Utah - US191 Limestone Road-US44",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-109.97999999999999, 40.6], [-109.22, 40.6], [-109.22, 41.1], [-109.97999999999999, 41.1], [-109.97999999999999, 40.6]
+        ]
+    ]
+}

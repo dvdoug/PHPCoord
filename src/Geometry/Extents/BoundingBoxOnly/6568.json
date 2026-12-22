@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6568",
+    "title": "North America/USA - Utah - SR150 Mirror Lake",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111, 40.46], [-110.61, 40.46], [-110.61, 40.84], [-111, 40.84], [-111, 40.46]
+        ]
+    ]
+}

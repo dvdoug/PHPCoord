@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6136",
+    "title": "North America/USA - Arizona - Whiteriver",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-110.35, 33.67], [-109.73, 33.67], [-109.73, 34.17], [-110.35, 34.17], [-110.35, 33.67]
+        ]
+    ]
+}

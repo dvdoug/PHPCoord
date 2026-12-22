@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6084",
+    "title": "North America/USA - Arizona - Coconino County Center",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-113.41, 34.71], [-111.09, 34.71], [-111.09, 36.47], [-113.41, 36.47], [-113.41, 34.71]
+        ]
+    ]
+}

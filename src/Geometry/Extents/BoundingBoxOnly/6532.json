@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6532",
+    "title": "North America/USA - Utah - Great Salt Lake Desert",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-114.14999999999999, 39.8], [-112.04, 39.8], [-112.04, 42.11], [-114.14999999999999, 42.11], [-114.14999999999999, 39.8]
+        ]
+    ]
+}

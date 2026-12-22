@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6558",
+    "title": "North America/USA - Utah - Interstate 84 Morgan-Croydon",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.8, 40.74], [-111.24000000000001, 40.74], [-111.24000000000001, 41.43], [-111.8, 41.43], [-111.8, 40.74]
+        ]
+    ]
+}

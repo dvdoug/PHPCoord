@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6547",
+    "title": "North America/USA - Utah - US89 Tony Grove-Franklin Basin Road",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.75999999999999, 41.79], [-111.41000000000001, 41.79], [-111.41000000000001, 42.1], [-111.75999999999999, 42.1], [-111.75999999999999, 41.79]
+        ]
+    ]
+}

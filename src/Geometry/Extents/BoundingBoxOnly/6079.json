@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6079",
+    "title": "North America/USA - Arizona - Black Canyon City",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-112.6, 33.89], [-111.36, 33.89], [-111.36, 34.36], [-112.6, 34.36], [-112.6, 33.89]
+        ]
+    ]
+}

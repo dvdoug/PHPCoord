@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6589",
+    "title": "North America/USA - Utah - Interstate 70 San Rafael Swell",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.11999999999999, 38.67], [-110.35000000000001, 38.67], [-110.35000000000001, 39.08], [-111.11999999999999, 39.08], [-111.11999999999999, 38.67]
+        ]
+    ]
+}

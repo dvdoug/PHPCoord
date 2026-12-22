@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6554",
+    "title": "North America/USA - Utah - US39 Beaver Creek-County Line",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.75999999999999, 41.24], [-111.39, 41.24], [-111.39, 41.59], [-111.75999999999999, 41.59], [-111.75999999999999, 41.24]
+        ]
+    ]
+}

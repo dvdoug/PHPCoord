@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6592",
+    "title": "North America/USA - Utah - Interstate 70 Cove Fort-Clear Creek Road",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-112.67999999999999, 38.42], [-112.27000000000001, 38.42], [-112.27000000000001, 38.75], [-112.67999999999999, 38.75], [-112.67999999999999, 38.42]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6563",
+    "title": "North America/USA - Utah - Interstate 80 Park City-Silver Creek-US40",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.69999999999999, 40.46], [-111.2, 40.46], [-111.2, 40.9], [-111.69999999999999, 40.9], [-111.69999999999999, 40.46]
+        ]
+    ]
+}

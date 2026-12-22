@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6548",
+    "title": "North America/USA - Utah - US89 Jct 243-Lake View Drive",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.61999999999999, 41.79], [-111.28, 41.79], [-111.28, 42.11], [-111.61999999999999, 42.11], [-111.61999999999999, 41.79]
+        ]
+    ]
+}

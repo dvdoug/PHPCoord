@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6562",
+    "title": "North America/USA - Utah - Brighton-Alta",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.86, 40.43], [-111.42, 40.43], [-111.42, 40.84], [-111.86, 40.84], [-111.86, 40.43]
+        ]
+    ]
+}

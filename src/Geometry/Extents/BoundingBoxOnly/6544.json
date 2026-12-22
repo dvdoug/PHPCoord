@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6544",
+    "title": "North America/USA - Utah - Grouse Creek South",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-114.1, 41.58], [-113.67, 41.58], [-113.67, 41.940000000000005], [-114.1, 41.940000000000005], [-114.1, 41.58]
+        ]
+    ]
+}

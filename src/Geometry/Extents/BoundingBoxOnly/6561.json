@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6561",
+    "title": "North America/USA - Utah - Interstate 80 Parleys Canyon Upper",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.8, 40.6], [-111.44000000000001, 40.6], [-111.44000000000001, 40.97], [-111.8, 40.97], [-111.8, 40.6]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6135",
+    "title": "North America/USA - Arizona - Interstate 40 Willow Creek",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-113.66, 35], [-113.13000000000001, 35], [-113.13000000000001, 35.38], [-113.66, 35.38], [-113.66, 35]
+        ]
+    ]
+}

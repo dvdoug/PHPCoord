@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6604",
+    "title": "North America/USA - Utah - US46 Old La Sal",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-109.33, 38.18], [-108.96000000000001, 38.18], [-108.96000000000001, 38.49], [-109.33, 38.49], [-109.33, 38.18]
+        ]
+    ]
+}

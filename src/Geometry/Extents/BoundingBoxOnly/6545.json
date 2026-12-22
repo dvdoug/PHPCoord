@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6545",
+    "title": "North America/USA - Utah - US30 Rossette",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-113.86, 41.44], [-112.89, 41.44], [-112.89, 42.1], [-113.86, 42.1], [-113.86, 41.44]
+        ]
+    ]
+}

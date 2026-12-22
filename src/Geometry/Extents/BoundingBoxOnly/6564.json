@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6564",
+    "title": "North America/USA - Utah - SR150 Samak-Soapstone Basin Road",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.33, 40.36], [-110.86, 40.36], [-110.86, 40.940000000000005], [-111.33, 40.940000000000005], [-111.33, 40.36]
+        ]
+    ]
+}

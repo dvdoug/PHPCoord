@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6553",
+    "title": "North America/USA - Utah - Junction Hills-Beaver Dam",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-112.19999999999999, 41.64], [-111.87, 41.64], [-111.87, 42.04], [-112.19999999999999, 42.04], [-112.19999999999999, 41.64]
+        ]
+    ]
+}

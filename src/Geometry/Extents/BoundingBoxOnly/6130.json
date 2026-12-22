@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6130",
+    "title": "North America/USA - Arizona - Grand Canyon Diamond Creek-Hoover Dam",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-114.86, 35.55], [-113.27000000000001, 35.55], [-113.27000000000001, 36.57], [-114.86, 36.57], [-114.86, 35.55]
+        ]
+    ]
+}

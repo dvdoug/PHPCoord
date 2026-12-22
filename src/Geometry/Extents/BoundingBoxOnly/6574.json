@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6574",
+    "title": "North America/USA - Utah - SR87 Mountain Home",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-110.66999999999999, 40.22], [-110.01, 40.22], [-110.01, 40.74], [-110.66999999999999, 40.74], [-110.66999999999999, 40.22]
+        ]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6109",
+    "title": "North America/USA - Arizona - Safford",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-110.78, 32.32], [-109.01, 32.32], [-109.01, 33.67], [-110.78, 33.67], [-110.78, 32.32]
+        ]
+    ]
+}

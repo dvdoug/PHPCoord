@@ -12,6 +12,515 @@ namespace PHPCoord\CoordinateReferenceSystem;
 trait ProjectedConstantsChunk4
 {
     /**
+     * NATRF2022e2020 / Wisconsin Waukesha (ft)
+     * Extent: USA - Wisconsin - Waukesha county
+     * Part of the Wisconsin Grid Ground System (WIGGS). See code 24277 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_WISCONSIN_WAUKESHA_FT = 'urn:ogc:def:crs:EPSG::24278';
+
+    /**
+     * NATRF2022e2020 / Wisconsin Waupaca
+     * Extent: USA - Wisconsin - Waupaca county
+     * Part of the Wisconsin Grid Ground System (WIGGS). See code 24280 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_WISCONSIN_WAUPACA = 'urn:ogc:def:crs:EPSG::24279';
+
+    /**
+     * NATRF2022e2020 / Wisconsin Waupaca (ft)
+     * Extent: USA - Wisconsin - Waupaca county
+     * Part of the Wisconsin Grid Ground System (WIGGS). See code 24279 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_WISCONSIN_WAUPACA_FT = 'urn:ogc:def:crs:EPSG::24280';
+
+    /**
+     * NATRF2022e2020 / Wisconsin Waushara
+     * Extent: USA - Wisconsin - Waushara county
+     * Part of the Wisconsin Grid Ground System (WIGGS). See code 24282 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_WISCONSIN_WAUSHARA = 'urn:ogc:def:crs:EPSG::24281';
+
+    /**
+     * NATRF2022e2020 / Wisconsin Waushara (ft)
+     * Extent: USA - Wisconsin - Waushara county
+     * Part of the Wisconsin Grid Ground System (WIGGS). See code 24281 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_WISCONSIN_WAUSHARA_FT = 'urn:ogc:def:crs:EPSG::24282';
+
+    /**
+     * NATRF2022e2020 / Wisconsin Wood
+     * Extent: USA - Wisconsin - Wood county
+     * Part of the Wisconsin Grid Ground System (WIGGS). See code 24284 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_WISCONSIN_WOOD = 'urn:ogc:def:crs:EPSG::24283';
+
+    /**
+     * NATRF2022e2020 / Wisconsin Wood (ft)
+     * Extent: USA - Wisconsin - Wood county
+     * Part of the Wisconsin Grid Ground System (WIGGS). See code 24283 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_WISCONSIN_WOOD_FT = 'urn:ogc:def:crs:EPSG::24284';
+
+    /**
+     * NATRF2022e2020 / Wyoming
+     * Extent: USA - Wyoming
+     * See code 24286 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_WYOMING = 'urn:ogc:def:crs:EPSG::24285';
+
+    /**
+     * NATRF2022e2020 / Wyoming East
+     * Extent: USA - Wyoming - counties of Albany; Campbell; Converse; Crook; Goshen; Laramie; Niobrara; Platte; Weston
+     * See code 24288 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_WYOMING_EAST = 'urn:ogc:def:crs:EPSG::24287';
+
+    /**
+     * NATRF2022e2020 / Wyoming East Central
+     * Extent: USA - Wyoming - counties of Big Horn; Carbon; Johnson; Natrona; Sheridan; Washakie
+     * See code 24290 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_WYOMING_EAST_CENTRAL = 'urn:ogc:def:crs:EPSG::24289';
+
+    /**
+     * NATRF2022e2020 / Wyoming East Central (ft)
+     * Extent: USA - Wyoming - counties of Big Horn; Carbon; Johnson; Natrona; Sheridan; Washakie
+     * See code 24289 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_WYOMING_EAST_CENTRAL_FT = 'urn:ogc:def:crs:EPSG::24290';
+
+    /**
+     * NATRF2022e2020 / Wyoming East (ft)
+     * Extent: USA - Wyoming - counties of Albany; Campbell; Converse; Crook; Goshen; Laramie; Niobrara; Platte; Weston
+     * See code 24287 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_WYOMING_EAST_FT = 'urn:ogc:def:crs:EPSG::24288';
+
+    /**
+     * NATRF2022e2020 / Wyoming (ft)
+     * Extent: USA - Wyoming
+     * See code 24285 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_WYOMING_FT = 'urn:ogc:def:crs:EPSG::24286';
+
+    /**
+     * NATRF2022e2020 / Wyoming West
+     * Extent: USA - Wyoming - counties of Lincoln; Sublette; Teton; Uinta
+     * See code 24296 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_WYOMING_WEST = 'urn:ogc:def:crs:EPSG::24295';
+
+    /**
+     * NATRF2022e2020 / Wyoming West Central
+     * Extent: USA - Wyoming - counties of Fremont; Hot Springs; Park; Sweetwater
+     * See code 24294 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_WYOMING_WEST_CENTRAL = 'urn:ogc:def:crs:EPSG::24293';
+
+    /**
+     * NATRF2022e2020 / Wyoming West Central (ft)
+     * Extent: USA - Wyoming - counties of Fremont; Hot Springs; Park; Sweetwater
+     * See code 24293 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_WYOMING_WEST_CENTRAL_FT = 'urn:ogc:def:crs:EPSG::24294';
+
+    /**
+     * NATRF2022e2020 / Wyoming West (ft)
+     * Extent: USA - Wyoming - counties of Lincoln; Sublette; Teton; Uinta
+     * See code 24295 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_WYOMING_WEST_FT = 'urn:ogc:def:crs:EPSG::24296';
+
+    /**
+     * NATRF2022e2020 / Wyoming Wind River Nation
+     * Extent: USA - Wyoming - Wind River Indian Reservation
+     * See code 24298 for equivalent CRS in (international) feet.
+     */
+    public const EPSG_NATRF2022E2020_WYOMING_WIND_RIVER_NATION = 'urn:ogc:def:crs:EPSG::24297';
+
+    /**
+     * NATRF2022e2020 / Wyoming Wind River Nation (ft)
+     * Extent: USA - Wyoming - Wind River Indian Reservation
+     * See code 24297 for equivalent CRS in meters.
+     */
+    public const EPSG_NATRF2022E2020_WYOMING_WIND_RIVER_NATION_FT = 'urn:ogc:def:crs:EPSG::24298';
+
+    /**
+     * @deprecated use EPSG_NATRF2022E2020_GULF instead
+     */
+    public const EPSG_NATRF2022_GULF = 'urn:ogc:def:crs:EPSG::10979';
+
+    /**
+     * @deprecated use EPSG_NATRF2022E2020_GULF_EAST_CENTRAL_FT instead
+     */
+    public const EPSG_NATRF2022_GULF_EAST_CENTRAL_FT = 'urn:ogc:def:crs:EPSG::10986';
+
+    /**
+     * @deprecated use EPSG_NATRF2022E2020_GULF_EAST_FT instead
+     */
+    public const EPSG_NATRF2022_GULF_EAST_FT = 'urn:ogc:def:crs:EPSG::10987';
+
+    /**
+     * @deprecated use EPSG_NATRF2022E2020_GULF_FT instead
+     */
+    public const EPSG_NATRF2022_GULF_FT = 'urn:ogc:def:crs:EPSG::10980';
+
+    /**
+     * @deprecated use EPSG_NATRF2022E2020_GULF_LOUISIANA_SHELF_FT instead
+     */
+    public const EPSG_NATRF2022_GULF_LOUISIANA_SHELF_FT = 'urn:ogc:def:crs:EPSG::10981';
+
+    /**
+     * @deprecated use EPSG_NATRF2022E2020_GULF_TEXAS_SHELF_NORTH_FT instead
+     */
+    public const EPSG_NATRF2022_GULF_TEXAS_SHELF_NORTH_FT = 'urn:ogc:def:crs:EPSG::10982';
+
+    /**
+     * @deprecated use EPSG_NATRF2022E2020_GULF_TEXAS_SHELF_SOUTH_FT instead
+     */
+    public const EPSG_NATRF2022_GULF_TEXAS_SHELF_SOUTH_FT = 'urn:ogc:def:crs:EPSG::10983';
+
+    /**
+     * @deprecated use EPSG_NATRF2022E2020_GULF_WEST_CENTRAL_FT instead
+     */
+    public const EPSG_NATRF2022_GULF_WEST_CENTRAL_FT = 'urn:ogc:def:crs:EPSG::10985';
+
+    /**
+     * @deprecated use EPSG_NATRF2022E2020_GULF_WEST_FT instead
+     */
+    public const EPSG_NATRF2022_GULF_WEST_FT = 'urn:ogc:def:crs:EPSG::10984';
+
+    /**
+     * NEA74 Noumea / Noumea Lambert
+     * Extent: New Caledonia - Grande Terre - Noumea district
+     * Replaced by RGNC91-93 / Lambert Caledonie (CRS code 3163). Gives identical conversion results as NEA74 Noumea /
+     * Noumea Lambert 2 (CRS code 3166).
+     */
+    public const EPSG_NEA74_NOUMEA_NOUMEA_LAMBERT = 'urn:ogc:def:crs:EPSG::3165';
+
+    /**
+     * NEA74 Noumea / Noumea Lambert 2
+     * Extent: New Caledonia - Grande Terre - Noumea district
+     * Replaced by RGNC91-93 / Lambert Caledonie (CRS code 3163). Variant of NEA74 Noumea / Noumea Lambert (CRS code
+     * 3166) with defining parameters at integer seconds: gives identical conversion results.
+     */
+    public const EPSG_NEA74_NOUMEA_NOUMEA_LAMBERT_2 = 'urn:ogc:def:crs:EPSG::3166';
+
+    /**
+     * NEA74 Noumea / UTM zone 58S
+     * Extent: New Caledonia - Grande Terre - Noumea district
+     * Replaced by RGNC91-93 / Lambert Caledonie (CRS code 3163).
+     */
+    public const EPSG_NEA74_NOUMEA_UTM_ZONE_58S = 'urn:ogc:def:crs:EPSG::2998';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 102E
+     * Extent: China - between 100°30'E and 103°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 34 (code 4770).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_102E = 'urn:ogc:def:crs:EPSG::4791';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 105E
+     * Extent: China - between 103°30'E and 106°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 35 (code 4771).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_105E = 'urn:ogc:def:crs:EPSG::4792';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 108E
+     * Extent: China - onshore between 106°30'E and 109°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 36 (code 4772).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_108E = 'urn:ogc:def:crs:EPSG::4793';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 111E
+     * Extent: China - onshore between 109°30'E and 112°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 37 (code 4773).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_111E = 'urn:ogc:def:crs:EPSG::4794';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 114E
+     * Extent: China - onshore between 112°30'E and 115°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 38 (code 4774).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_114E = 'urn:ogc:def:crs:EPSG::4795';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 117E
+     * Extent: China - onshore between 115°30'E and 118°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 39 (code 4775).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_117E = 'urn:ogc:def:crs:EPSG::4796';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 120E
+     * Extent: China - onshore between 118°30'E and 121°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 40 (code 4776).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_120E = 'urn:ogc:def:crs:EPSG::4797';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 123E
+     * Extent: China - onshore between 121°30'E and 124°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 41 (code 4777).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_123E = 'urn:ogc:def:crs:EPSG::4798';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 126E
+     * Extent: China - onshore between 124°30'E and 127°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 42 (code 4778).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_126E = 'urn:ogc:def:crs:EPSG::4799';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 129E
+     * Extent: China - between 127°30'E and 130°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 43 (code 4779).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_129E = 'urn:ogc:def:crs:EPSG::4800';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 132E
+     * Extent: China - between 130°30'E and 133°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 44 (code 4780).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_132E = 'urn:ogc:def:crs:EPSG::4812';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 135E
+     * Extent: China - east of 133°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 45 (code 4781).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_135E = 'urn:ogc:def:crs:EPSG::4822';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 75E
+     * Extent: China - west of 76°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 25 (code 4652).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_75E = 'urn:ogc:def:crs:EPSG::4782';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 78E
+     * Extent: China - between 76°30'E and 79°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 26 (code 4653).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_78E = 'urn:ogc:def:crs:EPSG::4783';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 81E
+     * Extent: China - between 79°30'E and 82°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 27 (code 4654).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_81E = 'urn:ogc:def:crs:EPSG::4784';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 84E
+     * Extent: China - between 82°30'E and 85°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 28 (code 4655).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_84E = 'urn:ogc:def:crs:EPSG::4785';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 87E
+     * Extent: China - between 85°30'E and 88°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 29 (code 4656).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_87E = 'urn:ogc:def:crs:EPSG::4786';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 90E
+     * Extent: China - between 88°30'E and 91°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 30 (code 4766).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_90E = 'urn:ogc:def:crs:EPSG::4787';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 93E
+     * Extent: China - between 91°30'E and 94°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 31 (code 4767).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_93E = 'urn:ogc:def:crs:EPSG::4788';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 96E
+     * Extent: China - between 94°30'E and 97°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 32 (code 4768).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_96E = 'urn:ogc:def:crs:EPSG::4789';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger CM 99E
+     * Extent: China - between 97°30'E and 100°30'E
+     * Truncated form of New Beijing / 3-degree Gauss-Kruger zone 33 (code 4769).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_CM_99E = 'urn:ogc:def:crs:EPSG::4790';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 25
+     * Extent: China - west of 76°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 75E (code 4782).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_25 = 'urn:ogc:def:crs:EPSG::4652';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 26
+     * Extent: China - between 76°30'E and 79°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 78E (code 4783).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_26 = 'urn:ogc:def:crs:EPSG::4653';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 27
+     * Extent: China - between 79°30'E and 82°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 81E (code 4784).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_27 = 'urn:ogc:def:crs:EPSG::4654';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 28
+     * Extent: China - between 82°30'E and 85°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 84E (code 4785).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_28 = 'urn:ogc:def:crs:EPSG::4655';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 29
+     * Extent: China - between 85°30'E and 88°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 87E (code 4786).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_29 = 'urn:ogc:def:crs:EPSG::4656';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 30
+     * Extent: China - between 88°30'E and 91°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 90E (code 4787).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_30 = 'urn:ogc:def:crs:EPSG::4766';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 31
+     * Extent: China - between 91°30'E and 94°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 93E (code 4788).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_31 = 'urn:ogc:def:crs:EPSG::4767';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 32
+     * Extent: China - between 94°30'E and 97°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 96E (code 4789).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_32 = 'urn:ogc:def:crs:EPSG::4768';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 33
+     * Extent: China - between 97°30'E and 100°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 99E (code 4790).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_33 = 'urn:ogc:def:crs:EPSG::4769';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 34
+     * Extent: China - between 100°30'E and 103°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 102E (code 4791).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_34 = 'urn:ogc:def:crs:EPSG::4770';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 35
+     * Extent: China - between 103°30'E and 106°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 105E (code 4792).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_35 = 'urn:ogc:def:crs:EPSG::4771';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 36
+     * Extent: China - onshore between 106°30'E and 109°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 108E (code 4793).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_36 = 'urn:ogc:def:crs:EPSG::4772';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 37
+     * Extent: China - onshore between 109°30'E and 112°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 111E (code 4794).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_37 = 'urn:ogc:def:crs:EPSG::4773';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 38
+     * Extent: China - onshore between 112°30'E and 115°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 114E (code 4795).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_38 = 'urn:ogc:def:crs:EPSG::4774';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 39
+     * Extent: China - onshore between 115°30'E and 118°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 117E (code 4796).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_39 = 'urn:ogc:def:crs:EPSG::4775';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 40
+     * Extent: China - onshore between 118°30'E and 121°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 120E (code 4797).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_40 = 'urn:ogc:def:crs:EPSG::4776';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 41
+     * Extent: China - onshore between 121°30'E and 124°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 123E (code 4798).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_41 = 'urn:ogc:def:crs:EPSG::4777';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 42
+     * Extent: China - onshore between 124°30'E and 127°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 126E (code 4799).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_42 = 'urn:ogc:def:crs:EPSG::4778';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 43
+     * Extent: China - between 127°30'E and 130°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 129E (code 4800).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_43 = 'urn:ogc:def:crs:EPSG::4779';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 44
+     * Extent: China - between 130°30'E and 133°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 132E (code 4812).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_44 = 'urn:ogc:def:crs:EPSG::4780';
+
+    /**
+     * New Beijing / 3-degree Gauss-Kruger zone 45
+     * Extent: China - east of 133°30'E
+     * Also found with truncated false easting - see New Beijing / 3-degree Gauss-Kruger CM 135E (code 4822).
+     */
+    public const EPSG_NEW_BEIJING_3_DEGREE_GAUSS_KRUGER_ZONE_45 = 'urn:ogc:def:crs:EPSG::4781';
+
+    /**
+     * New Beijing / Gauss-Kruger CM 105E
+     * Extent: China - onshore between 102°E and 108°E
+     * Truncated form of New Beijing / [6-degree] Gauss-Kruger zone 18 (code 4573).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_CM_105E = 'urn:ogc:def:crs:EPSG::4584';
+
+    /**
+     * New Beijing / Gauss-Kruger CM 111E
+     * Extent: China - onshore between 108°E and 114°E
+     * Truncated form of New Beijing / [6-degree] Gauss-Kruger zone 19 (code 4574).
+     */
+    public const EPSG_NEW_BEIJING_GAUSS_KRUGER_CM_111E = 'urn:ogc:def:crs:EPSG::4585';
+
+    /**
      * New Beijing / Gauss-Kruger CM 117E
      * Extent: China - onshore between 114°E and 120°E
      * Truncated form of New Beijing / [6-degree] Gauss-Kruger zone 20 (code 4575).

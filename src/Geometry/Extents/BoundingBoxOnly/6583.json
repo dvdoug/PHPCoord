@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6583",
+    "title": "North America/USA - Utah - US191 Emma Park-Bad Lands Cliffs",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-110.86999999999999, 39.61], [-110.37, 39.61], [-110.37, 40.02], [-110.86999999999999, 40.02], [-110.86999999999999, 39.61]
+        ]
+    ]
+}

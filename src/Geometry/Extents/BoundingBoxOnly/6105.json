@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6105",
+    "title": "North America/USA - Arizona - Peach Springs",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-114.16, 35.35], [-113.23, 35.35], [-113.23, 36.17], [-114.16, 36.17], [-114.16, 35.35]
+        ]
+    ]
+}

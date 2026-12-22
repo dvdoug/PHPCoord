@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6539",
+    "title": "North America/USA - Utah - Escalante Desert",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-114.16, 37.37], [-112.23, 37.37], [-112.23, 38.68], [-114.16, 38.68], [-114.16, 37.37]
+        ]
+    ]
+}

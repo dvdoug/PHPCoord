@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6549",
+    "title": "North America/USA - Utah - US30 Old Laketown Canyon-Northfork-Sage Creek",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.41, 41.65], [-111, 41.65], [-111, 42.11], [-111.41, 42.11], [-111.41, 41.65]
+        ]
+    ]
+}

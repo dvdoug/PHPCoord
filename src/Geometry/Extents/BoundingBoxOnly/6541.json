@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6541",
+    "title": "North America/USA - Utah - Washington",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-114.16, 36.89], [-112.79, 36.89], [-112.79, 37.72], [-114.16, 37.72], [-114.16, 36.89]
+        ]
+    ]
+}

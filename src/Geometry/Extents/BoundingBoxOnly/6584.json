@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6584",
+    "title": "North America/USA - Utah - US6 Wellington-Woodside",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-110.97999999999999, 38.8], [-110.15, 38.8], [-110.15, 39.81], [-110.97999999999999, 39.81], [-110.97999999999999, 38.8]
+        ]
+    ]
+}

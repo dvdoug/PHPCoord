@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6618",
+    "title": "North America/USA - Utah - US89 Big Water-Rimrocks",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-112.08, 36.93], [-111.52000000000001, 36.93], [-111.52000000000001, 37.31], [-112.08, 37.31], [-112.08, 36.93]
+        ]
+    ]
+}

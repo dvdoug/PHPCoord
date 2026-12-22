@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6537",
+    "title": "North America/USA - Utah - Manti La Sal-Fishlake",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-112.63, 38.4], [-111.14, 38.4], [-111.14, 40.050000000000004], [-112.63, 40.050000000000004], [-112.63, 38.4]
+        ]
+    ]
+}

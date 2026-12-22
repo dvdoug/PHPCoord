@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6601",
+    "title": "North America/USA - Utah - SR12 Carcass Creek-Grover",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.80999999999999, 37.94], [-111.2, 37.94], [-111.2, 38.35], [-111.80999999999999, 38.35], [-111.80999999999999, 37.94]
+        ]
+    ]
+}

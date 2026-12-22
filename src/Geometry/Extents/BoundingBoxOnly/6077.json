@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6077",
+    "title": "North America/USA - Arizona - Ajo",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-113.44, 31.68], [-112.4, 31.68], [-112.4, 32.61], [-113.44, 32.61], [-113.44, 31.68]
+        ]
+    ]
+}

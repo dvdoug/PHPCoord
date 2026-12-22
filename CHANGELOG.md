@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+### Changed
+- Updates to data for USA
 
 ## [5.13.2] - 2026-12-18
 ### Changed

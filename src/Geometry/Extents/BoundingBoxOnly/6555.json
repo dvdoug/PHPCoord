@@ -1,0 +1,10 @@
+{
+    "id": "urn:ogc:def:area:EPSG::6555",
+    "title": "North America/USA - Utah - US39 Curtis Creek-Birch Creek Reservoir",
+    "type": "Polygon",
+    "coordinates": [
+        [
+            [-111.64, 41.28], [-111.16000000000001, 41.28], [-111.16000000000001, 41.64], [-111.64, 41.64], [-111.64, 41.28]
+        ]
+    ]
+}
