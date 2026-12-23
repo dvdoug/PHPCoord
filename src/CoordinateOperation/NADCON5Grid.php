@@ -15,7 +15,7 @@ use function str_ends_with;
 
 class NADCON5Grid extends Grid
 {
-    use BiquadraticInterpolation;
+    use BicubicInterpolation;
 
     private string $gridDataType;
 

@@ -16,6 +16,8 @@ use PHPCoord\CoordinateOperation\IGNFGeocentricTranslationNEA74NoumeaRGNC9193Pro
 use PHPCoord\CoordinateOperation\IGNFGeocentricTranslationNTFRGF93Provider;
 use PHPCoord\CoordinateOperation\NADCON5NAD27NAD831986CONUSLatitudeProvider;
 use PHPCoord\CoordinateOperation\NADCON5NAD27NAD831986CONUSLongitudeProvider;
+use PHPCoord\CoordinateOperation\NADCON5NAD832011NATRF20222020CONUSLatitudeProvider;
+use PHPCoord\CoordinateOperation\NADCON5NAD832011NATRF20222020CONUSLongitudeProvider;
 use PHPCoord\CoordinateOperation\NADCON5NAD83FBNNAD832007CONUSHeightProvider;
 use PHPCoord\CoordinateOperation\NADCON5NAD83FBNNAD832007CONUSLatitudeProvider;
 use PHPCoord\CoordinateOperation\NADCON5NAD83FBNNAD832007CONUSLongitudeProvider;
@@ -1330,8 +1332,8 @@ class GeographicPointTest extends TestCase
             false
         );
 
-        self::assertEqualsWithDelta(40.6893492339, $to->getLatitude()->asDegrees()->getValue(), 0.00000001);
-        self::assertEqualsWithDelta(-74.0440875374, $to->getLongitude()->asDegrees()->getValue(), 0.00000001);
+        self::assertEqualsWithDelta(40.6893492936, $to->getLatitude()->asDegrees()->getValue(), 0.00000001);
+        self::assertEqualsWithDelta(-74.0440874309, $to->getLongitude()->asDegrees()->getValue(), 0.00000001);
         self::assertNull($to->getHeight());
     }
 
@@ -1340,7 +1342,7 @@ class GeographicPointTest extends TestCase
         if (!class_exists(NADCON5NAD27NAD831986CONUSLatitudeProvider::class)) {
             self::markTestSkipped('Requires phpcoord/datapack-northamerica');
         }
-        $from = GeographicPoint::create(Geographic2D::fromSRID(Geographic2D::EPSG_NAD27), new Degree(40.6893492339), new Degree(-74.0440875374), null);
+        $from = GeographicPoint::create(Geographic2D::fromSRID(Geographic2D::EPSG_NAD27), new Degree(40.6893492936), new Degree(-74.0440874309), null);
         $toCRS = Geographic2D::fromSRID(Geographic2D::EPSG_NAD83);
         $to = $from->offsetsFromGridNADCON5(
             $toCRS,
@@ -1352,6 +1354,29 @@ class GeographicPointTest extends TestCase
 
         self::assertEqualsWithDelta(40.689247, $to->getLatitude()->asDegrees()->getValue(), 0.00000001);
         self::assertEqualsWithDelta(-74.044502, $to->getLongitude()->asDegrees()->getValue(), 0.00000001);
+        self::assertNull($to->getHeight());
+    }
+
+    /**
+     * Westernmost CONUS cell, where the 4×4 window omits the west-edge node.
+     * Expected values from NGS NCAT beta, NAD83(2011) epoch 2010.00 to NATRF2022 epoch 2020.00.
+     */
+    public function testNADCON5WestEdgeCell(): void
+    {
+        if (!class_exists(NADCON5NAD832011NATRF20222020CONUSLatitudeProvider::class)) {
+            self::markTestSkipped('Requires phpcoord/datapack-northamerica');
+        }
+        $from = GeographicPoint::create(Geographic2D::fromSRID(Geographic2D::EPSG_NAD83_2011), new Degree(40), new Degree(-124.9916666667), null);
+        $to = $from->offsetsFromGridNADCON5(
+            Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020),
+            (new NADCON5NAD832011NATRF20222020CONUSLatitudeProvider())->provideGrid(),
+            (new NADCON5NAD832011NATRF20222020CONUSLongitudeProvider())->provideGrid(),
+            null,
+            false
+        );
+
+        self::assertEqualsWithDelta(40.0000023860, $to->getLatitude()->asDegrees()->getValue(), 0.00000001);
+        self::assertEqualsWithDelta(-124.9916766086, $to->getLongitude()->asDegrees()->getValue(), 0.00000001);
         self::assertNull($to->getHeight());
     }
 

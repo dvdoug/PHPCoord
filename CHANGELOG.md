@@ -1,6 +1,9 @@
 # Changelog
 
 ## [Unreleased]
+### Changed
+- Switched NADCON5 and VERTCONv3 grid interpolation from 3×3 biquadratic to the 4×4 bicubic
+  used by the NGS NCAT 3.0 beta
 
 ## [5.14.0] - 2026-12-23
 ### Added

@@ -425,8 +425,8 @@ class AutoConversionTest extends TestCase
         $to = $from->convert($toCRS);
 
         if (class_exists(NADCON5NAD27NAD831986CONUSLatitudeProvider::class)) {
-            self::assertEqualsWithDelta(40.6893492339, $to->getLatitude()->asDegrees()->getValue(), 0.00000001);
-            self::assertEqualsWithDelta(-74.0440875374, $to->getLongitude()->asDegrees()->getValue(), 0.00000001);
+            self::assertEqualsWithDelta(40.6893492936, $to->getLatitude()->asDegrees()->getValue(), 0.00000001);
+            self::assertEqualsWithDelta(-74.0440874309, $to->getLongitude()->asDegrees()->getValue(), 0.00000001);
         } else {
             self::assertEqualsWithDelta(40.689247679943, $to->getLatitude()->asDegrees()->getValue(), 0.00000001);
             self::assertEqualsWithDelta(-74.044072669722, $to->getLongitude()->asDegrees()->getValue(), 0.00000001);
@@ -804,5 +804,40 @@ class AutoConversionTest extends TestCase
         self::assertEquals($sourceCRS, $reversedPoint->getCRS());
         self::assertEqualsWithDelta($originalPoint->getLatitude()->getValue(), $reversedPoint->getLatitude()->getValue(), 0.001);
         self::assertEqualsWithDelta($originalPoint->getLongitude()->getValue(), $reversedPoint->getLongitude()->getValue(), 0.001);
+    }
+
+    /**
+     * NAD83(1986) to NATRF2022e2020 in CONUS, via the NADCON5 2D horizontal operations.
+     * Expected values from NGS NCAT beta.
+     */
+    public function testNAD83ToNATRF2022CONUS(): void
+    {
+        if (!class_exists(NADCON5NAD27NAD831986CONUSLatitudeProvider::class)) {
+            self::markTestSkipped('North America datapack not installed');
+        }
+
+        $from = GeographicPoint::create(Geographic2D::fromSRID(Geographic2D::EPSG_NAD83), new Degree(39), new Degree(-95), null);
+        $to = $from->convert(Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020));
+
+        self::assertEqualsWithDelta(39.0000048927, $to->getLatitude()->asDegrees()->getValue(), 0.00000001);
+        self::assertEqualsWithDelta(-95.0000116624, $to->getLongitude()->asDegrees()->getValue(), 0.00000001);
+    }
+
+    /**
+     * NAD83 / Arizona Central to NATRF2022e2020 / Arizona (SPCS2022 statewide).
+     * Input is a round coordinate pair in NAD83 / Arizona Central, near Phoenix;
+     * expected values from NGS NCAT beta.
+     */
+    public function testNAD83ArizonaCentralToSPCS2022Arizona(): void
+    {
+        if (!class_exists(NADCON5NAD27NAD831986CONUSLatitudeProvider::class)) {
+            self::markTestSkipped('North America datapack not installed');
+        }
+
+        $from = ProjectedPoint::createFromEastingNorthing(Projected::fromSRID(Projected::EPSG_NAD83_ARIZONA_CENTRAL), new Metre(200000), new Metre(270000));
+        $to = $from->convert(Projected::fromSRID(Projected::EPSG_NATRF2022E2020_ARIZONA));
+
+        self::assertEqualsWithDelta(6399836.561, $to->getEasting()->asMetres()->getValue(), 0.001);
+        self::assertEqualsWithDelta(3368593.017, $to->getNorthing()->asMetres()->getValue(), 0.001);
     }
 }
