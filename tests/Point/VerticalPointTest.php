@@ -389,11 +389,12 @@ class VerticalPointTest extends TestCase
         $horizontalPoint = GeographicPoint::create(Geographic2D::fromSRID(Geographic2D::EPSG_NATRF2022E2020), new Degree(37.0), new Degree(-95.5), null);
         $from = VerticalPoint::create(Vertical::fromSRID(Vertical::EPSG_NGVD29_HEIGHT_M), new Metre(100));
         $toCRS = Vertical::fromSRID(Vertical::EPSG_NAVD88_HEIGHT);
-        $to = $from->performOperation('urn:ogc:def:coordinateOperation:EPSG::12434', $toCRS, false, new Metre(0), ['horizontalPoint' => $horizontalPoint]);
+        $grid = (new NADCON5NGVD29NAVD88CONUSVerticalOffsetProvider())->provideGrid();
+        $to = $from->offsetFromGridVERTCONv3($toCRS, $grid, false, $horizontalPoint);
 
         self::assertEqualsWithDelta(100.137671, $to->getHeight()->getValue(), 0.000001);
 
-        $back = $to->performOperation('urn:ogc:def:coordinateOperation:EPSG::12434', Vertical::fromSRID(Vertical::EPSG_NGVD29_HEIGHT_M), true, new Metre(0), ['horizontalPoint' => $horizontalPoint]);
+        $back = $to->offsetFromGridVERTCONv3(Vertical::fromSRID(Vertical::EPSG_NGVD29_HEIGHT_M), $grid, true, $horizontalPoint);
 
         self::assertEqualsWithDelta(100, $back->getHeight()->getValue(), 0.000001);
     }
@@ -407,11 +408,12 @@ class VerticalPointTest extends TestCase
         $horizontalPoint = GeographicPoint::create(Geographic2D::fromSRID(Geographic2D::EPSG_MATRF2022E2020), new Degree(13.5), new Degree(144.8), null);
         $from = VerticalPoint::create(Vertical::fromSRID(Vertical::EPSG_GUAM_1963_HEIGHT), new Metre(100));
         $toCRS = Vertical::fromSRID(Vertical::EPSG_GUVD04_HEIGHT);
-        $to = $from->performOperation('urn:ogc:def:coordinateOperation:EPSG::12608', $toCRS, false, new Metre(0), ['horizontalPoint' => $horizontalPoint]);
+        $grid = (new NADCON5GUVD63GUVD04GuamVerticalOffsetProvider())->provideGrid();
+        $to = $from->offsetFromGridVERTCONv3($toCRS, $grid, false, $horizontalPoint);
 
         self::assertEqualsWithDelta(99.924759, $to->getHeight()->getValue(), 0.000001);
 
-        $back = $to->performOperation('urn:ogc:def:coordinateOperation:EPSG::12608', Vertical::fromSRID(Vertical::EPSG_GUAM_1963_HEIGHT), true, new Metre(0), ['horizontalPoint' => $horizontalPoint]);
+        $back = $to->offsetFromGridVERTCONv3(Vertical::fromSRID(Vertical::EPSG_GUAM_1963_HEIGHT), $grid, true, $horizontalPoint);
 
         self::assertEqualsWithDelta(100, $back->getHeight()->getValue(), 0.000001);
     }
