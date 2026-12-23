@@ -124,6 +124,20 @@ class CRSTransformationsOceania
             'accuracy' => 0,
         ],
         [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::48863',
+            'name' => 'NAD83(HARN) to NAD83(FBN) (2) (2D)',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::4152',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::8860',
+            'accuracy' => 0.05,
+        ],
+        [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::48865',
+            'name' => 'NAD83(HARN) to NAD83(FBN) (3) (2D)',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::4152',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::8860',
+            'accuracy' => 0.05,
+        ],
+        [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::17931',
             'name' => 'Mount Eden 2000',
             'source_crs' => 'urn:ogc:def:crs:EPSG::4167',
@@ -2105,6 +2119,27 @@ class CRSTransformationsOceania
             'accuracy' => 0.02,
         ],
         [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::52394',
+            'name' => 'NAD83(PA11) to PATRF2022e2020 (1) (2D)',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::6322',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::10880',
+            'accuracy' => 0.16,
+        ],
+        [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::52404',
+            'name' => 'NAD83(PA11) to PATRF2022e2020 (4) (2D)',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::6322',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::10880',
+            'accuracy' => 0.03,
+        ],
+        [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::52407',
+            'name' => 'NAD83(PA11) to PATRF2022e2020 (5) (2D)',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::6322',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::10880',
+            'accuracy' => 0.03,
+        ],
+        [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::12393',
             'name' => 'NAD83(MA11) to MATRF2022e2020 (1)',
             'source_crs' => 'urn:ogc:def:crs:EPSG::6324',
@@ -2138,6 +2173,13 @@ class CRSTransformationsOceania
             'source_crs' => 'urn:ogc:def:crs:EPSG::6324',
             'target_crs' => 'urn:ogc:def:crs:EPSG::9525',
             'accuracy' => 0.02,
+        ],
+        [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::52393',
+            'name' => 'NAD83(MA11) to MATRF2022e2020 (1) (2D)',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::6325',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::10883',
+            'accuracy' => 0.07000000000000001,
         ],
         [
             'operation' => 'urn:ogc:def:coordinateOperation:EPSG::4325',
@@ -2620,6 +2662,20 @@ class CRSTransformationsOceania
             'name' => 'NAD83(FBN) to NAD83(MA11) (1)',
             'source_crs' => 'urn:ogc:def:crs:EPSG::8542',
             'target_crs' => 'urn:ogc:def:crs:EPSG::6324',
+            'accuracy' => 0.05,
+        ],
+        [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::48864',
+            'name' => 'NAD83(FBN) to NAD83(PA11) (1) (2D)',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::8860',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::6322',
+            'accuracy' => 0.05,
+        ],
+        [
+            'operation' => 'urn:ogc:def:coordinateOperation:EPSG::48866',
+            'name' => 'NAD83(FBN) to NAD83(MA11) (1) (2D)',
+            'source_crs' => 'urn:ogc:def:crs:EPSG::8860',
+            'target_crs' => 'urn:ogc:def:crs:EPSG::6325',
             'accuracy' => 0.05,
         ],
         [

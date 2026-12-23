@@ -9,15 +9,19 @@ declare(strict_types=1);
 
 namespace PHPCoord\EPSG\Import;
 
+use RuntimeException;
 use SQLite3;
 
+use function count;
 use function file_exists;
 use function file_get_contents;
 use function file_put_contents;
+use function is_string;
 use function json_encode;
 use function ksort;
 use function sleep;
 use function str_starts_with;
+use function strlen;
 use function substr;
 use function unlink;
 
@@ -37,6 +41,12 @@ class EPSGImporter
 
     private const BUFFER_THRESHOLD = 150; // rough guess at where map maker got bored adding vertices for complex shapes
     private const BUFFER_SIZE = 0.1; // approx 10km
+
+    /*
+     * Clear of the PHPCoord custom operation codes. A fixed offset does not move
+     * when EPSG adds an operation, so an existing mirror keeps its code.
+     */
+    public const NADCON5_HORIZONTAL_MIRROR_CODE_OFFSET = 40000;
 
     public function __construct()
     {
@@ -212,7 +222,156 @@ class EPSGImporter
             1132, 1133, 1140, 1149
         )");
 
+        $this->addNadcon5HorizontalMirrors($sqlite);
+
         $sqlite->close();
+    }
+
+    /*
+     * NADCON5 (3D) runs on geographic 3D. The same latitude and longitude grids,
+     * without the height grid, are NADCON5 (2D) between the geographic 2D CRSs of
+     * those datums. A 2D or projected conversion needs that horizontal step; going
+     * up to 3D and back down adds two CRSs to the chain. The 3D operation stays,
+     * so a conversion that keeps ellipsoidal height still applies the height grid.
+     */
+    public function addNadcon5HorizontalMirrors(SQLite3 $sqlite): void
+    {
+        $sqlite->enableExceptions(true);
+
+        $operations = $sqlite->query("
+            SELECT o.coord_op_code, o.coord_op_name, o.source_crs_code, o.target_crs_code, o.coord_op_accuracy, o.revision_date, o.show_operation
+            FROM epsg_coordoperation o
+            JOIN epsg_coordinatereferencesystem sourcecrs
+                ON sourcecrs.coord_ref_sys_code = o.source_crs_code
+                AND sourcecrs.coord_ref_sys_kind = 'geographic 3D'
+                AND sourcecrs.deprecated = 0
+            JOIN epsg_coordinatereferencesystem targetcrs
+                ON targetcrs.coord_ref_sys_code = o.target_crs_code
+                AND targetcrs.coord_ref_sys_kind = 'geographic 3D'
+                AND targetcrs.deprecated = 0
+            LEFT JOIN epsg_supersession s
+                ON s.object_table_name = 'epsg_coordoperation' AND s.object_code = o.coord_op_code
+            WHERE o.coord_op_method_code = 1075
+              AND o.coord_op_type = 'transformation'
+              AND o.deprecated = 0
+              AND s.supersession_id IS NULL
+            ORDER BY o.coord_op_code
+        ");
+
+        while ($operation = $operations->fetchArray(SQLITE3_ASSOC)) {
+            $coordOpCode = (int) $operation['coord_op_code'];
+
+            /*
+             * The geographic 2D CRS records the geographic 3D CRS as its base.
+             * The geographic 3D to 2D conversion is one shared operation and does not name the pair.
+             */
+            $geographic2D = [];
+            foreach ([(int) $operation['source_crs_code'], (int) $operation['target_crs_code']] as $geographic3D) {
+                $siblings = $sqlite->query("
+                    SELECT coord_ref_sys_code
+                    FROM epsg_coordinatereferencesystem
+                    WHERE base_crs_code = {$geographic3D}
+                      AND coord_ref_sys_kind = 'geographic 2D'
+                      AND deprecated = 0
+                ");
+                $codes = [];
+                while ($sibling = $siblings->fetchArray(SQLITE3_ASSOC)) {
+                    $codes[] = (int) $sibling['coord_ref_sys_code'];
+                }
+                if (count($codes) > 1) {
+                    throw new RuntimeException('Geographic 3D CRS ' . $geographic3D . ' has more than one geographic 2D CRS');
+                }
+                $geographic2D[] = $codes[0] ?? null;
+            }
+            if ($geographic2D[0] === null || $geographic2D[1] === null) {
+                continue;
+            }
+            [$source2D, $target2D] = $geographic2D;
+
+            $gridRows = $sqlite->query(
+                'SELECT parameter_code, param_value_file_ref FROM epsg_coordoperationparamvalue WHERE coord_op_code = '
+                . $coordOpCode . ' AND parameter_code IN (8657, 8658)'
+            );
+            $grids = [];
+            while ($gridRow = $gridRows->fetchArray(SQLITE3_ASSOC)) {
+                $grids[(int) $gridRow['parameter_code']] = $gridRow['param_value_file_ref'];
+            }
+            foreach ([8657 => 'latitude', 8658 => 'longitude'] as $parameterCode => $which) {
+                if (!isset($grids[$parameterCode]) || !is_string($grids[$parameterCode]) || $grids[$parameterCode] === '') {
+                    throw new RuntimeException('NADCON5 operation ' . $coordOpCode . ' is missing its ' . $which . ' grid file');
+                }
+            }
+
+            // Several areas share one CRS pair. The mirror is redundant only when these grids are already there.
+            $latitude = $sqlite->escapeString($grids[8657]);
+            $longitude = $sqlite->escapeString($grids[8658]);
+            $alreadyLinked = $sqlite->query("
+                SELECT o.coord_op_code
+                FROM epsg_coordoperation o
+                LEFT JOIN epsg_supersession s
+                    ON s.object_table_name = 'epsg_coordoperation' AND s.object_code = o.coord_op_code
+                WHERE o.coord_op_method_code = 1074
+                  AND o.deprecated = 0
+                  AND s.supersession_id IS NULL
+                  AND (
+                      (o.source_crs_code = {$source2D} AND o.target_crs_code = {$target2D})
+                      OR (o.source_crs_code = {$target2D} AND o.target_crs_code = {$source2D})
+                  )
+                  AND EXISTS (
+                      SELECT 1 FROM epsg_coordoperationparamvalue lat
+                      WHERE lat.coord_op_code = o.coord_op_code
+                        AND lat.parameter_code = 8657
+                        AND lat.param_value_file_ref = '{$latitude}'
+                  )
+                  AND EXISTS (
+                      SELECT 1 FROM epsg_coordoperationparamvalue lon
+                      WHERE lon.coord_op_code = o.coord_op_code
+                        AND lon.parameter_code = 8658
+                        AND lon.param_value_file_ref = '{$longitude}'
+                  )
+            ")->fetchArray(SQLITE3_ASSOC);
+            if ($alreadyLinked !== false) {
+                continue;
+            }
+
+            $mirrorCode = self::NADCON5_HORIZONTAL_MIRROR_CODE_OFFSET + $coordOpCode;
+            $existing = $sqlite->query('SELECT coord_op_code FROM epsg_coordoperation WHERE coord_op_code = ' . $mirrorCode)->fetchArray(SQLITE3_ASSOC);
+            if ($existing !== false) {
+                throw new RuntimeException('NADCON5 horizontal mirror code ' . $mirrorCode . ' already exists');
+            }
+
+            $name = $operation['coord_op_name'] . ' (2D)';
+            if (strlen($name) > 80) {
+                throw new RuntimeException('NADCON5 horizontal mirror name exceeds 80 characters');
+            }
+
+            $accuracy = $operation['coord_op_accuracy'];
+            $accuracySql = $accuracy === null ? 'NULL' : (string) (float) $accuracy;
+            $escapedName = $sqlite->escapeString($name);
+            $revisionDate = $sqlite->escapeString((string) $operation['revision_date']);
+            $showOperation = (int) $operation['show_operation'];
+
+            $sqlite->exec(
+                'INSERT INTO epsg_coordoperation (coord_op_code, coord_op_name, coord_op_type, source_crs_code, target_crs_code, coord_op_method_code, coord_op_accuracy, data_source, revision_date, deprecated, show_operation, remarks) '
+                . "VALUES ({$mirrorCode}, '{$escapedName}', 'transformation', {$source2D}, {$target2D}, 1074, {$accuracySql}, 'PHPCoord', '{$revisionDate}', 0, {$showOperation}, '')"
+            );
+
+            // Latitude and longitude grids only. The height grid belongs to NADCON5 (3D).
+            foreach ([8657, 8658] as $parameterCode) {
+                $sqlite->exec(
+                    'INSERT INTO epsg_coordoperationparamvalue (coord_op_code, coord_op_method_code, parameter_code, param_value_file_ref) VALUES ('
+                    . $mirrorCode . ', 1074, ' . $parameterCode . ", '" . $sqlite->escapeString($grids[$parameterCode]) . "')"
+                );
+            }
+
+            $usages = $sqlite->query("SELECT extent_code, scope_code FROM epsg_usage WHERE object_table_name = 'epsg_coordoperation' AND object_code = " . $coordOpCode);
+            while ($usage = $usages->fetchArray(SQLITE3_ASSOC)) {
+                $sqlite->exec(
+                    "INSERT INTO epsg_usage (object_table_name, object_code, extent_code, scope_code) VALUES ('epsg_coordoperation', "
+                    . $mirrorCode . ', ' . (int) $usage['extent_code'] . ', ' . (int) $usage['scope_code'] . ')'
+                );
+            }
+        }
     }
 
     public function dataFromGeoRepository(): void

@@ -6,6 +6,7 @@
 ### Changed
 - Updates to data for American Samoa, Guam, Northern Mariana Islands, Puerto Rico,
   US Minor Outlying Islands, US Virgin Islands and USA
+- Generate 2D horizontal mirror operations (method 1074, latitude/longitude grids only) for NADCON5 (3D) transformations so 2D and projected conversions avoid extra 2D↔3D bridge hops
 
 ## [5.13.2] - 2026-12-18
 ### Changed
